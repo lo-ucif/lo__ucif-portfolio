@@ -34,7 +34,6 @@ export const caseStudySummaries: CaseStudySummary[] = [
       right: tabaro3PhoneRight,
     },
     presentationHeading: "Mobile Presentation",
-    liveDemo: "https://blood-donation-platform-pink.vercel.app/",
   },
   {
     id: "1",

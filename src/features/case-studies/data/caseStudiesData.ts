@@ -64,6 +64,11 @@ import tabaro3Screen02 from "@/assets/case-studies/tabaro3/screen-02-onboarding.
 import tabaro3Screen03 from "@/assets/case-studies/tabaro3/screen-03-login.webp";
 import tabaro3Screen04 from "@/assets/case-studies/tabaro3/screen-04-home.webp";
 import tabaro3Screen05 from "@/assets/case-studies/tabaro3/screen-05-requests.webp";
+import tabaro3Screen06 from "@/assets/case-studies/tabaro3/screen-06-profile.webp";
+import tabaro3Screen07 from "@/assets/case-studies/tabaro3/screen-07-qr.webp";
+import tabaro3Screen08 from "@/assets/case-studies/tabaro3/screen-08-donor-card.webp";
+import tabaro3Screen09 from "@/assets/case-studies/tabaro3/screen-09-report.webp";
+import tabaro3Screen10 from "@/assets/case-studies/tabaro3/screen-10-about.webp";
 import {
   FigmaIcon,
   ReactIcon,
@@ -114,7 +119,6 @@ export const caseStudies: CaseStudy[] = [
     ],
     presentationHeading: "Mobile Presentation",
     tools: [{ label: "Figma", icon: FigmaIcon }],
-    liveDemo: "https://blood-donation-platform-pink.vercel.app/",
 
     overview: {
       summary:
@@ -536,6 +540,91 @@ export const caseStudies: CaseStudy[] = [
             "Persistent bottom tab bar keeping Requests and Home one tap apart.",
           ],
           image: tabaro3Screen05,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-6",
+          number: "06",
+          title: "Dual-Mode User Profile",
+          arabicTitle: "الملف الشخصي وتبديل الوضع",
+          subtitle: "Switch between Donor and Blood Seeker modes with availability control",
+          category: "Profile & Modes",
+          description:
+            "User profile screen showing current active mode ('محتاج للدم' / 'متبرع'), instant mode switcher button, contact details, and an active/unavailable availability toggle.",
+          uxHighlights: [
+            "Clear 'الوضع الحالي' card with one-tap 'تبديل الوضع' switch between Donor and Seeker.",
+            "Availability toggle ('حالة الحساب: نشط / غير متاح حالياً') giving donors full control over alerts.",
+            "Clean grouped account metadata for phone number and email.",
+          ],
+          image: tabaro3Screen06,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-7",
+          number: "07",
+          title: "QR Donation Verification Scanner",
+          arabicTitle: "مسح رمز التبرع QR",
+          subtitle: "Camera QR scan and manual code entry to verify each blood donation once",
+          category: "QR & Gamification",
+          description:
+            "Dedicated QR verification screen allowing donors to scan the donation center's QR code or enter the code manually to confirm completion without duplicate counting.",
+          uxHighlights: [
+            "High-contrast crimson scan frame focusing attention on camera verification.",
+            "Fallback manual code input ('الصق الرمز هنا أو امسحه بالكاميرا') for accessibility.",
+            "Primary 'تأكيد التبرع' action confirming the blood bag directly at the center.",
+          ],
+          image: tabaro3Screen07,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-8",
+          number: "08",
+          title: "Donor Card, Points & Levels",
+          arabicTitle: "بطاقة المتبرع بالنقاط والمستويات",
+          subtitle: "Gamified donor progression across levels, badges, and points",
+          category: "QR & Gamification",
+          description:
+            "Interactive donor identity card featuring a custom mascot, progression arc, level badges (قطرة أمل، متبرع نشط، متبرع ملتزم، متبرع متميز), and points milestone bar.",
+          uxHighlights: [
+            "Playful purple accent palette and friendly mascot encouraging repeat blood donations.",
+            "Visual trophy milestones rewarding committed donors across five progression tiers.",
+            "Clear points counter ('18 نقطة') and completed milestone progress bar.",
+          ],
+          image: tabaro3Screen08,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-9",
+          number: "09",
+          title: "Admin Issue Reporting Log",
+          arabicTitle: "إبلاغ الإدارة ومتابعة القضايا",
+          subtitle: "Transparent tracking of submitted reports with resolution status badges",
+          category: "Support & Info",
+          description:
+            "Displays user-submitted reports and support issues chronologically with clear status pills ('تمت المعالجة' and 'قيد الانتظار') and timestamps.",
+          uxHighlights: [
+            "Clean chronological cards listing each issue summary and submission timestamp.",
+            "Status pills distinguishing resolved ('تمت المعالجة') and pending ('قيد الانتظار') reports.",
+            "Consistent top back/notification header and bottom profile tab state.",
+          ],
+          image: tabaro3Screen09,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-10",
+          number: "10",
+          title: "About App & Developer Contact",
+          arabicTitle: "معلومات التطبيق والتواصل مع المطور",
+          subtitle: "Platform mission statement, version 1.0 details, and direct support card",
+          category: "Support & Info",
+          description:
+            "Presents the Tabaro3 brand identity, version 1.0 information, humanitarian mission overview, and a dedicated developer contact card for inquiries or bug reports.",
+          uxHighlights: [
+            "Centered Tabaro3 calligraphy and version badge establishing product transparency.",
+            "Readable multi-paragraph mission card explaining how the app connects donors and patients.",
+            "Dedicated 'التواصل مع المطور' card guiding users to report bugs or suggestions.",
+          ],
+          image: tabaro3Screen10,
           aspectRatio: "app",
         },
       ],
