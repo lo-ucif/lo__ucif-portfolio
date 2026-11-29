@@ -102,7 +102,7 @@ export const projects: Project[] = [
     category: "startup",
     projectType: "Startup Web Platform",
     team: "Team Project",
-    status: "Completed",
+    status: "In Progress",
     year: "2026",
     title: "Tabarra' (منصة تبرّع) — Blood Donation Platform",
     problem:
