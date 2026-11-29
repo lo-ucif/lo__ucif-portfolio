@@ -21,6 +21,7 @@ import {
   PostgreIcon,
   DjangoIcon,
   PythonIcon,
+  JiraIcon,
 } from "@/constants/icons";
 
 type SkillBadge = {
@@ -80,6 +81,7 @@ export const skillCategories: SkillCategory[] = [
       "End-to-end prototyping, design systems, and efficient workflows.",
     items: [
       { label: "Figma UI/UX", level: "Advanced", icon: FigmaIcon },
+      { label: "Jira", level: "Production", icon: JiraIcon },
       { label: "n8n", level: "Production", icon: N8nIcon },
       { label: "Git & GitHub", level: "Production", icon: GithubIcon },
       { label: "Postman", level: "Production", icon: PostmanIcon },
