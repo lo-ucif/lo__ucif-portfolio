@@ -25,6 +25,8 @@ import weatherLaptop from "@/assets/mockups/devices/weather-laptop.webp";
 import weatherMobile from "@/assets/mockups/devices/weather-mobile.webp";
 import booklibraryLaptop from "@/assets/mockups/devices/booklibrary-laptop.webp";
 import booklibraryMobile from "@/assets/mockups/devices/booklibrary-mobile.webp";
+import tabarraLaptop from "@/assets/mockups/devices/tabarra-laptop.webp";
+import tabarraMobile from "@/assets/mockups/devices/tabarra-mobile.webp";
 
 import {
   JavascriptIcon,
@@ -122,6 +124,8 @@ export const projects: Project[] = [
     outcome:
       "Designed and launched as a startup web platform deployed live, streamlining blood donation matching and verification across Algeria.",
     image: tabarraWeb,
+    laptopImage: tabarraLaptop,
+    mobileImage: tabarraMobile,
     tech: [
       { label: "Django", icon: DjangoIcon },
       { label: "Python", icon: PythonIcon },
