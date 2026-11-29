@@ -22,6 +22,8 @@ import {
   DjangoIcon,
   PythonIcon,
   JiraIcon,
+  OracleSqlIcon,
+  AntigravityIcon,
 } from "@/constants/icons";
 
 type SkillBadge = {
@@ -72,6 +74,7 @@ export const skillCategories: SkillCategory[] = [
       { label: "MongoDB", level: "Production", icon: MongodbIcon },
       { label: "PostgreSQL", level: "Intermediate", icon: PostgreIcon },
       { label: "MySQL", level: "Intermediate", icon: MysqlIcon },
+      { label: "Oracle SQL", level: "Intermediate", icon: OracleSqlIcon },
       { label: "Linux / Shell", level: "Production", icon: LinuxIcon },
     ],
   },
@@ -82,6 +85,7 @@ export const skillCategories: SkillCategory[] = [
     items: [
       { label: "Figma UI/UX", level: "Advanced", icon: FigmaIcon },
       { label: "Jira", level: "Production", icon: JiraIcon },
+      { label: "Antigravity", level: "Production", icon: AntigravityIcon },
       { label: "n8n", level: "Production", icon: N8nIcon },
       { label: "Git & GitHub", level: "Production", icon: GithubIcon },
       { label: "Postman", level: "Production", icon: PostmanIcon },

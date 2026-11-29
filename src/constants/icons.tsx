@@ -1209,3 +1209,47 @@ export const JiraIcon = (props: SVGProps<SVGSVGElement>) => (
     />
   </svg>
 );
+
+export const OracleSqlIcon = (props: SVGProps<SVGSVGElement>) => (
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="24"
+    height="24"
+    viewBox="0 0 24 24"
+    fill="none"
+    {...props}
+  >
+    <rect
+      x="2"
+      y="7"
+      width="20"
+      height="10"
+      rx="5"
+      stroke="#F80000"
+      strokeWidth="2.6"
+    />
+  </svg>
+);
+
+export const AntigravityIcon = (props: SVGProps<SVGSVGElement>) => (
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="24"
+    height="24"
+    viewBox="0 0 24 24"
+    fill="none"
+    {...props}
+  >
+    <defs>
+      <linearGradient id="agy_grad" x1="4" y1="20" x2="20" y2="4" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stopColor="#4285F4" />
+        <stop offset="50%" stopColor="#8B5CF6" />
+        <stop offset="100%" stopColor="#34A853" />
+      </linearGradient>
+    </defs>
+    <path
+      d="M12 3.2C12.7 3.2 13.3 3.6 13.6 4.2L20.1 17.7C20.6 18.8 19.6 20 18.4 19.6C16.8 19.1 14.7 16.4 12 16.4C9.3 16.4 7.2 19.1 5.6 19.6C4.4 20 3.4 18.8 3.9 17.7L10.4 4.2C10.7 3.6 11.3 3.2 12 3.2Z"
+      fill="url(#agy_grad)"
+    />
+  </svg>
+);
