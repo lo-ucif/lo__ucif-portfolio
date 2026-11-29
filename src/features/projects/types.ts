@@ -7,7 +7,7 @@ export type TechItem = {
 
 type Typeproject = "development" | "uiux";
 type ProjectRole = "fullstack" | "frontend" | "backend" | "design";
-type ProjectCategory = "personal" | "university" | "client" | "hackathon";
+type ProjectCategory = "personal" | "university" | "client" | "hackathon" | "startup";
 
 export const roleConfig: Record<ProjectRole, string> = {
   fullstack: "Full-Stack Developer",
@@ -21,6 +21,7 @@ export const categoryConfig: Record<ProjectCategory, string> = {
   university: "University Project",
   client: "Client Project",
   hackathon: "Hackathon",
+  startup: "Startup Project",
 };
 
 export type Project = {

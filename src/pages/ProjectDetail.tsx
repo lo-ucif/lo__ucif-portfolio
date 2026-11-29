@@ -21,11 +21,13 @@ const categoryConfigAr: Record<string, string> = {
   university: "مشروع جامعي",
   client: "مشروع عميل",
   hackathon: "هاكاثون",
+  startup: "مشروع شركة ناشئة",
 };
 
 const projectTypeAr: Record<string, string> = {
   "SaaS Business · Founder": "مشروع SaaS · المؤسس",
   "Personal Business · Founder": "مشروع خاص · المؤسس",
+  "Startup Web Platform": "منصة ويب ناشئة",
   "Web App / SaaS MVP": "تطبيق ويب / نموذج أولي SaaS",
   "Full-Stack Web App (MERN)": "تطبيق ويب متكامل (MERN)",
   "Product Landing Page": "صفحة هبوط للمنتج",
@@ -44,6 +46,7 @@ const teamAr: Record<string, string> = {
   "Founder & Lead Developer": "المؤسس ومطور رئيسي",
   "Team of 3 Developers": "فريق من 3 مطورين",
   "Collaborative Project": "مشروع تعاوني",
+  "Team Project": "مشروع جماعي",
 };
 
 export default function ProjectDetail() {
@@ -199,7 +202,7 @@ export default function ProjectDetail() {
               >
                 <LinkIcon width={14} height={14} />
                 <span>
-                  {project.id === 12 || project.id === 13
+                  {project.id === 12 || project.id === 13 || project.id === 14
                     ? (isArabic ? "الموقع الحي" : "Live Website")
                     : (isArabic ? "معاينة حية" : "Live Demo")}
                 </span>

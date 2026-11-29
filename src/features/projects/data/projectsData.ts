@@ -6,6 +6,7 @@ import tabibWeb from "@/assets/tabib-hafiz-web.webp";
 import aiMatchingWeb from "@/assets/ai-matching-web.webp";
 import rihlaWeb from "@/assets/rihla-web.webp";
 import hafezWeb from "@/assets/hafez-web.webp";
+import tabarraWeb from "@/assets/tabarra-web.jpg";
 
 // Multi-device Mockup Assets (MacBook Pro 16 + iPhone 17 Pro with transparent backgrounds)
 import tabibHafezLaptop from "@/assets/mockups/devices/tabib-hafez-laptop.webp";
@@ -41,6 +42,8 @@ import {
   N8nIcon,
   NextjsIcon,
   FramerMotionIcon,
+  DjangoIcon,
+  PythonIcon,
 } from "@/constants/icons";
 import type { Project } from "@/features/projects/types";
 
@@ -89,6 +92,48 @@ export const projects: Project[] = [
     figma: "",
     linkedin:
       "https://www.linkedin.com/posts/mnsthafez_%D9%84%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D9%85%D8%B9%D9%86%D8%A7-%D9%88%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9-%D9%83%D9%84-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%85%D9%86-%D9%85%D9%86%D8%B5%D8%A9-%D8%AD%D8%A7%D9%81%D8%B8-activity-7511505460752056321-Pqb6?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFXpNDMBGYVLG4eX6B6TNBGOovKR8MMeCbM",
+  },
+  {
+    id: 14,
+    type: "development",
+    role: "backend",
+    category: "startup",
+    projectType: "Startup Web Platform",
+    team: "Team Project",
+    status: "Completed",
+    year: "2026",
+    title: "Tabarra' (منصة تبرّع) — Blood Donation Platform",
+    problem:
+      "Patients and hospitals in Algeria struggle to find compatible blood donors quickly, while donors receive scattered requests that don't match their wilaya, blood type, or medical eligibility.",
+    solution:
+      "Built an Algerian blood donation platform covering 58 wilayas and 343 public hospitals with smart wilaya & blood-type matching, dual-mode accounts, medical eligibility checks, appointment booking, and QR-verified donations.",
+    description:
+      "An Algerian startup platform connecting blood donors with patients and public hospitals across 58 wilayas and 343 hospitals. As Backend Developer and Landing Page Frontend Developer in a team project, I engineered the Django & Python backend architecture—covering wilaya/blood-type matching, dual-mode profiles, medical eligibility screening, QR donation verification, and donor gamification—and built the responsive React, TypeScript & Vite landing page.",
+    shortDescription:
+      "An Algerian platform connecting blood donors with patients across 58 wilayas and 343 public hospitals by wilaya and blood type.",
+    keyFeatures: [
+      "Wilaya & blood-type matching: receive only requests matching your wilaya and blood type, prioritized by urgency",
+      "QR code donation confirmation: instant verification at the donation center so a blood bag is never counted twice",
+      "Single account with dual modes: switch seamlessly between Donor and Blood Seeker from your profile anytime",
+      "Donor card with points & levels: five progression levels and badges awarded for every completed donation or appointment",
+      "Medical eligibility screening: weight, chronic conditions, and rest period checked before accepting any request",
+      "Notification center: instant alerts for urgent requests, blood drives, and appointment updates",
+    ],
+    outcome:
+      "Designed and launched as a startup web platform deployed live, streamlining blood donation matching and verification across Algeria.",
+    image: tabarraWeb,
+    tech: [
+      { label: "Django", icon: DjangoIcon },
+      { label: "Python", icon: PythonIcon },
+      { label: "React", icon: ReactIcon },
+      { label: "Vite", icon: ViteIcon },
+      { label: "TypeScript", icon: TypescriptIcon },
+      { label: "Figma", icon: FigmaIcon },
+    ],
+    hackathon: "Startup Project",
+    liveDemo: "https://blood-donation-platform-pink.vercel.app/",
+    github: "",
+    figma: "",
   },
   {
     id: 3,
