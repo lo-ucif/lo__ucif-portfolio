@@ -9,9 +9,33 @@ import tabibPhoneRight from "@/assets/case-studies/mockups/phones/tabib-right.we
 import rokhsaPhoneLeft from "@/assets/case-studies/mockups/phones/rokhsa-left.webp";
 import rokhsaPhoneCenter from "@/assets/case-studies/mockups/phones/rokhsa-center.webp";
 import rokhsaPhoneRight from "@/assets/case-studies/mockups/phones/rokhsa-right.webp";
+import tabaro3Mockup from "@/assets/case-studies/mockups/tabaro3-transparent.webp";
+import tabaro3PhoneLeft from "@/assets/case-studies/mockups/phones/tabaro3-left.webp";
+import tabaro3PhoneCenter from "@/assets/case-studies/mockups/phones/tabaro3-center.webp";
+import tabaro3PhoneRight from "@/assets/case-studies/mockups/phones/tabaro3-right.webp";
 import type { CaseStudySummary } from "@/features/case-studies/types";
 
 export const caseStudySummaries: CaseStudySummary[] = [
+  {
+    id: "4",
+    slug: "tabaro3-app",
+    title: "App of Tabaro3",
+    arabicTitle: "تطبيق تبرّع — منصة التبرع بالدم",
+    shortDescription:
+      "Mobile application design for an Algerian blood donation platform connecting donors and patients across 58 wilayas and 343 public hospitals with wilaya/blood-type matching, dual-mode accounts, and QR verification.",
+    platformType: "app",
+    role: "UI/UX Designer",
+    organization: "Algerian Blood Donation Ecosystem (58 Wilayas · 343 Hospitals)",
+    heroImage: tabaro3Mockup,
+    mockupImage: tabaro3Mockup,
+    phoneMockups: {
+      left: tabaro3PhoneLeft,
+      center: tabaro3PhoneCenter,
+      right: tabaro3PhoneRight,
+    },
+    presentationHeading: "Mobile Presentation",
+    liveDemo: "https://blood-donation-platform-pink.vercel.app/",
+  },
   {
     id: "1",
     slug: "al-tabib-al-hafiz",

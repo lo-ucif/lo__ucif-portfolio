@@ -55,6 +55,15 @@ import tabibPhoneRight from "@/assets/case-studies/mockups/phones/tabib-right.we
 import rokhsaPhoneLeft from "@/assets/case-studies/mockups/phones/rokhsa-left.webp";
 import rokhsaPhoneCenter from "@/assets/case-studies/mockups/phones/rokhsa-center.webp";
 import rokhsaPhoneRight from "@/assets/case-studies/mockups/phones/rokhsa-right.webp";
+import tabaro3Mockup from "@/assets/case-studies/mockups/tabaro3-transparent.webp";
+import tabaro3PhoneLeft from "@/assets/case-studies/mockups/phones/tabaro3-left.webp";
+import tabaro3PhoneCenter from "@/assets/case-studies/mockups/phones/tabaro3-center.webp";
+import tabaro3PhoneRight from "@/assets/case-studies/mockups/phones/tabaro3-right.webp";
+import tabaro3Screen01 from "@/assets/case-studies/tabaro3/screen-01-splash.webp";
+import tabaro3Screen02 from "@/assets/case-studies/tabaro3/screen-02-onboarding.webp";
+import tabaro3Screen03 from "@/assets/case-studies/tabaro3/screen-03-login.webp";
+import tabaro3Screen04 from "@/assets/case-studies/tabaro3/screen-04-home.webp";
+import tabaro3Screen05 from "@/assets/case-studies/tabaro3/screen-05-requests.webp";
 import {
   FigmaIcon,
   ReactIcon,
@@ -64,6 +73,523 @@ import {
 import type { CaseStudy } from "@/features/case-studies/types";
 
 export const caseStudies: CaseStudy[] = [
+  {
+    id: "4",
+    slug: "tabaro3-app",
+    title: "App of Tabaro3",
+    arabicTitle: "تطبيق تبرّع — منصة التبرع بالدم",
+    subtitle: "Algerian Blood Donation Mobile Application Design",
+    shortDescription:
+      "A mobile application design connecting blood donors with patients and hospitals across 58 wilayas and 343 public hospitals by wilaya and blood type.",
+    projectType: "Mobile Application",
+    platformType: "app",
+    role: "UI/UX Designer",
+    designResponsibilities: [
+      "User Interface Design",
+      "User Experience Design",
+      "Design System",
+      "Auto Layout",
+      "Components & Variants",
+      "RTL Arabic Typography",
+      "Interactive Prototyping",
+    ],
+    mainDesignFocus:
+      "Urgency-first blood matching, medical eligibility clarity, dual-mode account switching, and calm Arabic RTL hierarchy.",
+    platform: "Mobile Application (iOS & Android)",
+    timeline: "2026",
+    organization: "Algerian Blood Donation Ecosystem (58 Wilayas · 343 Hospitals)",
+    heroImage: tabaro3Mockup,
+    mockupImage: tabaro3Mockup,
+    phoneMockups: {
+      left: tabaro3PhoneLeft,
+      center: tabaro3PhoneCenter,
+      right: tabaro3PhoneRight,
+    },
+    galleryMockups: [
+      {
+        title: "3-Phone Perspective Mockup",
+        image: tabaro3Mockup,
+        caption: "App of Tabaro3 — Splash, Login, and Donor Dashboard",
+      },
+    ],
+    presentationHeading: "Mobile Presentation",
+    tools: [{ label: "Figma", icon: FigmaIcon }],
+    liveDemo: "https://blood-donation-platform-pink.vercel.app/",
+
+    overview: {
+      summary:
+        "App of Tabaro3 (تطبيق تبرّع) is a mobile UI/UX design built for an Algerian startup platform connecting blood donors with patients and public hospitals across 58 wilayas and 343 hospitals. The application focuses on reducing friction during urgent blood searches: users register once, switch seamlessly between Donor and Blood Seeker modes, verify medical eligibility before accepting requests, and track appointments and nearby hospital drives.",
+      objectives: [
+        "Design a clear RTL Arabic mobile interface tailored for rapid action during urgent blood requests.",
+        "Enable one-tap switching between Donor mode (وضع المتبرع) and Blood Seeker mode from the same account.",
+        "Surface medical eligibility status, donation history, and upcoming hospital appointments on a single glanceable dashboard.",
+        "Provide urgency-filtered hospital request cards (Urgent, Semi-Urgent, Normal) with bag progress indicators.",
+      ],
+    },
+
+    problemsList: [
+      {
+        title: "Untargeted Blood Appeals",
+        description:
+          "Blood requests shared informally on social media reach people in the wrong wilaya or with incompatible blood types, slowing down urgent matches.",
+      },
+      {
+        title: "Missing Eligibility Verification",
+        description:
+          "Potential donors often accept appeals without checking weight, chronic condition rules, or mandatory post-donation rest periods.",
+      },
+      {
+        title: "Duplicate or Unverified Donations",
+        description:
+          "Without center-level confirmation, hospitals struggle to track whether required blood bags have already been fulfilled.",
+      },
+      {
+        title: "Separate Donor & Seeker Workflows",
+        description:
+          "Users who both donate and occasionally request blood for family members need a unified account rather than separate apps.",
+      },
+    ],
+
+    useCaseDiagram: {
+      systemName: "Tabaro3 Mobile Ecosystem",
+      actors: [
+        {
+          id: "donor",
+          name: "Blood Donor",
+          arabicName: "المتبرع بالدم",
+          role: "Verified Donor",
+          useCases: [
+            "Filter & Accept Matching Hospital Requests",
+            "Check Medical Eligibility & Rest Period",
+            "Track Points, Levels & Donation History",
+            "Confirm Donation via Center QR Scan",
+          ],
+        },
+        {
+          id: "seeker",
+          name: "Blood Seeker / Patient Family",
+          arabicName: "المحتاج للدم",
+          role: "Requester Mode",
+          useCases: [
+            "Switch Account to Blood Seeker Mode",
+            "Submit Wilaya & Blood-Type Request",
+            "Monitor Fulfilled Blood Bags Progress",
+            "Receive Instant Matching Alerts",
+          ],
+        },
+      ],
+    },
+
+    toolsUsed: [
+      {
+        name: "Figma",
+        category: "UI/UX Interface Design",
+        description: "End-to-end mobile screens, Arabic RTL typography system, and interactive components.",
+      },
+      {
+        name: "Auto Layout",
+        category: "Responsive Architecture",
+        description: "Adaptive mobile cards for request urgencies, donor metrics, and hospital timelines.",
+      },
+      {
+        name: "Component Variants",
+        category: "Design System",
+        description: "Reusable urgency badges (عاجل، مستعجل، عادي), filter pills, and bottom navigation states.",
+      },
+      {
+        name: "Interactive Prototyping",
+        category: "Interaction & Workflow",
+        description: "Connected onboarding, login, home dashboard, and request filtering flows.",
+      },
+    ],
+
+    problem: {
+      statement:
+        "Finding compatible blood donors quickly in Algeria relies heavily on fragmented social media posts without wilaya filtering, blood-type matching, or medical eligibility checks.",
+      context:
+        "Across 58 wilayas and 343 public hospitals, patients and their families face stressful delays searching for matching blood bags, while willing donors get overwhelmed by irrelevant notifications.",
+      targetAudience:
+        "Algerian blood donors, patients' families seeking blood bags, and hospital donation centers.",
+      challenges: [
+        {
+          number: "01",
+          title: "No Wilaya or Blood-Type Filtering",
+          description:
+            "Informal appeals are broadcast to everyone, forcing donors to manually check compatibility.",
+        },
+        {
+          number: "02",
+          title: "Eligibility & Rest Period Blind Spots",
+          description:
+            "Donors need immediate visibility into whether they meet weight, health, and cooldown requirements.",
+        },
+        {
+          number: "03",
+          title: "Unclear Fulfillment Progress",
+          description:
+            "Requests stay active even after enough bags are collected, causing wasted hospital trips.",
+        },
+        {
+          number: "04",
+          title: "High-Stress Request Urgency",
+          description:
+            "Hospital requests require clear visual differentiation between urgent (عاجل), semi-urgent (مستعجل), and normal (عادي) cases.",
+        },
+      ],
+    },
+
+    research: {
+      overview:
+        "The UX exploration focused on making critical health information effortless to scan in Arabic RTL: pairing warm medical crimson accents with calm surfaces so urgent hospital requests stand out without overwhelming the donor.",
+      userNeeds: [
+        "Immediate eligibility indicator (مؤهل الآن) and next allowed donation date on the home screen.",
+        "One-tap mode toggle between Donor (وضع المتبرع) and Blood Seeker from the main dashboard.",
+        "Urgency filter chips (الكل، عاجل، مستعجل، عادي) for scanning active hospital appeals.",
+        "Transparent bag fulfillment counters (e.g., 1/3 bags provided) per hospital request.",
+      ],
+      persona: {
+        name: "Ahmed — Active Regular Donor",
+        tagline: "Donor in Constantine (80 kg)",
+        quote:
+          "I want to know right away when a hospital near me needs my blood type, check if I'm eligible after my last donation, and book my slot without endless phone calls.",
+        demographics: [
+          { label: "Location", value: "Constantine, Algeria" },
+          { label: "Role", value: "Regular Blood Donor" },
+          { label: "Platform", value: "iOS & Android Mobile App" },
+          { label: "Coverage", value: "58 Wilayas · 343 Hospitals" },
+        ],
+        goals: [
+          "Receive only blood requests matching his wilaya and blood type.",
+          "Track total donations, next eligible date, and nearby requests at a glance.",
+          "Confirm completed donations cleanly at the hospital via QR code.",
+        ],
+        painPoints: [
+          "Seeing urgent posts too late or from distant wilayas.",
+          "Forgetting exact dates of previous donations and eligibility windows.",
+          "Arriving at a hospital only to learn the required blood bags were already covered.",
+        ],
+        isPlaceholder: false,
+      },
+      journey: [
+        {
+          phase: "01. Onboarding",
+          goal: "Understand platform coverage and mission",
+          action: "Views splash and onboarding introducing 58 wilayas and 343 hospitals coverage",
+          touchpoint: "Splash & Onboarding Screens",
+          experience: "positive",
+        },
+        {
+          phase: "02. Authentication",
+          goal: "Access personal donor/seeker profile",
+          action: "Signs in or creates a single dual-mode account",
+          touchpoint: "Login Screen",
+          experience: "positive",
+        },
+        {
+          phase: "03. Eligibility & Dashboard",
+          goal: "Verify readiness and view upcoming appointment",
+          action: "Checks 'مؤهل الآن' status, total donations, and next hospital appointment",
+          touchpoint: "Home Dashboard",
+          experience: "positive",
+        },
+        {
+          phase: "04. Request Matching",
+          goal: "Find and accept a compatible request",
+          action: "Filters requests by urgency (عاجل / مستعجل / عادي) and taps 'قبول الطلب'",
+          touchpoint: "Requests Feed",
+          experience: "positive",
+        },
+      ],
+      keyInsights: [
+        {
+          number: "01",
+          title: "Eligibility Before Commitment",
+          takeaway:
+            "Surfacing the green 'مؤهل الآن' badge and weight/wilaya profile card reassures donors before they accept a hospital appeal.",
+        },
+        {
+          number: "02",
+          title: "Urgency Color Coding",
+          takeaway:
+            "Color-coded status pills (red for عاجل/مستعجل, neutral grey for عادي) let donors triage critical hospital needs in seconds.",
+        },
+        {
+          number: "03",
+          title: "Fulfillment Progress Transparency",
+          takeaway:
+            "Showing '1/3' bags fulfilled directly on each hospital card prevents duplicate trips and clarifies remaining need.",
+        },
+      ],
+    },
+
+    designProcess: {
+      overview:
+        "Crafted in Figma around a warm medical palette anchored by deep crimson (#B42323), soft rose surfaces, and crisp white cards with generous rounded corners and Arabic RTL alignment.",
+      informationArchitecture: {
+        description:
+          "Streamlined 5-tab mobile architecture keeping donor identity, requests, appointments, records, and profile one tap away.",
+        hierarchy: [
+          {
+            title: "Onboarding & Access",
+            items: [
+              "Branded Splash Screen (تبرّع App Icon & Progress Bar)",
+              "Value Proposition Onboarding (58 Wilayas · 343 Public Hospitals)",
+              "Streamlined Email & Password Sign-In / Sign-Up",
+            ],
+          },
+          {
+            title: "Core Donor & Seeker Experience",
+            items: [
+              "Home Dashboard (Eligibility Badge, Stats, Dual-Mode Toggle, Timeline)",
+              "Hospital Requests Feed (Urgency Filters, Bag Progress, Accept CTA)",
+              "Appointments & QR Confirmation Center",
+              "Records & Profile Settings",
+            ],
+          },
+        ],
+      },
+      userFlow: {
+        description:
+          "Direct path from opening the app to checking eligibility and accepting an urgent blood request.",
+        steps: [
+          "Splash & Onboarding",
+          "Account Login",
+          "Home Dashboard & Eligibility Check",
+          "Filter & Accept Hospital Request",
+        ],
+        nodes: [
+          {
+            step: 1,
+            title: "Onboarding",
+            touchpoint: "Welcome Screen",
+            userAction: "Reads wilaya & hospital network intro and taps 'متابعة'",
+            systemResponse: "Advances to authentication flow",
+          },
+          {
+            step: 2,
+            title: "Sign In",
+            touchpoint: "Login Screen",
+            userAction: "Enters email and password to access unified account",
+            systemResponse: "Loads donor/seeker profile and eligibility state",
+          },
+          {
+            step: 3,
+            title: "Home Overview",
+            touchpoint: "Donor Dashboard",
+            userAction: "Reviews 'مؤهل الآن' status, 14 nearby requests, or switches mode",
+            systemResponse: "Displays personalized wilaya metrics and donation timeline",
+          },
+          {
+            step: 4,
+            title: "Request Acceptance",
+            touchpoint: "Requests Feed",
+            userAction: "Filters by 'عاجل' and taps 'قبول الطلب' on Mustapha Pacha Hospital card",
+            systemResponse: "Reserves donor slot and updates appointment schedule",
+          },
+        ],
+      },
+      wireframes: {
+        description:
+          "Structured around card-based RTL layouts with high-contrast action buttons and clear numeric indicators.",
+        points: [
+          "Thumb-reachable bottom pill navigation bar with active label highlight.",
+          "Clear 3-column summary row for next appointment, total donations, and nearby requests.",
+          "Consistent hospital request card anatomy: hospital name, wilaya, bag progress, timestamp, and urgency badge.",
+        ],
+      },
+      designSystem: [
+        {
+          category: "Color Palette",
+          description: "Medical crimson primary paired with soft rose backgrounds and calm white cards.",
+          details: [
+            "Primary Crimson: #B42323 (Primary CTAs, Brand Icon & Urgent Highlights)",
+            "Soft Rose Tint: #FDF2F4 (User Info & Warm Contextual Surfaces)",
+            "Eligibility Emerald: #16A34A (مؤهل الآن Active Eligibility Pill)",
+            "Canvas Light: #F8F9FA / #FFFFFF (High-legibility Card Surfaces)",
+          ],
+        },
+        {
+          category: "Typography Scale",
+          description: "Clean modern Arabic geometric sans-serif optimized for RTL readability and numerals.",
+          details: [
+            "Bold Display Headings: Clear section titles ('مرحباً، أحمد', 'تسجيل الدخول', 'الطلبات').",
+            "Compact Metric Numerals: High-contrast tabular values for bag counts (1/3) and dates.",
+            "Muted Metadata: Subtle grey labels for timestamps, wilaya names, and helper prompts.",
+          ],
+        },
+        {
+          category: "Auto Layout & Components",
+          description: "Modular Figma components built with Auto Layout for consistent spacing across screens.",
+          details: [
+            "Hospital Request Cards with urgency tag variants (عاجل، مستعجل، عادي).",
+            "Filter Chip Row with active crimson state and filter drawer trigger.",
+            "Floating Bottom Navigation Bar with active pill indicator.",
+          ],
+        },
+      ],
+      componentsAndVariants: {
+        description:
+          "Built reusable mobile UI components in Figma covering onboarding, authentication, dashboard cards, and urgency badges.",
+        items: [
+          "Urgency Pills: عاجل (Red dot + rose tint), مستعجل (Red dot + light border), عادي (Grey dot).",
+          "Metric Tiles: Next donation date, Total donations, Nearby matching requests.",
+          "Mode Switch Banner: Current mode indicator + 'تبديل الوضع' action pill.",
+          "Bottom Tab Bar: Home (الرئيسية), Requests (الطلبات), Appointments, Records, Profile.",
+        ],
+      },
+      interactivePrototyping: {
+        description:
+          "Connected user flows across splash, onboarding, login, home dashboard, and request filtering.",
+        features: [
+          "Onboarding progression with pagination dot indicator.",
+          "Dashboard mode toggle and bottom tab switching between Home and Requests.",
+          "Urgency filter selection updating the visible hospital request list.",
+        ],
+      },
+    },
+
+    solution: {
+      headline: "Compassionate, Urgent-Ready Blood Donation Experience",
+      description:
+        "App of Tabaro3 pairs clean Arabic RTL typography with focused workflows—helping donors verify eligibility, track appointments, and respond to matching hospital blood requests across Algeria.",
+      screens: [
+        {
+          id: "tabaro3-screen-1",
+          number: "01",
+          title: "Branded Splash Screen",
+          arabicTitle: "شاشة البداية (تبرّع)",
+          subtitle: "Minimalist app launch featuring the Tabaro3 emblem and loading bar",
+          category: "Brand Identity",
+          description:
+            "Clean white launch screen centered on the crimson Tabaro3 calligraphy and heartbeat icon with a minimal progress indicator.",
+          uxHighlights: [
+            "Instant brand recognition with the Arabic 'تبرّع' emblem and ECG pulse motif.",
+            "Distraction-free white canvas creating a calm medical first impression.",
+            "Subtle two-tone progress bar communicating app initialization.",
+          ],
+          image: tabaro3Screen01,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-2",
+          number: "02",
+          title: "Network Coverage Onboarding",
+          arabicTitle: "مرحباً بك في منصة التبرع بالدم",
+          subtitle: "Introducing nationwide coverage across 58 wilayas and 343 public hospitals",
+          category: "Onboarding & Auth",
+          description:
+            "Welcomes new users with a custom blood bag and drop illustration, clearly explaining single-registration matching by wilaya and blood type.",
+          uxHighlights: [
+            "Highlights national scale: 58 wilayas and 343 public hospitals.",
+            "Clear value proposition: register once to receive only compatible requests.",
+            "High-contrast crimson 'متابعة' CTA paired with pagination dots.",
+          ],
+          image: tabaro3Screen02,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-3",
+          number: "03",
+          title: "Streamlined Mobile Sign-In",
+          arabicTitle: "تسجيل الدخول",
+          subtitle: "Clean authentication portal with medical checklist illustration",
+          category: "Onboarding & Auth",
+          description:
+            "Minimalist sign-in screen featuring rounded email and password fields, RTL field icons, and direct account creation link.",
+          uxHighlights: [
+            "Medical clipboard and blood sample illustration reinforcing trust and safety.",
+            "Generous rounded pill inputs ('الايميل', 'كلمة المرور') for effortless mobile typing.",
+            "Clear secondary link ('ليس لديك حساب؟ إنشاء حساب') for new donors.",
+          ],
+          image: tabaro3Screen03,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-4",
+          number: "04",
+          title: "Donor Home Dashboard",
+          arabicTitle: "الصفحة الرئيسية ولوحة المتبرع",
+          subtitle: "Eligibility status, donation stats, dual-mode switch, and hospital timeline",
+          category: "Donor Dashboard",
+          description:
+            "Central donor hub showing medical eligibility ('مؤهل الآن'), motivational Hadith banner, 3 key metrics, donor/seeker mode toggle, user details (weight & wilaya), and donation timeline.",
+          uxHighlights: [
+            "Instant green 'مؤهل الآن' badge confirming readiness before accepting requests.",
+            "One-tap 'تبديل الوضع' button switching between Donor and Blood Seeker modes.",
+            "Visual timeline linking last donation (27 Nov 2026) and upcoming appointment at Mustapha Pacha Hospital.",
+          ],
+          image: tabaro3Screen04,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-5",
+          number: "05",
+          title: "Hospital Blood Requests Feed",
+          arabicTitle: "الطلبات والمطابقة حسب الأولوية",
+          subtitle: "Urgency-filtered requests with bag fulfillment counters and quick acceptance",
+          category: "Matching & Requests",
+          description:
+            "Displays matching hospital blood requests with filter chips (الكل، عاجل، مستعجل، عادي), fulfilled bag counts (1/3), scheduled time, and one-tap 'قبول الطلب' action.",
+          uxHighlights: [
+            "Color-coded urgency badges distinguishing عاجل, مستعجل, and عادي requests.",
+            "Real-time fulfillment ratio ('تم توفير 1 من 3 أكياس' / 1/3) on every card.",
+            "Persistent bottom tab bar keeping Requests and Home one tap apart.",
+          ],
+          image: tabaro3Screen05,
+          aspectRatio: "app",
+        },
+      ],
+      coreFeatures: [
+        {
+          title: "Wilaya & Blood-Type Matching",
+          arabicTitle: "مطابقة حسب الولاية وفصيلة الدم",
+          description:
+            "Connects donors only to compatible requests across 58 wilayas and 343 public hospitals, prioritizing urgent appeals first.",
+          impact: "Eliminates irrelevant notifications and speeds up critical hospital matches.",
+        },
+        {
+          title: "Dual-Mode Single Account",
+          arabicTitle: "حساب واحد بوضعين",
+          description:
+            "Users switch effortlessly between Donor (وضع المتبرع) and Blood Seeker directly from their dashboard or profile.",
+          impact: "Unified user experience serving both blood donors and patients' families.",
+        },
+        {
+          title: "Medical Eligibility & QR Confirmation",
+          arabicTitle: "فحص الأهلية وتأكيد برمز QR",
+          description:
+            "Displays readiness based on weight, health rules, and rest period, paired with center QR verification so each bag is counted once.",
+          impact: "Protects donor health and ensures accurate hospital fulfillment tracking.",
+        },
+      ],
+    },
+
+    reflection: {
+      challenges: [
+        "Balancing urgency with calm medical clarity: Blood donation appeals are time-critical, yet the interface needed to feel reassuring rather than alarming.",
+        "Presenting rich medical and scheduling metadata (eligibility, weight, wilaya, donation timeline, and bag counts) cleanly on compact mobile viewports.",
+        "Designing a cohesive Arabic RTL flow supporting two distinct account modes inside one unified navigation structure.",
+      ],
+      approaches: [
+        {
+          challenge: "Preventing Visual Overload on Urgent Feeds",
+          approach: "Used soft white cards with subtle borders and reserved strong crimson fills strictly for primary actions and urgent badges.",
+        },
+        {
+          challenge: "Supporting Two Roles in One App",
+          approach: "Placed an explicit current-mode banner with a one-tap 'تبديل الوضع' button directly on the home screen.",
+        },
+      ],
+      learnings: [
+        "Surfacing eligibility ('مؤهل الآن') and fulfillment ratios ('1/3') upfront builds trust and prevents wasted hospital visits.",
+        "Consistent Arabic RTL spacing and pill-shaped filter controls make triage tasks noticeably faster on mobile.",
+      ],
+      improvements: [
+        "Add interactive QR scanner and donor level/badge progression screens to the mobile case study gallery.",
+        "Include Blood Seeker mode screens showing request creation and live donor tracking.",
+      ],
+    },
+  },
   {
     id: "1",
     slug: "al-tabib-al-hafiz",

@@ -198,6 +198,18 @@ export const caseStudyTranslations: Record<string, {
   role: string;
   timeline: string;
 }> = {
+  "tabaro3-app": {
+    presentationHeading: "عرض تطبيق الهاتف",
+    title: "تطبيق تبرّع (App of Tabaro3)",
+    arabicTitle: "منصة التبرع بالدم عبر 58 ولاية و343 مستشفى",
+    shortDescription:
+      "تصميم تطبيق هاتف لمنصة جزائرية تربط المتبرعين بالمحتاجين للدم حسب الولاية وفصيلة الدم، مع حساب واحد بوضعين، وفحص الأهلية الطبية، وتأكيد التبرع برمز QR.",
+    overviewSummary:
+      "تطبيق تبرّع هو تصميم واجهة وتجربة مستخدم (UI/UX) لتطبيق هاتف يربط المتبرعين بالدم بالمرضى والمستشفيات العمومية عبر 58 ولاية و343 مستشفى في الجزائر. يتيح التطبيق التسجيل لمرة واحدة لتلقي الطلبات المطابقة للولاية وفصيلة الدم والأولوية العاجلة، والتبديل بين وضع «متبرع» و«محتاج للدم» من نفس الحساب، مع لوحة متابعة للأهلية والمواعيد والطلبات القريبة.",
+    targetSector: "الصحة والتبرع بالدم في الجزائر (58 ولاية · 343 مستشفى)",
+    role: "مصمم واجهات وتجربة المستخدم (UI/UX Designer)",
+    timeline: "2026",
+  },
   rokhsa: {
     presentationHeading: "عرض تطبيق الهاتف",
     title: "رخصة — منصة ذكية لمدارس تعليم السياقة",
@@ -296,6 +308,8 @@ export const caseStudyCategoryTranslations: Record<string, string> = {
   "Communication & Support": "التواصل والدعم",
   "Landing & Brand": "صفحة الهبوط والهوية",
   "Onboarding & Auth": "التهيئة وتسجيل الدخول",
+  "Donor Dashboard": "لوحة المتبرع",
+  "Matching & Requests": "المطابقة والطلبات",
   "Primary Workspace": "مساحة العمل الرئيسية",
   "Study Circles (Halaqat)": "الحلقات القرآنية",
   "Analytics & Progress": "التحليلات والتقدم",
