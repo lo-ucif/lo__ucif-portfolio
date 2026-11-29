@@ -69,6 +69,11 @@ import tabaro3Screen07 from "@/assets/case-studies/tabaro3/screen-07-qr.webp";
 import tabaro3Screen08 from "@/assets/case-studies/tabaro3/screen-08-donor-card.webp";
 import tabaro3Screen09 from "@/assets/case-studies/tabaro3/screen-09-report.webp";
 import tabaro3Screen10 from "@/assets/case-studies/tabaro3/screen-10-about.webp";
+import tabaro3Screen11 from "@/assets/case-studies/tabaro3/screen-11-qr-display.webp";
+import tabaro3Screen12 from "@/assets/case-studies/tabaro3/screen-12-donors.webp";
+import tabaro3Screen13 from "@/assets/case-studies/tabaro3/screen-13-request-donors.webp";
+import tabaro3Screen14 from "@/assets/case-studies/tabaro3/screen-14-notifications.webp";
+import tabaro3Screen15 from "@/assets/case-studies/tabaro3/screen-15-appointments.webp";
 import {
   FigmaIcon,
   ReactIcon,
@@ -625,6 +630,91 @@ export const caseStudies: CaseStudy[] = [
             "Dedicated 'التواصل مع المطور' card guiding users to report bugs or suggestions.",
           ],
           image: tabaro3Screen10,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-11",
+          number: "11",
+          title: "Personal Donation QR Code",
+          arabicTitle: "عرض رمز التبرع QR",
+          subtitle: "Display personal QR badge at the hospital donation center for instant verification",
+          category: "QR & Gamification",
+          description:
+            "Generates a high-contrast personal QR code for the donor to present at the donation center so staff can verify and log the donation accurately.",
+          uxHighlights: [
+            "Crisp oversized QR code ensuring fast camera scanning under hospital lighting.",
+            "Concise instruction ('اعرض رمز QR الخاص بك لإتمام عملية التبرع') removing ambiguity.",
+            "Prevents duplicate counting of blood bags once scanned at the center.",
+          ],
+          image: tabaro3Screen11,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-12",
+          number: "12",
+          title: "Donors Activity & History",
+          arabicTitle: "قائمة المتبرعين وسجل التبرع",
+          subtitle: "Filterable directory of accepted and completed blood donors",
+          category: "Matching & Requests",
+          description:
+            "Displays matched donors with filter tabs (الكل، المقبولون، المكتملون), donor name, hospital center, donation timestamp, and 'أتم التبرع' status badge.",
+          uxHighlights: [
+            "Three-state filter chips separating all, accepted, and completed donors.",
+            "Clean card layout highlighting hospital name, donor full name, and donation date.",
+            "Soft rose 'أتم التبرع' status badge confirming verified completion.",
+          ],
+          image: tabaro3Screen12,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-13",
+          number: "13",
+          title: "Seeker Request Donors View",
+          arabicTitle: "تفاصيل الطلب (المتبرعون)",
+          subtitle: "Blood Seeker mode screen tracking donors responding to a specific appeal",
+          category: "Matching & Requests",
+          description:
+            "Dedicated Blood Seeker ('طلباتي') view allowing patients or families to monitor every donor who accepted or completed their blood request.",
+          uxHighlights: [
+            "Seamless alignment with Seeker mode bottom navigation ('طلباتي').",
+            "Filterable donor status pills ('المقبولون', 'المكتملون') for real-time tracking.",
+            "Consistent card structure displaying hospital center and completion timestamp.",
+          ],
+          image: tabaro3Screen13,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-14",
+          number: "14",
+          title: "Instant Notification Center",
+          arabicTitle: "مركز الإشعارات والتنبيهات",
+          subtitle: "Searchable feed for urgent blood requests, drives, and system updates",
+          category: "Donor Dashboard",
+          description:
+            "Central notification feed with live search bar and categorized alert badges ('إشعار نظام' and 'إشعار توعوي/حملة') keeping donors informed of local blood drives.",
+          uxHighlights: [
+            "Top search input ('ابحث عن الاشعارات...') for quickly locating past alerts.",
+            "Categorized pill tags distinguishing system alerts from awareness/blood drive campaigns.",
+            "Scannable timestamped cards notifying users of nearby campaigns.",
+          ],
+          image: tabaro3Screen14,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-15",
+          number: "15",
+          title: "Appointments Empty State",
+          arabicTitle: "صفحة المواعيد (الحالة الفارغة)",
+          subtitle: "Helpful empty state guiding users to browse open requests and book a slot",
+          category: "Donor Dashboard",
+          description:
+            "Friendly empty-state screen for the Appointments tab ('المواعيد') encouraging donors with no scheduled visits to browse open blood requests and reserve an appointment.",
+          uxHighlights: [
+            "Clean medical clipboard illustration maintaining visual continuity with onboarding.",
+            "Clear supportive copy ('لا توجد مواعيد قادمة') explaining the next step.",
+            "Active 'المواعيد' bottom navigation pill anchoring user orientation.",
+          ],
+          image: tabaro3Screen15,
           aspectRatio: "app",
         },
       ],
