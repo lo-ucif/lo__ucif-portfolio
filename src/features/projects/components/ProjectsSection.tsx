@@ -10,8 +10,8 @@ import {
 } from "@/constants/motion";
 
 // Featured projects spanning web development, full-stack systems, and UI/UX design
-// IDs: 13 (Hafez Platform), 12 (Al-Tabib Al-Hafiz), 3 (AI Matching Platform)
-const FEATURED_PROJECT_IDS = [13, 12, 3];
+// IDs: 13 (Hafez Platform), 14 (Tabarra' Blood Donation Platform), 12 (Al-Tabib Al-Hafiz)
+const FEATURED_PROJECT_IDS = [13, 14, 12];
 const featuredProjects = FEATURED_PROJECT_IDS.map((id) =>
   projects.find((p) => p.id === id)
 ).filter((p): p is (typeof projects)[0] => Boolean(p));
