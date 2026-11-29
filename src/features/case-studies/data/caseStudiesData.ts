@@ -74,6 +74,12 @@ import tabaro3Screen12 from "@/assets/case-studies/tabaro3/screen-12-donors.webp
 import tabaro3Screen13 from "@/assets/case-studies/tabaro3/screen-13-request-donors.webp";
 import tabaro3Screen14 from "@/assets/case-studies/tabaro3/screen-14-notifications.webp";
 import tabaro3Screen15 from "@/assets/case-studies/tabaro3/screen-15-appointments.webp";
+import tabaro3Screen16 from "@/assets/case-studies/tabaro3/screen-16-scheduled-appointments.webp";
+import tabaro3Screen17 from "@/assets/case-studies/tabaro3/screen-17-request-details.webp";
+import tabaro3Screen18 from "@/assets/case-studies/tabaro3/screen-18-onboarding-hadith.webp";
+import tabaro3Screen19 from "@/assets/case-studies/tabaro3/screen-19-new-request.webp";
+import tabaro3Screen20 from "@/assets/case-studies/tabaro3/screen-20-donation-history.webp";
+import tabaro3Screen21 from "@/assets/case-studies/tabaro3/screen-21-chronic-conditions.webp";
 import {
   FigmaIcon,
   ReactIcon,
@@ -715,6 +721,108 @@ export const caseStudies: CaseStudy[] = [
             "Active 'المواعيد' bottom navigation pill anchoring user orientation.",
           ],
           image: tabaro3Screen15,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-16",
+          number: "16",
+          title: "Scheduled Donation Appointments",
+          arabicTitle: "المواعيد المجدولة ومسح الرمز",
+          subtitle: "Active hospital appointments with cancellation and direct QR verification",
+          category: "Donor Dashboard",
+          description:
+            "Lists upcoming donation appointments showing hospital center, urgency badge, fulfilled bag count (1/3), scheduled time, cancellation button ('إلغاء الموعد'), and quick QR scan trigger ('مسح رمز التبرع').",
+          uxHighlights: [
+            "Direct 'مسح رمز التبرع' action row on every appointment card for arrival check-in.",
+            "Clear 'إلغاء الموعد' button allowing donors to free slots if plans change.",
+            "Consistent urgency pill and bag fulfillment progress right inside the schedule.",
+          ],
+          image: tabaro3Screen16,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-17",
+          number: "17",
+          title: "Blood Request Full Details",
+          arabicTitle: "تفاصيل الطلب الكاملة",
+          subtitle: "Comprehensive patient compatibility card with blood type, status, and accept action",
+          category: "Matching & Requests",
+          description:
+            "Detailed breakdown of an urgent hospital appeal displaying request target ('لشخص آخر'), request status, patient name, required blood type (A+), gender, and age before donor acceptance.",
+          uxHighlights: [
+            "Structured icon-led detail rows for blood type, age, gender, and request type.",
+            "Top summary card preserving hospital name, timestamp, and 'قبول الطلب' CTA.",
+            "Clean grouped white sections separating request metadata from patient details.",
+          ],
+          image: tabaro3Screen17,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-18",
+          number: "18",
+          title: "Humanitarian Inspiration Onboarding",
+          arabicTitle: "التهيئة وتحفيز ثقافة التبرع",
+          subtitle: "Visual medical collage and prophetic Hadith highlighting the value of saving lives",
+          category: "Onboarding & Auth",
+          description:
+            "Second onboarding step combining a clean grid of blood donation illustrations with an inspiring Hadith quote encouraging life-saving community solidarity.",
+          uxHighlights: [
+            "Balanced 3×3 medical illustration collage communicating healthcare trust.",
+            "Centered Arabic Hadith typography reinforcing humanitarian motivation.",
+            "Middle pagination dot state leading smoothly toward sign-in.",
+          ],
+          image: tabaro3Screen18,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-19",
+          number: "19",
+          title: "Create New Blood Request",
+          arabicTitle: "إنشاء طلب دم جديد",
+          subtitle: "Guided Seeker form for submitting self or third-party patient blood appeals",
+          category: "Matching & Requests",
+          description:
+            "Step-by-step Blood Seeker submission form supporting requests for oneself ('طلب لنفسي') or another patient ('طلب لشخص آخر'), capturing blood type, gender, birth date, weight, and chronic conditions.",
+          uxHighlights: [
+            "Clear two-step structure: requester target selection followed by patient details.",
+            "Dropdown selectors for blood group, gender, and birth date minimizing input errors.",
+            "Integrated link to chronic conditions screening right inside the form.",
+          ],
+          image: tabaro3Screen19,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-20",
+          number: "20",
+          title: "Completed Donation History",
+          arabicTitle: "سجل التبرعات والنقاط",
+          subtitle: "Chronological record of verified donations and earned reward points",
+          category: "QR & Gamification",
+          description:
+            "Archive of completed blood donations displaying hospital center, wilaya, recipient name, donation timestamp, and earned gamification points (+8).",
+          uxHighlights: [
+            "Highlights '+8' points earned per verified donation directly in crimson text.",
+            "Clean chronological cards tracking every past hospital contribution.",
+            "Anchored under the 'التبرعات' bottom navigation tab for fast personal review.",
+          ],
+          image: tabaro3Screen20,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-21",
+          number: "21",
+          title: "Medical Eligibility & Chronic Conditions",
+          arabicTitle: "فحص الأهلية والأمراض المزمنة",
+          subtitle: "Checklist and free-text input ensuring donor safety before accepting requests",
+          category: "Profile & Modes",
+          description:
+            "Medical eligibility screen enabling users to declare chronic conditions via checkboxes or add custom conditions ('حالات أخرى', up to 500 chars) with Save and Clear actions.",
+          uxHighlights: [
+            "High-contrast checked/unchecked states for quick medical condition selection.",
+            "500-character 'حالات أخرى' text area capturing unlisted health conditions.",
+            "Clear primary 'حفظ' and secondary 'محو' buttons for confident record updates.",
+          ],
+          image: tabaro3Screen21,
           aspectRatio: "app",
         },
       ],
