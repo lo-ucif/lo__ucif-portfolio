@@ -1185,27 +1185,18 @@ export const JiraIcon = (props: SVGProps<SVGSVGElement>) => (
     fill="none"
     {...props}
   >
-    <defs>
-      <linearGradient id="jira_grad_1" x1="10.2" y1="6.3" x2="5.7" y2="10.8" gradientUnits="userSpaceOnUse">
-        <stop offset="0.18" stopColor="#0052CC" />
-        <stop offset="1" stopColor="#2684FF" />
-      </linearGradient>
-      <linearGradient id="jira_grad_2" x1="13.9" y1="17.7" x2="18.3" y2="13.2" gradientUnits="userSpaceOnUse">
-        <stop offset="0.18" stopColor="#0052CC" />
-        <stop offset="1" stopColor="#2684FF" />
-      </linearGradient>
-    </defs>
+    <rect width="24" height="24" rx="6" fill="#1868DB" />
     <path
-      d="M20.9 11.4L12.6 3.1L12 2.5L5.8 8.7L3.1 11.4C2.8 11.7 2.8 12.3 3.1 12.6L8.8 18.3L12 21.5L18.2 15.3L18.3 15.2L20.9 12.6C21.2 12.3 21.2 11.7 20.9 11.4ZM12 14.8L9.2 12L12 9.2L14.8 12L12 14.8Z"
-      fill="#2684FF"
+      d="M11.6 5.2H17.8C18.2 5.2 18.5 5.5 18.5 5.9V12.1C16.8 12.1 15.4 10.7 15.4 9V8.3H14.7C13 8.3 11.6 6.9 11.6 5.2Z"
+      fill="#FFFFFF"
     />
     <path
-      d="M12 9.2C10.1 7.3 10.1 4.4 12 2.5L5.8 8.7L9.2 12L12 9.2Z"
-      fill="url(#jira_grad_1)"
+      d="M8.1 9H14.3C14.7 9 15 9.3 15 9.7V15.9C13.3 15.9 11.9 14.5 11.9 12.8V12.1H11.2C9.5 12.1 8.1 10.7 8.1 9Z"
+      fill="#FFFFFF"
     />
     <path
-      d="M14.8 12L12 14.8C13.9 16.7 13.9 19.6 12 21.5L18.3 15.2L14.8 12Z"
-      fill="url(#jira_grad_2)"
+      d="M4.6 12.8H10.8C11.2 12.8 11.5 13.1 11.5 13.5V19.7C9.8 19.7 8.4 18.3 8.4 16.6V15.9H7.7C6 15.9 4.6 14.5 4.6 12.8Z"
+      fill="#FFFFFF"
     />
   </svg>
 );
