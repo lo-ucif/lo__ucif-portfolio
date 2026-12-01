@@ -1,68 +1,882 @@
-import rokhsaImg from "../../../assets/ChatGPT Image Aug 5, 2026, 11_48_00 PM 13.webp";
-import tabibMockup from "../../../assets/case-studies/mockups/al-tabib-transparent.webp";
-import tabibFramed from "../../../assets/case-studies/mockups/al-tabib-framed.webp";
-import rokhsaMockup from "../../../assets/case-studies/mockups/rokhsa-transparent.webp";
-import rokhsaFramed from "../../../assets/case-studies/mockups/rokhsa-framed.webp";
-import hafezMockup from "../../../assets/case-studies/mockups/7afez-transparent.webp";
-import hafezFramed from "../../../assets/case-studies/mockups/7afez-framed.webp";
-import hafezLaptopLeft from "../../../assets/case-studies/mockups/7afez-laptop-left.webp";
-import hafezLaptopRight from "../../../assets/case-studies/mockups/7afez-laptop-right.webp";
-import hafezScreen01 from "../../../assets/case-studies/7afez/7afez-web-01.webp";
-import hafezScreen02 from "../../../assets/case-studies/7afez/7afez-web-02.webp";
+import tabibMockup from "@/assets/case-studies/mockups/al-tabib-transparent.webp";
+import tabibFramed from "@/assets/case-studies/mockups/al-tabib-framed.webp";
+import rokhsaMockup from "@/assets/case-studies/mockups/rokhsa-transparent.webp";
+import rokhsaFramed from "@/assets/case-studies/mockups/rokhsa-framed.webp";
+import hafezMockup from "@/assets/case-studies/mockups/7afez-transparent.webp";
+import hafezFramed from "@/assets/case-studies/mockups/7afez-framed.webp";
+import hafezLaptopLeft from "@/assets/case-studies/mockups/7afez-laptop-left.webp";
+import hafezLaptopRight from "@/assets/case-studies/mockups/7afez-laptop-right.webp";
+import hafezScreen01 from "@/assets/case-studies/7afez/7afez-web-01.webp";
+import hafezScreen02 from "@/assets/case-studies/7afez/7afez-web-02.webp";
+import hafezLogoHero from "@/assets/case-studies/hafez-logo/hafez-logo-hero.webp";
+import hafezLogoIdentity from "@/assets/case-studies/hafez-logo/hafez-logo-identity.webp";
+import hafezLogoColors from "@/assets/case-studies/hafez-logo/hafez-logo-colors.webp";
 // Al-Tabib Al-Hafiz Screens (WebP)
-import tabibScreen01 from "../../../assets/case-studies/al-tabib/iPhone 17 - 1.webp";
-import tabibScreen02 from "../../../assets/case-studies/al-tabib/iPhone 17 - 2.webp";
-import tabibScreen03 from "../../../assets/case-studies/al-tabib/iPhone 17 - 3.webp";
-import tabibScreen04 from "../../../assets/case-studies/al-tabib/iPhone 17 - 1099.webp";
-import tabibScreen05 from "../../../assets/case-studies/al-tabib/iPhone 17 - 106.webp";
-import tabibScreen06 from "../../../assets/case-studies/al-tabib/iPhone 17 - 17.webp";
-import tabibScreen07 from "../../../assets/case-studies/al-tabib/iPhone 17 - 18.webp";
-import tabibScreen08 from "../../../assets/case-studies/al-tabib/iPhone 17 - 20.webp";
-import tabibScreen09 from "../../../assets/case-studies/al-tabib/iPhone 17 - 21.webp";
-import tabibScreen10 from "../../../assets/case-studies/al-tabib/iPhone 17 - 28.webp";
-import tabibScreen11 from "../../../assets/case-studies/al-tabib/iPhone 17 - 40.webp";
-import tabibScreen12 from "../../../assets/case-studies/al-tabib/iPhone 17 - 46.webp";
-import tabibScreen13 from "../../../assets/case-studies/al-tabib/iPhone 17 - 49.webp";
-import tabibScreen14 from "../../../assets/case-studies/al-tabib/iPhone 17 - 50.webp";
-import tabibScreen15 from "../../../assets/case-studies/al-tabib/iPhone 17 - 85.webp";
-import tabibScreen16 from "../../../assets/case-studies/al-tabib/iPhone 17 - 86.webp";
-import tabibScreen17 from "../../../assets/case-studies/al-tabib/iPhone 17 - 88.webp";
-import tabibScreen18 from "../../../assets/case-studies/al-tabib/iPhone 17 - 91.webp";
-import tabibScreen19 from "../../../assets/case-studies/al-tabib/iPhone 17 - 96.webp";
+import tabibScreen01 from "@/assets/case-studies/al-tabib/iPhone 17 - 1.webp";
+import tabibScreen02 from "@/assets/case-studies/al-tabib/iPhone 17 - 2.webp";
+import tabibScreen03 from "@/assets/case-studies/al-tabib/iPhone 17 - 3.webp";
+import tabibScreen04 from "@/assets/case-studies/al-tabib/iPhone 17 - 1099.webp";
+import tabibScreen05 from "@/assets/case-studies/al-tabib/iPhone 17 - 106.webp";
+import tabibScreen06 from "@/assets/case-studies/al-tabib/iPhone 17 - 17.webp";
+import tabibScreen07 from "@/assets/case-studies/al-tabib/iPhone 17 - 18.webp";
+import tabibScreen08 from "@/assets/case-studies/al-tabib/iPhone 17 - 20.webp";
+import tabibScreen09 from "@/assets/case-studies/al-tabib/iPhone 17 - 21.webp";
+import tabibScreen10 from "@/assets/case-studies/al-tabib/iPhone 17 - 28.webp";
+import tabibScreen11 from "@/assets/case-studies/al-tabib/iPhone 17 - 40.webp";
+import tabibScreen12 from "@/assets/case-studies/al-tabib/iPhone 17 - 46.webp";
+import tabibScreen13 from "@/assets/case-studies/al-tabib/iPhone 17 - 49.webp";
+import tabibScreen14 from "@/assets/case-studies/al-tabib/iPhone 17 - 50.webp";
+import tabibScreen15 from "@/assets/case-studies/al-tabib/iPhone 17 - 85.webp";
+import tabibScreen16 from "@/assets/case-studies/al-tabib/iPhone 17 - 86.webp";
+import tabibScreen17 from "@/assets/case-studies/al-tabib/iPhone 17 - 88.webp";
+import tabibScreen18 from "@/assets/case-studies/al-tabib/iPhone 17 - 91.webp";
+import tabibScreen19 from "@/assets/case-studies/al-tabib/iPhone 17 - 96.webp";
 
 // Rokhsa Screens (WebP)
-import rokhsaScreen01 from "../../../assets/case-studies/rokhsa/iPhone 17 - 1.webp";
-import rokhsaScreen02 from "../../../assets/case-studies/rokhsa/iPhone 17 - 3.webp";
-import rokhsaScreen03 from "../../../assets/case-studies/rokhsa/iPhone 17 - 2.webp";
-import rokhsaScreen04 from "../../../assets/case-studies/rokhsa/iPhone 17 - 4.webp";
-import rokhsaScreen05 from "../../../assets/case-studies/rokhsa/iPhone 17 - 20.webp";
-import rokhsaScreen06 from "../../../assets/case-studies/rokhsa/iPhone 17 - 15.webp";
-import rokhsaScreen07 from "../../../assets/case-studies/rokhsa/iPhone 17 - 16.webp";
-import rokhsaScreen08 from "../../../assets/case-studies/rokhsa/iPhone 17 - 18.webp";
-import rokhsaScreen09 from "../../../assets/case-studies/rokhsa/iPhone 17 - 19.webp";
-import rokhsaScreen10 from "../../../assets/case-studies/rokhsa/iPhone 17 - 23.webp";
-import rokhsaScreen11 from "../../../assets/case-studies/rokhsa/iPhone 17 - 25.webp";
-import rokhsaScreen12 from "../../../assets/case-studies/rokhsa/iPhone 17 - 6.webp";
-import rokhsaScreen13 from "../../../assets/case-studies/rokhsa/iPhone 17 - 7.webp";
-import rokhsaScreen14 from "../../../assets/case-studies/rokhsa/iPhone 17 - 40.webp";
-import rokhsaScreen15 from "../../../assets/case-studies/rokhsa/iPhone 17 - 46.webp";
-import rokhsaScreen16 from "../../../assets/case-studies/rokhsa/iPhone 17 - 44.webp";
-import rokhsaScreen17 from "../../../assets/case-studies/rokhsa/iPhone 17 - 43.webp";
-import tabibPhoneLeft from "../../../assets/case-studies/mockups/phones/tabib-left.webp";
-import tabibPhoneCenter from "../../../assets/case-studies/mockups/phones/tabib-center.webp";
-import tabibPhoneRight from "../../../assets/case-studies/mockups/phones/tabib-right.webp";
-import rokhsaPhoneLeft from "../../../assets/case-studies/mockups/phones/rokhsa-left.webp";
-import rokhsaPhoneCenter from "../../../assets/case-studies/mockups/phones/rokhsa-center.webp";
-import rokhsaPhoneRight from "../../../assets/case-studies/mockups/phones/rokhsa-right.webp";
+import rokhsaScreen02 from "@/assets/case-studies/rokhsa/iPhone 17 - 3.webp";
+import rokhsaScreen03 from "@/assets/case-studies/rokhsa/iPhone 17 - 2.webp";
+import rokhsaScreen04 from "@/assets/case-studies/rokhsa/iPhone 17 - 4.webp";
+import rokhsaScreen05 from "@/assets/case-studies/rokhsa/iPhone 17 - 20.webp";
+import rokhsaScreen06 from "@/assets/case-studies/rokhsa/iPhone 17 - 15.webp";
+import rokhsaScreen07 from "@/assets/case-studies/rokhsa/iPhone 17 - 16.webp";
+import rokhsaScreen08 from "@/assets/case-studies/rokhsa/iPhone 17 - 18.webp";
+import rokhsaScreen09 from "@/assets/case-studies/rokhsa/iPhone 17 - 19.webp";
+import rokhsaScreen10 from "@/assets/case-studies/rokhsa/iPhone 17 - 23.webp";
+import rokhsaScreen11 from "@/assets/case-studies/rokhsa/iPhone 17 - 25.webp";
+import rokhsaScreen12 from "@/assets/case-studies/rokhsa/iPhone 17 - 6.webp";
+import rokhsaScreen13 from "@/assets/case-studies/rokhsa/iPhone 17 - 7.webp";
+import rokhsaScreen14 from "@/assets/case-studies/rokhsa/iPhone 17 - 40.webp";
+import rokhsaScreen15 from "@/assets/case-studies/rokhsa/iPhone 17 - 46.webp";
+import rokhsaScreen16 from "@/assets/case-studies/rokhsa/iPhone 17 - 44.webp";
+import rokhsaScreen17 from "@/assets/case-studies/rokhsa/iPhone 17 - 43.webp";
+import tabibPhoneLeft from "@/assets/case-studies/mockups/phones/tabib-left.webp";
+import tabibPhoneCenter from "@/assets/case-studies/mockups/phones/tabib-center.webp";
+import tabibPhoneRight from "@/assets/case-studies/mockups/phones/tabib-right.webp";
+import rokhsaPhoneLeft from "@/assets/case-studies/mockups/phones/rokhsa-left.webp";
+import rokhsaPhoneCenter from "@/assets/case-studies/mockups/phones/rokhsa-center.webp";
+import rokhsaPhoneRight from "@/assets/case-studies/mockups/phones/rokhsa-right.webp";
+import tabaro3Mockup from "@/assets/case-studies/mockups/tabaro3-transparent.webp";
+import tabaro3PhoneLeft from "@/assets/case-studies/mockups/phones/tabaro3-left.webp";
+import tabaro3PhoneCenter from "@/assets/case-studies/mockups/phones/tabaro3-center.webp";
+import tabaro3PhoneRight from "@/assets/case-studies/mockups/phones/tabaro3-right.webp";
+import tabaro3Screen01 from "@/assets/case-studies/tabaro3/screen-01-splash.webp";
+import tabaro3Screen02 from "@/assets/case-studies/tabaro3/screen-02-onboarding.webp";
+import tabaro3Screen03 from "@/assets/case-studies/tabaro3/screen-03-login.webp";
+import tabaro3Screen04 from "@/assets/case-studies/tabaro3/screen-04-home.webp";
+import tabaro3Screen05 from "@/assets/case-studies/tabaro3/screen-05-requests.webp";
+import tabaro3Screen06 from "@/assets/case-studies/tabaro3/screen-06-profile.webp";
+import tabaro3Screen07 from "@/assets/case-studies/tabaro3/screen-07-qr.webp";
+import tabaro3Screen08 from "@/assets/case-studies/tabaro3/screen-08-donor-card.webp";
+import tabaro3Screen09 from "@/assets/case-studies/tabaro3/screen-09-report.webp";
+import tabaro3Screen10 from "@/assets/case-studies/tabaro3/screen-10-about.webp";
+import tabaro3Screen11 from "@/assets/case-studies/tabaro3/screen-11-qr-display.webp";
+import tabaro3Screen12 from "@/assets/case-studies/tabaro3/screen-12-donors.webp";
+import tabaro3Screen13 from "@/assets/case-studies/tabaro3/screen-13-request-donors.webp";
+import tabaro3Screen14 from "@/assets/case-studies/tabaro3/screen-14-notifications.webp";
+import tabaro3Screen15 from "@/assets/case-studies/tabaro3/screen-15-appointments.webp";
+import tabaro3Screen16 from "@/assets/case-studies/tabaro3/screen-16-scheduled-appointments.webp";
+import tabaro3Screen17 from "@/assets/case-studies/tabaro3/screen-17-request-details.webp";
+import tabaro3Screen18 from "@/assets/case-studies/tabaro3/screen-18-onboarding-hadith.webp";
+import tabaro3Screen19 from "@/assets/case-studies/tabaro3/screen-19-new-request.webp";
+import tabaro3Screen20 from "@/assets/case-studies/tabaro3/screen-20-donation-history.webp";
+import tabaro3Screen21 from "@/assets/case-studies/tabaro3/screen-21-chronic-conditions.webp";
 import {
   FigmaIcon,
   ReactIcon,
   TypescriptIcon,
   TaillwindIcon,
-} from "../../../constants/Icon";
-import type { CaseStudy } from "../types";
+} from "@/constants/icons";
+import type { CaseStudy } from "@/features/case-studies/types";
 
 export const caseStudies: CaseStudy[] = [
+  {
+    id: "4",
+    slug: "tabaro3-app",
+    title: "App of Tabaro3",
+    arabicTitle: "تطبيق تبرّع — منصة التبرع بالدم",
+    subtitle: "Algerian Blood Donation Mobile Application Design",
+    shortDescription:
+      "A mobile application design connecting blood donors with patients and hospitals across 58 wilayas and 343 public hospitals by wilaya and blood type.",
+    projectType: "Mobile Application",
+    platformType: "app",
+    role: "UI/UX Designer",
+    designResponsibilities: [
+      "User Interface Design",
+      "User Experience Design",
+      "Design System",
+      "Auto Layout",
+      "Components & Variants",
+      "RTL Arabic Typography",
+      "Interactive Prototyping",
+    ],
+    mainDesignFocus:
+      "Urgency-first blood matching, medical eligibility clarity, dual-mode account switching, and calm Arabic RTL hierarchy.",
+    platform: "Mobile Application (iOS & Android)",
+    timeline: "2026",
+    organization: "Algerian Blood Donation Ecosystem (58 Wilayas · 343 Hospitals)",
+    heroImage: tabaro3Mockup,
+    mockupImage: tabaro3Mockup,
+    phoneMockups: {
+      left: tabaro3PhoneLeft,
+      center: tabaro3PhoneCenter,
+      right: tabaro3PhoneRight,
+    },
+    galleryMockups: [
+      {
+        title: "3-Phone Perspective Mockup",
+        image: tabaro3Mockup,
+        caption: "App of Tabaro3 — Splash, Login, and Donor Dashboard",
+      },
+    ],
+    presentationHeading: "Mobile Presentation",
+    tools: [{ label: "Figma", icon: FigmaIcon }],
+
+    overview: {
+      summary:
+        "App of Tabaro3 (تطبيق تبرّع) is a mobile UI/UX design built for an Algerian startup platform connecting blood donors with patients and public hospitals across 58 wilayas and 343 hospitals. The application focuses on reducing friction during urgent blood searches: users register once, switch seamlessly between Donor and Blood Seeker modes, verify medical eligibility before accepting requests, and track appointments and nearby hospital drives.",
+      objectives: [
+        "Design a clear RTL Arabic mobile interface tailored for rapid action during urgent blood requests.",
+        "Enable one-tap switching between Donor mode (وضع المتبرع) and Blood Seeker mode from the same account.",
+        "Surface medical eligibility status, donation history, and upcoming hospital appointments on a single glanceable dashboard.",
+        "Provide urgency-filtered hospital request cards (Urgent, Semi-Urgent, Normal) with bag progress indicators.",
+      ],
+    },
+
+    problemsList: [
+      {
+        title: "Untargeted Blood Appeals",
+        description:
+          "Blood requests shared informally on social media reach people in the wrong wilaya or with incompatible blood types, slowing down urgent matches.",
+      },
+      {
+        title: "Missing Eligibility Verification",
+        description:
+          "Potential donors often accept appeals without checking weight, chronic condition rules, or mandatory post-donation rest periods.",
+      },
+      {
+        title: "Duplicate or Unverified Donations",
+        description:
+          "Without center-level confirmation, hospitals struggle to track whether required blood bags have already been fulfilled.",
+      },
+      {
+        title: "Separate Donor & Seeker Workflows",
+        description:
+          "Users who both donate and occasionally request blood for family members need a unified account rather than separate apps.",
+      },
+    ],
+
+    useCaseDiagram: {
+      systemName: "Tabaro3 Mobile Ecosystem",
+      actors: [
+        {
+          id: "donor",
+          name: "Blood Donor",
+          arabicName: "المتبرع بالدم",
+          role: "Verified Donor",
+          useCases: [
+            "Filter & Accept Matching Hospital Requests",
+            "Check Medical Eligibility & Rest Period",
+            "Track Points, Levels & Donation History",
+            "Confirm Donation via Center QR Scan",
+          ],
+        },
+        {
+          id: "seeker",
+          name: "Blood Seeker / Patient Family",
+          arabicName: "المحتاج للدم",
+          role: "Requester Mode",
+          useCases: [
+            "Switch Account to Blood Seeker Mode",
+            "Submit Wilaya & Blood-Type Request",
+            "Monitor Fulfilled Blood Bags Progress",
+            "Receive Instant Matching Alerts",
+          ],
+        },
+      ],
+    },
+
+    toolsUsed: [
+      {
+        name: "Figma",
+        category: "UI/UX Interface Design",
+        description: "End-to-end mobile screens, Arabic RTL typography system, and interactive components.",
+      },
+      {
+        name: "Auto Layout",
+        category: "Responsive Architecture",
+        description: "Adaptive mobile cards for request urgencies, donor metrics, and hospital timelines.",
+      },
+      {
+        name: "Component Variants",
+        category: "Design System",
+        description: "Reusable urgency badges (عاجل، مستعجل، عادي), filter pills, and bottom navigation states.",
+      },
+      {
+        name: "Interactive Prototyping",
+        category: "Interaction & Workflow",
+        description: "Connected onboarding, login, home dashboard, and request filtering flows.",
+      },
+    ],
+
+    problem: {
+      statement:
+        "Finding compatible blood donors quickly in Algeria relies heavily on fragmented social media posts without wilaya filtering, blood-type matching, or medical eligibility checks.",
+      context:
+        "Across 58 wilayas and 343 public hospitals, patients and their families face stressful delays searching for matching blood bags, while willing donors get overwhelmed by irrelevant notifications.",
+      targetAudience:
+        "Algerian blood donors, patients' families seeking blood bags, and hospital donation centers.",
+      challenges: [
+        {
+          number: "01",
+          title: "No Wilaya or Blood-Type Filtering",
+          description:
+            "Informal appeals are broadcast to everyone, forcing donors to manually check compatibility.",
+        },
+        {
+          number: "02",
+          title: "Eligibility & Rest Period Blind Spots",
+          description:
+            "Donors need immediate visibility into whether they meet weight, health, and cooldown requirements.",
+        },
+        {
+          number: "03",
+          title: "Unclear Fulfillment Progress",
+          description:
+            "Requests stay active even after enough bags are collected, causing wasted hospital trips.",
+        },
+        {
+          number: "04",
+          title: "High-Stress Request Urgency",
+          description:
+            "Hospital requests require clear visual differentiation between urgent (عاجل), semi-urgent (مستعجل), and normal (عادي) cases.",
+        },
+      ],
+    },
+
+    research: {
+      overview:
+        "The UX exploration focused on making critical health information effortless to scan in Arabic RTL: pairing warm medical crimson accents with calm surfaces so urgent hospital requests stand out without overwhelming the donor.",
+      userNeeds: [
+        "Immediate eligibility indicator (مؤهل الآن) and next allowed donation date on the home screen.",
+        "One-tap mode toggle between Donor (وضع المتبرع) and Blood Seeker from the main dashboard.",
+        "Urgency filter chips (الكل، عاجل، مستعجل، عادي) for scanning active hospital appeals.",
+        "Transparent bag fulfillment counters (e.g., 1/3 bags provided) per hospital request.",
+      ],
+      persona: {
+        name: "Ahmed — Active Regular Donor",
+        tagline: "Donor in Constantine (80 kg)",
+        quote:
+          "I want to know right away when a hospital near me needs my blood type, check if I'm eligible after my last donation, and book my slot without endless phone calls.",
+        demographics: [
+          { label: "Location", value: "Constantine, Algeria" },
+          { label: "Role", value: "Regular Blood Donor" },
+          { label: "Platform", value: "iOS & Android Mobile App" },
+          { label: "Coverage", value: "58 Wilayas · 343 Hospitals" },
+        ],
+        goals: [
+          "Receive only blood requests matching his wilaya and blood type.",
+          "Track total donations, next eligible date, and nearby requests at a glance.",
+          "Confirm completed donations cleanly at the hospital via QR code.",
+        ],
+        painPoints: [
+          "Seeing urgent posts too late or from distant wilayas.",
+          "Forgetting exact dates of previous donations and eligibility windows.",
+          "Arriving at a hospital only to learn the required blood bags were already covered.",
+        ],
+        isPlaceholder: false,
+      },
+      journey: [
+        {
+          phase: "01. Onboarding",
+          goal: "Understand platform coverage and mission",
+          action: "Views splash and onboarding introducing 58 wilayas and 343 hospitals coverage",
+          touchpoint: "Splash & Onboarding Screens",
+          experience: "positive",
+        },
+        {
+          phase: "02. Authentication",
+          goal: "Access personal donor/seeker profile",
+          action: "Signs in or creates a single dual-mode account",
+          touchpoint: "Login Screen",
+          experience: "positive",
+        },
+        {
+          phase: "03. Eligibility & Dashboard",
+          goal: "Verify readiness and view upcoming appointment",
+          action: "Checks 'مؤهل الآن' status, total donations, and next hospital appointment",
+          touchpoint: "Home Dashboard",
+          experience: "positive",
+        },
+        {
+          phase: "04. Request Matching",
+          goal: "Find and accept a compatible request",
+          action: "Filters requests by urgency (عاجل / مستعجل / عادي) and taps 'قبول الطلب'",
+          touchpoint: "Requests Feed",
+          experience: "positive",
+        },
+      ],
+      keyInsights: [
+        {
+          number: "01",
+          title: "Eligibility Before Commitment",
+          takeaway:
+            "Surfacing the green 'مؤهل الآن' badge and weight/wilaya profile card reassures donors before they accept a hospital appeal.",
+        },
+        {
+          number: "02",
+          title: "Urgency Color Coding",
+          takeaway:
+            "Color-coded status pills (red for عاجل/مستعجل, neutral grey for عادي) let donors triage critical hospital needs in seconds.",
+        },
+        {
+          number: "03",
+          title: "Fulfillment Progress Transparency",
+          takeaway:
+            "Showing '1/3' bags fulfilled directly on each hospital card prevents duplicate trips and clarifies remaining need.",
+        },
+      ],
+    },
+
+    designProcess: {
+      overview:
+        "Crafted in Figma around a warm medical palette anchored by deep crimson (#B42323), soft rose surfaces, and crisp white cards with generous rounded corners and Arabic RTL alignment.",
+      informationArchitecture: {
+        description:
+          "Streamlined 5-tab mobile architecture keeping donor identity, requests, appointments, records, and profile one tap away.",
+        hierarchy: [
+          {
+            title: "Onboarding & Access",
+            items: [
+              "Branded Splash Screen (تبرّع App Icon & Progress Bar)",
+              "Value Proposition Onboarding (58 Wilayas · 343 Public Hospitals)",
+              "Streamlined Email & Password Sign-In / Sign-Up",
+            ],
+          },
+          {
+            title: "Core Donor & Seeker Experience",
+            items: [
+              "Home Dashboard (Eligibility Badge, Stats, Dual-Mode Toggle, Timeline)",
+              "Hospital Requests Feed (Urgency Filters, Bag Progress, Accept CTA)",
+              "Appointments & QR Confirmation Center",
+              "Records & Profile Settings",
+            ],
+          },
+        ],
+      },
+      userFlow: {
+        description:
+          "Direct path from opening the app to checking eligibility and accepting an urgent blood request.",
+        steps: [
+          "Splash & Onboarding",
+          "Account Login",
+          "Home Dashboard & Eligibility Check",
+          "Filter & Accept Hospital Request",
+        ],
+        nodes: [
+          {
+            step: 1,
+            title: "Onboarding",
+            touchpoint: "Welcome Screen",
+            userAction: "Reads wilaya & hospital network intro and taps 'متابعة'",
+            systemResponse: "Advances to authentication flow",
+          },
+          {
+            step: 2,
+            title: "Sign In",
+            touchpoint: "Login Screen",
+            userAction: "Enters email and password to access unified account",
+            systemResponse: "Loads donor/seeker profile and eligibility state",
+          },
+          {
+            step: 3,
+            title: "Home Overview",
+            touchpoint: "Donor Dashboard",
+            userAction: "Reviews 'مؤهل الآن' status, 14 nearby requests, or switches mode",
+            systemResponse: "Displays personalized wilaya metrics and donation timeline",
+          },
+          {
+            step: 4,
+            title: "Request Acceptance",
+            touchpoint: "Requests Feed",
+            userAction: "Filters by 'عاجل' and taps 'قبول الطلب' on Mustapha Pacha Hospital card",
+            systemResponse: "Reserves donor slot and updates appointment schedule",
+          },
+        ],
+      },
+      wireframes: {
+        description:
+          "Structured around card-based RTL layouts with high-contrast action buttons and clear numeric indicators.",
+        points: [
+          "Thumb-reachable bottom pill navigation bar with active label highlight.",
+          "Clear 3-column summary row for next appointment, total donations, and nearby requests.",
+          "Consistent hospital request card anatomy: hospital name, wilaya, bag progress, timestamp, and urgency badge.",
+        ],
+      },
+      designSystem: [
+        {
+          category: "Color Palette",
+          description: "Medical crimson primary paired with soft rose backgrounds and calm white cards.",
+          details: [
+            "Primary Crimson: #B42323 (Primary CTAs, Brand Icon & Urgent Highlights)",
+            "Soft Rose Tint: #FDF2F4 (User Info & Warm Contextual Surfaces)",
+            "Eligibility Emerald: #16A34A (مؤهل الآن Active Eligibility Pill)",
+            "Canvas Light: #F8F9FA / #FFFFFF (High-legibility Card Surfaces)",
+          ],
+        },
+        {
+          category: "Typography Scale",
+          description: "Clean modern Arabic geometric sans-serif optimized for RTL readability and numerals.",
+          details: [
+            "Bold Display Headings: Clear section titles ('مرحباً، أحمد', 'تسجيل الدخول', 'الطلبات').",
+            "Compact Metric Numerals: High-contrast tabular values for bag counts (1/3) and dates.",
+            "Muted Metadata: Subtle grey labels for timestamps, wilaya names, and helper prompts.",
+          ],
+        },
+        {
+          category: "Auto Layout & Components",
+          description: "Modular Figma components built with Auto Layout for consistent spacing across screens.",
+          details: [
+            "Hospital Request Cards with urgency tag variants (عاجل، مستعجل، عادي).",
+            "Filter Chip Row with active crimson state and filter drawer trigger.",
+            "Floating Bottom Navigation Bar with active pill indicator.",
+          ],
+        },
+      ],
+      componentsAndVariants: {
+        description:
+          "Built reusable mobile UI components in Figma covering onboarding, authentication, dashboard cards, and urgency badges.",
+        items: [
+          "Urgency Pills: عاجل (Red dot + rose tint), مستعجل (Red dot + light border), عادي (Grey dot).",
+          "Metric Tiles: Next donation date, Total donations, Nearby matching requests.",
+          "Mode Switch Banner: Current mode indicator + 'تبديل الوضع' action pill.",
+          "Bottom Tab Bar: Home (الرئيسية), Requests (الطلبات), Appointments, Records, Profile.",
+        ],
+      },
+      interactivePrototyping: {
+        description:
+          "Connected user flows across splash, onboarding, login, home dashboard, and request filtering.",
+        features: [
+          "Onboarding progression with pagination dot indicator.",
+          "Dashboard mode toggle and bottom tab switching between Home and Requests.",
+          "Urgency filter selection updating the visible hospital request list.",
+        ],
+      },
+    },
+
+    solution: {
+      headline: "Compassionate, Urgent-Ready Blood Donation Experience",
+      description:
+        "App of Tabaro3 pairs clean Arabic RTL typography with focused workflows—helping donors verify eligibility, track appointments, and respond to matching hospital blood requests across Algeria.",
+      screens: [
+        {
+          id: "tabaro3-screen-1",
+          number: "01",
+          title: "Branded Splash Screen",
+          arabicTitle: "شاشة البداية (تبرّع)",
+          subtitle: "Minimalist app launch featuring the Tabaro3 emblem and loading bar",
+          category: "Brand Identity",
+          description:
+            "Clean white launch screen centered on the crimson Tabaro3 calligraphy and heartbeat icon with a minimal progress indicator.",
+          uxHighlights: [
+            "Instant brand recognition with the Arabic 'تبرّع' emblem and ECG pulse motif.",
+            "Distraction-free white canvas creating a calm medical first impression.",
+            "Subtle two-tone progress bar communicating app initialization.",
+          ],
+          image: tabaro3Screen01,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-2",
+          number: "02",
+          title: "Network Coverage Onboarding",
+          arabicTitle: "مرحباً بك في منصة التبرع بالدم",
+          subtitle: "Introducing nationwide coverage across 58 wilayas and 343 public hospitals",
+          category: "Onboarding & Auth",
+          description:
+            "Welcomes new users with a custom blood bag and drop illustration, clearly explaining single-registration matching by wilaya and blood type.",
+          uxHighlights: [
+            "Highlights national scale: 58 wilayas and 343 public hospitals.",
+            "Clear value proposition: register once to receive only compatible requests.",
+            "High-contrast crimson 'متابعة' CTA paired with pagination dots.",
+          ],
+          image: tabaro3Screen02,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-3",
+          number: "03",
+          title: "Streamlined Mobile Sign-In",
+          arabicTitle: "تسجيل الدخول",
+          subtitle: "Clean authentication portal with medical checklist illustration",
+          category: "Onboarding & Auth",
+          description:
+            "Minimalist sign-in screen featuring rounded email and password fields, RTL field icons, and direct account creation link.",
+          uxHighlights: [
+            "Medical clipboard and blood sample illustration reinforcing trust and safety.",
+            "Generous rounded pill inputs ('الايميل', 'كلمة المرور') for effortless mobile typing.",
+            "Clear secondary link ('ليس لديك حساب؟ إنشاء حساب') for new donors.",
+          ],
+          image: tabaro3Screen03,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-4",
+          number: "04",
+          title: "Donor Home Dashboard",
+          arabicTitle: "الصفحة الرئيسية ولوحة المتبرع",
+          subtitle: "Eligibility status, donation stats, dual-mode switch, and hospital timeline",
+          category: "Donor Dashboard",
+          description:
+            "Central donor hub showing medical eligibility ('مؤهل الآن'), motivational Hadith banner, 3 key metrics, donor/seeker mode toggle, user details (weight & wilaya), and donation timeline.",
+          uxHighlights: [
+            "Instant green 'مؤهل الآن' badge confirming readiness before accepting requests.",
+            "One-tap 'تبديل الوضع' button switching between Donor and Blood Seeker modes.",
+            "Visual timeline linking last donation (27 Nov 2026) and upcoming appointment at Mustapha Pacha Hospital.",
+          ],
+          image: tabaro3Screen04,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-5",
+          number: "05",
+          title: "Hospital Blood Requests Feed",
+          arabicTitle: "الطلبات والمطابقة حسب الأولوية",
+          subtitle: "Urgency-filtered requests with bag fulfillment counters and quick acceptance",
+          category: "Matching & Requests",
+          description:
+            "Displays matching hospital blood requests with filter chips (الكل، عاجل، مستعجل، عادي), fulfilled bag counts (1/3), scheduled time, and one-tap 'قبول الطلب' action.",
+          uxHighlights: [
+            "Color-coded urgency badges distinguishing عاجل, مستعجل, and عادي requests.",
+            "Real-time fulfillment ratio ('تم توفير 1 من 3 أكياس' / 1/3) on every card.",
+            "Persistent bottom tab bar keeping Requests and Home one tap apart.",
+          ],
+          image: tabaro3Screen05,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-6",
+          number: "06",
+          title: "Dual-Mode User Profile",
+          arabicTitle: "الملف الشخصي وتبديل الوضع",
+          subtitle: "Switch between Donor and Blood Seeker modes with availability control",
+          category: "Profile & Modes",
+          description:
+            "User profile screen showing current active mode ('محتاج للدم' / 'متبرع'), instant mode switcher button, contact details, and an active/unavailable availability toggle.",
+          uxHighlights: [
+            "Clear 'الوضع الحالي' card with one-tap 'تبديل الوضع' switch between Donor and Seeker.",
+            "Availability toggle ('حالة الحساب: نشط / غير متاح حالياً') giving donors full control over alerts.",
+            "Clean grouped account metadata for phone number and email.",
+          ],
+          image: tabaro3Screen06,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-7",
+          number: "07",
+          title: "QR Donation Verification Scanner",
+          arabicTitle: "مسح رمز التبرع QR",
+          subtitle: "Camera QR scan and manual code entry to verify each blood donation once",
+          category: "QR & Gamification",
+          description:
+            "Dedicated QR verification screen allowing donors to scan the donation center's QR code or enter the code manually to confirm completion without duplicate counting.",
+          uxHighlights: [
+            "High-contrast crimson scan frame focusing attention on camera verification.",
+            "Fallback manual code input ('الصق الرمز هنا أو امسحه بالكاميرا') for accessibility.",
+            "Primary 'تأكيد التبرع' action confirming the blood bag directly at the center.",
+          ],
+          image: tabaro3Screen07,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-8",
+          number: "08",
+          title: "Donor Card, Points & Levels",
+          arabicTitle: "بطاقة المتبرع بالنقاط والمستويات",
+          subtitle: "Gamified donor progression across levels, badges, and points",
+          category: "QR & Gamification",
+          description:
+            "Interactive donor identity card featuring a custom mascot, progression arc, level badges (قطرة أمل، متبرع نشط، متبرع ملتزم، متبرع متميز), and points milestone bar.",
+          uxHighlights: [
+            "Playful purple accent palette and friendly mascot encouraging repeat blood donations.",
+            "Visual trophy milestones rewarding committed donors across five progression tiers.",
+            "Clear points counter ('18 نقطة') and completed milestone progress bar.",
+          ],
+          image: tabaro3Screen08,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-9",
+          number: "09",
+          title: "Admin Issue Reporting Log",
+          arabicTitle: "إبلاغ الإدارة ومتابعة القضايا",
+          subtitle: "Transparent tracking of submitted reports with resolution status badges",
+          category: "Support & Info",
+          description:
+            "Displays user-submitted reports and support issues chronologically with clear status pills ('تمت المعالجة' and 'قيد الانتظار') and timestamps.",
+          uxHighlights: [
+            "Clean chronological cards listing each issue summary and submission timestamp.",
+            "Status pills distinguishing resolved ('تمت المعالجة') and pending ('قيد الانتظار') reports.",
+            "Consistent top back/notification header and bottom profile tab state.",
+          ],
+          image: tabaro3Screen09,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-10",
+          number: "10",
+          title: "About App & Developer Contact",
+          arabicTitle: "معلومات التطبيق والتواصل مع المطور",
+          subtitle: "Platform mission statement, version 1.0 details, and direct support card",
+          category: "Support & Info",
+          description:
+            "Presents the Tabaro3 brand identity, version 1.0 information, humanitarian mission overview, and a dedicated developer contact card for inquiries or bug reports.",
+          uxHighlights: [
+            "Centered Tabaro3 calligraphy and version badge establishing product transparency.",
+            "Readable multi-paragraph mission card explaining how the app connects donors and patients.",
+            "Dedicated 'التواصل مع المطور' card guiding users to report bugs or suggestions.",
+          ],
+          image: tabaro3Screen10,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-11",
+          number: "11",
+          title: "Personal Donation QR Code",
+          arabicTitle: "عرض رمز التبرع QR",
+          subtitle: "Display personal QR badge at the hospital donation center for instant verification",
+          category: "QR & Gamification",
+          description:
+            "Generates a high-contrast personal QR code for the donor to present at the donation center so staff can verify and log the donation accurately.",
+          uxHighlights: [
+            "Crisp oversized QR code ensuring fast camera scanning under hospital lighting.",
+            "Concise instruction ('اعرض رمز QR الخاص بك لإتمام عملية التبرع') removing ambiguity.",
+            "Prevents duplicate counting of blood bags once scanned at the center.",
+          ],
+          image: tabaro3Screen11,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-12",
+          number: "12",
+          title: "Donors Activity & History",
+          arabicTitle: "قائمة المتبرعين وسجل التبرع",
+          subtitle: "Filterable directory of accepted and completed blood donors",
+          category: "Matching & Requests",
+          description:
+            "Displays matched donors with filter tabs (الكل، المقبولون، المكتملون), donor name, hospital center, donation timestamp, and 'أتم التبرع' status badge.",
+          uxHighlights: [
+            "Three-state filter chips separating all, accepted, and completed donors.",
+            "Clean card layout highlighting hospital name, donor full name, and donation date.",
+            "Soft rose 'أتم التبرع' status badge confirming verified completion.",
+          ],
+          image: tabaro3Screen12,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-13",
+          number: "13",
+          title: "Seeker Request Donors View",
+          arabicTitle: "تفاصيل الطلب (المتبرعون)",
+          subtitle: "Blood Seeker mode screen tracking donors responding to a specific appeal",
+          category: "Matching & Requests",
+          description:
+            "Dedicated Blood Seeker ('طلباتي') view allowing patients or families to monitor every donor who accepted or completed their blood request.",
+          uxHighlights: [
+            "Seamless alignment with Seeker mode bottom navigation ('طلباتي').",
+            "Filterable donor status pills ('المقبولون', 'المكتملون') for real-time tracking.",
+            "Consistent card structure displaying hospital center and completion timestamp.",
+          ],
+          image: tabaro3Screen13,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-14",
+          number: "14",
+          title: "Instant Notification Center",
+          arabicTitle: "مركز الإشعارات والتنبيهات",
+          subtitle: "Searchable feed for urgent blood requests, drives, and system updates",
+          category: "Donor Dashboard",
+          description:
+            "Central notification feed with live search bar and categorized alert badges ('إشعار نظام' and 'إشعار توعوي/حملة') keeping donors informed of local blood drives.",
+          uxHighlights: [
+            "Top search input ('ابحث عن الاشعارات...') for quickly locating past alerts.",
+            "Categorized pill tags distinguishing system alerts from awareness/blood drive campaigns.",
+            "Scannable timestamped cards notifying users of nearby campaigns.",
+          ],
+          image: tabaro3Screen14,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-15",
+          number: "15",
+          title: "Appointments Empty State",
+          arabicTitle: "صفحة المواعيد (الحالة الفارغة)",
+          subtitle: "Helpful empty state guiding users to browse open requests and book a slot",
+          category: "Donor Dashboard",
+          description:
+            "Friendly empty-state screen for the Appointments tab ('المواعيد') encouraging donors with no scheduled visits to browse open blood requests and reserve an appointment.",
+          uxHighlights: [
+            "Clean medical clipboard illustration maintaining visual continuity with onboarding.",
+            "Clear supportive copy ('لا توجد مواعيد قادمة') explaining the next step.",
+            "Active 'المواعيد' bottom navigation pill anchoring user orientation.",
+          ],
+          image: tabaro3Screen15,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-16",
+          number: "16",
+          title: "Scheduled Donation Appointments",
+          arabicTitle: "المواعيد المجدولة ومسح الرمز",
+          subtitle: "Active hospital appointments with cancellation and direct QR verification",
+          category: "Donor Dashboard",
+          description:
+            "Lists upcoming donation appointments showing hospital center, urgency badge, fulfilled bag count (1/3), scheduled time, cancellation button ('إلغاء الموعد'), and quick QR scan trigger ('مسح رمز التبرع').",
+          uxHighlights: [
+            "Direct 'مسح رمز التبرع' action row on every appointment card for arrival check-in.",
+            "Clear 'إلغاء الموعد' button allowing donors to free slots if plans change.",
+            "Consistent urgency pill and bag fulfillment progress right inside the schedule.",
+          ],
+          image: tabaro3Screen16,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-17",
+          number: "17",
+          title: "Blood Request Full Details",
+          arabicTitle: "تفاصيل الطلب الكاملة",
+          subtitle: "Comprehensive patient compatibility card with blood type, status, and accept action",
+          category: "Matching & Requests",
+          description:
+            "Detailed breakdown of an urgent hospital appeal displaying request target ('لشخص آخر'), request status, patient name, required blood type (A+), gender, and age before donor acceptance.",
+          uxHighlights: [
+            "Structured icon-led detail rows for blood type, age, gender, and request type.",
+            "Top summary card preserving hospital name, timestamp, and 'قبول الطلب' CTA.",
+            "Clean grouped white sections separating request metadata from patient details.",
+          ],
+          image: tabaro3Screen17,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-18",
+          number: "18",
+          title: "Humanitarian Inspiration Onboarding",
+          arabicTitle: "التهيئة وتحفيز ثقافة التبرع",
+          subtitle: "Visual medical collage and prophetic Hadith highlighting the value of saving lives",
+          category: "Onboarding & Auth",
+          description:
+            "Second onboarding step combining a clean grid of blood donation illustrations with an inspiring Hadith quote encouraging life-saving community solidarity.",
+          uxHighlights: [
+            "Balanced 3×3 medical illustration collage communicating healthcare trust.",
+            "Centered Arabic Hadith typography reinforcing humanitarian motivation.",
+            "Middle pagination dot state leading smoothly toward sign-in.",
+          ],
+          image: tabaro3Screen18,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-19",
+          number: "19",
+          title: "Create New Blood Request",
+          arabicTitle: "إنشاء طلب دم جديد",
+          subtitle: "Guided Seeker form for submitting self or third-party patient blood appeals",
+          category: "Matching & Requests",
+          description:
+            "Step-by-step Blood Seeker submission form supporting requests for oneself ('طلب لنفسي') or another patient ('طلب لشخص آخر'), capturing blood type, gender, birth date, weight, and chronic conditions.",
+          uxHighlights: [
+            "Clear two-step structure: requester target selection followed by patient details.",
+            "Dropdown selectors for blood group, gender, and birth date minimizing input errors.",
+            "Integrated link to chronic conditions screening right inside the form.",
+          ],
+          image: tabaro3Screen19,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-20",
+          number: "20",
+          title: "Completed Donation History",
+          arabicTitle: "سجل التبرعات والنقاط",
+          subtitle: "Chronological record of verified donations and earned reward points",
+          category: "QR & Gamification",
+          description:
+            "Archive of completed blood donations displaying hospital center, wilaya, recipient name, donation timestamp, and earned gamification points (+8).",
+          uxHighlights: [
+            "Highlights '+8' points earned per verified donation directly in crimson text.",
+            "Clean chronological cards tracking every past hospital contribution.",
+            "Anchored under the 'التبرعات' bottom navigation tab for fast personal review.",
+          ],
+          image: tabaro3Screen20,
+          aspectRatio: "app",
+        },
+        {
+          id: "tabaro3-screen-21",
+          number: "21",
+          title: "Medical Eligibility & Chronic Conditions",
+          arabicTitle: "فحص الأهلية والأمراض المزمنة",
+          subtitle: "Checklist and free-text input ensuring donor safety before accepting requests",
+          category: "Profile & Modes",
+          description:
+            "Medical eligibility screen enabling users to declare chronic conditions via checkboxes or add custom conditions ('حالات أخرى', up to 500 chars) with Save and Clear actions.",
+          uxHighlights: [
+            "High-contrast checked/unchecked states for quick medical condition selection.",
+            "500-character 'حالات أخرى' text area capturing unlisted health conditions.",
+            "Clear primary 'حفظ' and secondary 'محو' buttons for confident record updates.",
+          ],
+          image: tabaro3Screen21,
+          aspectRatio: "app",
+        },
+      ],
+      coreFeatures: [
+        {
+          title: "Wilaya & Blood-Type Matching",
+          arabicTitle: "مطابقة حسب الولاية وفصيلة الدم",
+          description:
+            "Connects donors only to compatible requests across 58 wilayas and 343 public hospitals, prioritizing urgent appeals first.",
+          impact: "Eliminates irrelevant notifications and speeds up critical hospital matches.",
+        },
+        {
+          title: "Dual-Mode Single Account",
+          arabicTitle: "حساب واحد بوضعين",
+          description:
+            "Users switch effortlessly between Donor (وضع المتبرع) and Blood Seeker directly from their dashboard or profile.",
+          impact: "Unified user experience serving both blood donors and patients' families.",
+        },
+        {
+          title: "Medical Eligibility & QR Confirmation",
+          arabicTitle: "فحص الأهلية وتأكيد برمز QR",
+          description:
+            "Displays readiness based on weight, health rules, and rest period, paired with center QR verification so each bag is counted once.",
+          impact: "Protects donor health and ensures accurate hospital fulfillment tracking.",
+        },
+      ],
+    },
+
+    reflection: {
+      challenges: [
+        "Balancing urgency with calm medical clarity: Blood donation appeals are time-critical, yet the interface needed to feel reassuring rather than alarming.",
+        "Presenting rich medical and scheduling metadata (eligibility, weight, wilaya, donation timeline, and bag counts) cleanly on compact mobile viewports.",
+        "Designing a cohesive Arabic RTL flow supporting two distinct account modes inside one unified navigation structure.",
+      ],
+      approaches: [
+        {
+          challenge: "Preventing Visual Overload on Urgent Feeds",
+          approach: "Used soft white cards with subtle borders and reserved strong crimson fills strictly for primary actions and urgent badges.",
+        },
+        {
+          challenge: "Supporting Two Roles in One App",
+          approach: "Placed an explicit current-mode banner with a one-tap 'تبديل الوضع' button directly on the home screen.",
+        },
+      ],
+      learnings: [
+        "Surfacing eligibility ('مؤهل الآن') and fulfillment ratios ('1/3') upfront builds trust and prevents wasted hospital visits.",
+        "Consistent Arabic RTL spacing and pill-shaped filter controls make triage tasks noticeably faster on mobile.",
+      ],
+      improvements: [
+        "Add interactive QR scanner and donor level/badge progression screens to the mobile case study gallery.",
+        "Include Blood Seeker mode screens showing request creation and live donor tracking.",
+      ],
+    },
+  },
   {
     id: "1",
     slug: "al-tabib-al-hafiz",
@@ -904,7 +1718,7 @@ export const caseStudies: CaseStudy[] = [
       "A dedicated cloud web platform designed to streamline Quran memorization, coordinate academic halaqat, and connect students with certified instructors.",
     projectType: "Responsive Web Platform",
     platformType: "web",
-    presentationHeading: "Web Presentation",
+    presentationHeading: "Web & Brand Presentation",
     role: "UI/UX Designer",
     designResponsibilities: [
       "User Interface Design",
@@ -919,7 +1733,7 @@ export const caseStudies: CaseStudy[] = [
       "Serene spiritual aesthetic, structured halaqat administration, and frictionless inquiry workflows for academic reciters.",
     platform: "Responsive Web (Desktop & Tablet)",
     timeline: "2026",
-    organization: "Faculty of Medicine & Quranic Circles (كلية الطب والمراكز القرآنية)",
+    organization: "Quranic Circles (المدارس القرآنية)",
     heroImage: hafezMockup,
     mockupImage: hafezMockup,
     framedMockupImage: hafezFramed,
@@ -929,9 +1743,19 @@ export const caseStudies: CaseStudy[] = [
     },
     galleryMockups: [
       {
-        title: "Transparent Dual-Laptop Presentation",
+        title: "Dual-Laptop Web Presentation",
         image: hafezMockup,
         caption: "Hi-Fi MacBook Pro Web Mockup in Figma (Node 595:449)",
+      },
+      {
+        title: "Hafez Brand Identity & Logo Showcase",
+        image: hafezLogoHero,
+        caption: "Visual Identity & Arabic Calligraphy Typography on Behance",
+      },
+      {
+        title: "Color Palette & Visual Tokens",
+        image: hafezLogoColors,
+        caption: "Dark Teal Blue (#1A5A81) & Golden Beige (#CAB178)",
       },
       {
         title: "Framed Presentation Showcase",
@@ -950,11 +1774,12 @@ export const caseStudies: CaseStudy[] = [
       "https://www.linkedin.com/posts/ahmed-loucif-757854342_Ui/Ux Design-uidesign-uxdesign-activity-7492710718945943552-9YBE",
     figmaLink:
       "https://www.figma.com/design/hx4E6cZLWqvRjPWsZ5nXpN/my-portfolio?node-id=595-449&t=4FLL2zwFHHIvH7Z5-4",
+    behanceLink: "https://www.behance.net/gallery/256578087/_",
 
     // 01 — Project Overview
     overview: {
       summary:
-        "7afez Web (منصة حافظ) is the desktop web extension of the Quran memorization ecosystem, designed to provide a comprehensive, distraction-free environment for medical students, reciters, and study circle supervisors. While mobile devices excel at quick daily revisions on the go, the web platform serves as the central operational hub: managing study circle schedules, exploring institutional halaqat, submitting inquiries, and fostering a structured daily habit with the Holy Quran.",
+        "7afez Web (منصة حافظ) is the desktop web extension of the Quran memorization ecosystem, designed to provide a comprehensive, distraction-free environment for students, reciters, and study circle supervisors. While mobile devices excel at quick daily revisions on the go, the web platform serves as the central operational hub: managing study circle schedules, exploring institutional halaqat, submitting inquiries, and fostering a structured daily habit with the Holy Quran.",
       objectives: [
         "Create a harmonious, culturally resonant Arabic design system centered on serene deep-teal and warm golden accents.",
         "Provide a clear, conversion-optimized landing page articulating the platform's mission, circle features, and institutional benefits.",
@@ -983,7 +1808,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     problem: {
       statement:
-        "Medical students and reciters balancing demanding academic coursework struggle with fragmented communication and cluttered tools that fail to support consistent, distraction-free Quran revision and halaqat coordination.",
+        "Students and reciters balancing demanding academic coursework struggle with fragmented communication and cluttered tools that fail to support consistent, distraction-free Quran revision and halaqat coordination.",
       context:
         "Rigorous university curricula leave minimal discretionary time. Physical recitation circles require digital coordination to maintain attendance, log progress, and connect students with qualified sheikhs through a dependable, accessible platform.",
       targetAudience:
@@ -1352,6 +2177,57 @@ export const caseStudies: CaseStudy[] = [
           category: "Communication & Support",
           aspectRatio: "web",
         },
+        {
+          id: "7afez-logo-hero",
+          number: "03",
+          title: "Brand Identity & Arabic Calligraphy Logo",
+          arabicTitle: "هوية منصة حافظ — الشعار والخط العربي الأصيل",
+          subtitle: "Harmonious fusion of Quranic sacred geometry, the open book, and classic calligraphy",
+          category: "Brand Identity",
+          description:
+            "Custom brandmark designed for Hafez Platform, integrating the letter 'ح' with an open Quran upon a reading stand, rendered in elegant spiritual proportions.",
+          uxHighlights: [
+            "Bespoke Arabic letterform craft communicating reverence and academic rigor.",
+            "Integrated open Quran icon signifying direct engagement with the scripture.",
+            "Complete Behance design showcase documenting the design methodology.",
+          ],
+          image: hafezLogoHero,
+          aspectRatio: "web",
+        },
+        {
+          id: "7afez-logo-identity",
+          number: "04",
+          title: "Brand Philosophy & Mission Typography",
+          arabicTitle: "فلسفة الهوية ورسالة المنظومة",
+          subtitle: "Digital platform empowering the Quran memorization journey with daily consistency",
+          category: "Brand Identity",
+          description:
+            "Typography and mission statement presentation: 'حافظ منصة رقمية تساعد على تنظيم رحلة حفظ القرآن الكريم ومراجعته، من خلال متابعة التقدم، تنظيم المهام، وبناء عادة يومية مستمرة مع كتاب الله.'",
+          uxHighlights: [
+            "Modern balanced Arabic typeface pairing.",
+            "Watermark Quranic typographic background.",
+            "Focused mission articulation for educational institutions.",
+          ],
+          image: hafezLogoIdentity,
+          aspectRatio: "web",
+        },
+        {
+          id: "7afez-logo-colors",
+          number: "05",
+          title: "Design Tokens & Brand Color Palette",
+          arabicTitle: "ألوان الشعار وتوكنز الهوية البصرية",
+          subtitle: "Dark Teal Blue (#1A5A81) and Golden Beige (#CAB178)",
+          category: "Brand Identity",
+          description:
+            "Core color tokens establishing the serene spiritual atmosphere of the platform: Dark Teal Blue (RGB: 26, 90, 129) evoking trust and focus, paired with Golden Beige (RGB: 202, 177, 120) reflecting warmth and noble tradition.",
+          uxHighlights: [
+            "WCAG AAA compliance against clean neutral backgrounds.",
+            "Accessible high-contrast palette.",
+            "Shared color tokens mapped directly from Figma into Tailwind CSS.",
+          ],
+          image: hafezLogoColors,
+          aspectRatio: "web",
+        },
       ],
     },
 
@@ -1401,24 +2277,23 @@ export const caseStudies: CaseStudy[] = [
     slug: "rokhsa",
     title: "Rokhsa — Smart Driving School Platform",
     arabicTitle: "رخصة — منصة ذكية لمدارس تعليم السياقة",
-    subtitle: "Modern Web Dashboard & Mobile Ecosystem for Driving Education",
+    subtitle: "Modern Mobile Ecosystem for Driving Education",
     shortDescription:
-      "A smart platform that digitizes driving school operations, lesson bookings, and student tracking.",
-    projectType: "Web App & Mobile Platform",
-    platformType: "web",
+      "A smart mobile platform that digitizes driving school operations, lesson bookings, and student tracking.",
+    projectType: "Mobile Application",
+    platformType: "app",
     role: "UI/UX Designer",
     designResponsibilities: [
       "User Research",
       "User Interface Design",
       "User Experience Design",
       "Design System & Tokens",
-      "Responsive Desktop Dashboard",
       "Learner Mobile App",
       "Figma High-Fidelity Prototype",
     ],
     mainDesignFocus:
-      "Dual-interface architecture digitizing driving school operations across desktop management and mobile student booking.",
-    platform: "Responsive Web & Mobile",
+      "Mobile ecosystem digitizing driving school operations, lesson booking, and candidate tracking.",
+    platform: "Mobile Application (iOS & Android)",
     timeline: "2026",
     organization: "Driving Education Ecosystem",
     heroImage: rokhsaMockup,
@@ -1441,14 +2316,14 @@ export const caseStudies: CaseStudy[] = [
         caption: "Framed Portfolio Showcase",
       },
     ],
-    presentationHeading: "Driving School Platform",
+    presentationHeading: "Mobile Presentation",
     tools: [{ label: "Figma", icon: FigmaIcon }],
     liveDemo:
-      "https://www.linkedin.com/posts/ahmed-loucif-757854342_Ui/Ux Design-uxdesign-figma-ugcPost-7490915921327198208-KWqx/",
+      "https://lnkd.in/p/dz_eNQ82",
     figmaLink:
       "https://www.figma.com/design/hx4E6cZLWqvRjPWsZ5nXpN/my-portfolio?node-id=585-131",
     linkedin:
-      "https://www.linkedin.com/posts/ahmed-loucif-757854342_Ui/Ux Design-uxdesign-figma-ugcPost-7490915921327198208-KWqx/",
+      "https://lnkd.in/p/dz_eNQ82",
 
     // 01 — Overview
     overview: {
@@ -1824,42 +2699,8 @@ export const caseStudies: CaseStudy[] = [
         "Rokhsa delivers an end-to-end digital experience that brings efficiency, transparency, and pride to driving schools in Algeria. The platform seamlessly bridges admin oversight with student convenience.",
       screens: [
         {
-          id: "rokhsa-screen-1",
-          number: "01",
-          title: "Centralized Web Management Dashboard",
-          arabicTitle: "لوحة التحكم السحابية لإدارة المدرسة",
-          subtitle: "All driving school operations in one unified desktop command center",
-          category: "Desktop Web Platform",
-          description:
-            "The web dashboard enables school administrators to manage candidates, assign instructors, monitor vehicle fleets, and review real-time revenue and exam pass rates from any browser.",
-          uxHighlights: [
-            "High-impact Arabic branding banner: 'إدارة مدرستك من مكان واحد'.",
-            "At-a-glance metrics for candidates, exams, payments, and appointments.",
-            "Direct action button 'سجل الآن' with responsive web scaling.",
-          ],
-          image: rokhsaImg,
-          aspectRatio: "web",
-        },
-        {
-          id: "rokhsa-screen-2",
-          number: "02",
-          title: "Rokhsa Mobile Launch Screen",
-          arabicTitle: "شاشة البداية — هوية تطبيق رخصة",
-          subtitle: "Modern steering wheel monogram against deep navy canvas",
-          category: "Onboarding & Auth",
-          description:
-            "The launch screen establishes the modern brand identity of Rokhsa with a clean steering wheel monogram on deep dark blue.",
-          uxHighlights: [
-            "High-contrast brand mark against dark slate background (#0E2841).",
-            "Zero loading delay, smoothly transitioning to school welcome onboarding.",
-            "Instant platform recognition across driving schools in Algeria.",
-          ],
-          image: rokhsaScreen01,
-          aspectRatio: "app",
-        },
-        {
           id: "rokhsa-screen-3",
-          number: "03",
+          number: "01",
           title: "Driving School Value Onboarding",
           arabicTitle: "مرحباً بك في مدرستك الرقمية",
           subtitle: "Empowering school managers to digitize candidates and payments",
@@ -1876,7 +2717,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           id: "rokhsa-screen-4",
-          number: "04",
+          number: "02",
           title: "Secure Administrator Mobile Login",
           arabicTitle: "تسجيل الدخول لإدارة مدرستك",
           subtitle: "Role-based authentication for school owners and instructors",
@@ -1893,7 +2734,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           id: "rokhsa-screen-5",
-          number: "05",
+          number: "03",
           title: "Mobile Command Center Dashboard",
           arabicTitle: "لوحة التحكم الرئيسية عبر الهاتف",
           subtitle: "Enrolled candidates (426), vehicle fleet, and live activity feed",
@@ -1910,7 +2751,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           id: "rokhsa-screen-6",
-          number: "06",
+          number: "04",
           title: "Modular Operations Navigation Drawer",
           arabicTitle: "القائمة الجانبية وإدارة الأقسام",
           subtitle: "Fast access to exams, packages, assistants, and timetables",
@@ -1927,7 +2768,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           id: "rokhsa-screen-7",
-          number: "07",
+          number: "05",
           title: "Driving Lesson Category Selector",
           arabicTitle: "اختيار نوع الحصة التدريبية",
           subtitle: "Code de la route, Maneuvers (Circuit), or Road Driving (Circulation)",
@@ -1944,7 +2785,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           id: "rokhsa-screen-8",
-          number: "08",
+          number: "06",
           title: "Live In-Car Driving Lesson Timer",
           arabicTitle: "عداد الحصة التدريبية المباشر",
           subtitle: "Precision stopwatch ensuring candidates receive mandated road time",
@@ -1961,7 +2802,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           id: "rokhsa-screen-9",
-          number: "09",
+          number: "07",
           title: "Candidate Selection for Practical Drive",
           arabicTitle: "اختيار الطالب للجلسة التدريبية",
           subtitle: "Searchable directory of enrolled learners with Category B filters",
@@ -1978,7 +2819,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           id: "rokhsa-screen-10",
-          number: "10",
+          number: "08",
           title: "Archive of Completed Driving Lessons",
           arabicTitle: "سجل الحصص التدريبية المنتهية",
           subtitle: "Archived ledger of driving hours and completed student lessons",
@@ -1995,7 +2836,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           id: "rokhsa-screen-11",
-          number: "11",
+          number: "09",
           title: "Official State Exam Candidates Ledger",
           arabicTitle: "قائمة المترشحين للامتحان والنتائج",
           subtitle: "Pass/Fail results across Highway Code, Circuit, and Road Drive",
@@ -2012,7 +2853,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           id: "rokhsa-screen-12",
-          number: "12",
+          number: "10",
           title: "Create New State Exam Session",
           arabicTitle: "إضافة موعد امتحان جديد",
           subtitle: "Scheduling state driving exams with licensing authority dates",
@@ -2029,7 +2870,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           id: "rokhsa-screen-13",
-          number: "13",
+          number: "11",
           title: "Candidate Profile & Driving Dossier",
           arabicTitle: "ملف المترشح والبيانات الشخصية",
           subtitle: "Ahmed Loucif dossier, national registration code, and contact",
@@ -2046,7 +2887,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           id: "rokhsa-screen-14",
-          number: "14",
+          number: "12",
           title: "Candidate Payments & Installment Ledger",
           arabicTitle: "سجل دفعات وأقساط المتدرب",
           subtitle: "Total tuition (8,960 DA), paid installments, and remaining balance",
@@ -2063,7 +2904,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           id: "rokhsa-screen-15",
-          number: "15",
+          number: "13",
           title: "School Administrator Profile",
           arabicTitle: "الملف التعريفي لمدير المدرسة",
           subtitle: "License accreditation, school branding, and contact channels",
@@ -2080,7 +2921,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           id: "rokhsa-screen-16",
-          number: "16",
+          number: "14",
           title: "Edit School Profile & Credentials",
           arabicTitle: "تعديل معلومات وبيانات المدرسة",
           subtitle: "Updating school address, commercial phone, and license classes",
@@ -2097,7 +2938,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           id: "rokhsa-screen-17",
-          number: "17",
+          number: "15",
           title: "Platform Settings & Subscription",
           arabicTitle: "إعدادات التطبيق وخطة الاشتراك",
           subtitle: "Cloud synchronization, billing tier, and alert notifications",
@@ -2114,7 +2955,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           id: "rokhsa-screen-18",
-          number: "18",
+          number: "16",
           title: "Advanced Features & Future Roadmap",
           arabicTitle: "ميزات متقدمة قادمة في التحديثات",
           subtitle: "Preview of upcoming GPS fleet tracking and AI exam simulators",
