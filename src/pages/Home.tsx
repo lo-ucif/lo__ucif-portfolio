@@ -207,7 +207,7 @@ export default function Home() {
               {t.about.title}
             </motion.h2>
             <motion.div
-              className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 px-2.5 py-1 font-['Itim'] text-[16px] text-[#A7BAC5] max-[600px]:px-0 max-[600px]:py-px max-[600px]:text-[13px]"
+              className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 px-2.5 py-1 font-['Itim'] text-[16px] text-[#D1D1D1] max-[600px]:px-0 max-[600px]:py-px max-[600px]:text-[13px]"
               initial={{ opacity: 0, y: 14 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={VIEWPORT_ONCE}
@@ -229,9 +229,9 @@ export default function Home() {
                 </svg>
                 <span>{t.hero.location}</span>
               </span>
-              <span className="text-[#A7BAC5]/50" aria-hidden="true">·</span>
+              <span className="text-[#D1D1D1]/50" aria-hidden="true">·</span>
               <span>{t.hero.age}</span>
-              <span className="text-[#A7BAC5]/50" aria-hidden="true">·</span>
+              <span className="text-[#D1D1D1]/50" aria-hidden="true">·</span>
               <span>{t.hero.lastUpdate}</span>
             </motion.div>
             <motion.p
