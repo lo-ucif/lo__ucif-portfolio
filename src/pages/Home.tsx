@@ -87,9 +87,8 @@ export default function Home() {
                 transition={{
                   layout: { duration: 0.72, ease: EASE_OUT_EXPO },
                 }}
-                className={`relative grid h-53.25 w-53.25 place-items-center overflow-hidden bg-[#262626] ${
-                  isAvatarMorphing ? "z-[10001]" : ""
-                }`}
+                className={`relative grid h-53.25 w-53.25 place-items-center overflow-hidden bg-[#262626] ${isAvatarMorphing ? "z-[10001]" : ""
+                  }`}
               >
                 <picture className="h-full w-full">
                   <source media="(max-width: 600px)" />
