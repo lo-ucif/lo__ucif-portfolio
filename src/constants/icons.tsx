@@ -1232,15 +1232,39 @@ export const AntigravityIcon = (props: SVGProps<SVGSVGElement>) => (
     {...props}
   >
     <defs>
-      <linearGradient id="agy_grad" x1="4" y1="20" x2="20" y2="4" gradientUnits="userSpaceOnUse">
-        <stop offset="0%" stopColor="#4285F4" />
-        <stop offset="50%" stopColor="#8B5CF6" />
-        <stop offset="100%" stopColor="#34A853" />
-      </linearGradient>
+      <clipPath id="agy_clip">
+        <path d="M12 2.4C14.3 2.4 15.8 6.4 17.5 11.4C19.1 16.2 21.8 18.9 21.8 20.4C21.8 21.2 21.1 21.6 20.3 21.5C18.3 21.2 15.6 13.6 12 13.6C8.4 13.6 5.7 21.2 3.7 21.5C2.9 21.6 2.2 21.2 2.2 20.4C2.2 18.9 4.9 16.2 6.5 11.4C8.2 6.4 9.7 2.4 12 2.4Z" />
+      </clipPath>
+      <radialGradient id="agy_blue_base" cx="50%" cy="62%" r="65%">
+        <stop offset="0%" stopColor="#3B82F6" />
+        <stop offset="100%" stopColor="#2563EB" />
+      </radialGradient>
+      <radialGradient id="agy_green" cx="28%" cy="40%" r="42%">
+        <stop offset="0%" stopColor="#34A853" stopOpacity="0.95" />
+        <stop offset="65%" stopColor="#34A853" stopOpacity="0.45" />
+        <stop offset="100%" stopColor="#34A853" stopOpacity="0" />
+      </radialGradient>
+      <radialGradient id="agy_red" cx="68%" cy="28%" r="44%">
+        <stop offset="0%" stopColor="#EA4335" stopOpacity="0.95" />
+        <stop offset="65%" stopColor="#EA4335" stopOpacity="0.45" />
+        <stop offset="100%" stopColor="#EA4335" stopOpacity="0" />
+      </radialGradient>
+      <radialGradient id="agy_amber" cx="48%" cy="14%" r="36%">
+        <stop offset="0%" stopColor="#F59E0B" stopOpacity="0.98" />
+        <stop offset="65%" stopColor="#FBBC04" stopOpacity="0.55" />
+        <stop offset="100%" stopColor="#FBBC04" stopOpacity="0" />
+      </radialGradient>
+      <radialGradient id="agy_cyan" cx="15%" cy="88%" r="38%">
+        <stop offset="0%" stopColor="#60A5FA" stopOpacity="0.95" />
+        <stop offset="100%" stopColor="#60A5FA" stopOpacity="0" />
+      </radialGradient>
     </defs>
-    <path
-      d="M12 3.2C12.7 3.2 13.3 3.6 13.6 4.2L20.1 17.7C20.6 18.8 19.6 20 18.4 19.6C16.8 19.1 14.7 16.4 12 16.4C9.3 16.4 7.2 19.1 5.6 19.6C4.4 20 3.4 18.8 3.9 17.7L10.4 4.2C10.7 3.6 11.3 3.2 12 3.2Z"
-      fill="url(#agy_grad)"
-    />
+    <g clipPath="url(#agy_clip)">
+      <rect x="0" y="0" width="24" height="24" fill="url(#agy_blue_base)" />
+      <rect x="0" y="0" width="24" height="24" fill="url(#agy_green)" />
+      <rect x="0" y="0" width="24" height="24" fill="url(#agy_red)" />
+      <rect x="0" y="0" width="24" height="24" fill="url(#agy_amber)" />
+      <rect x="0" y="0" width="24" height="24" fill="url(#agy_cyan)" />
+    </g>
   </svg>
 );
