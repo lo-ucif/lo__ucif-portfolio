@@ -21,6 +21,7 @@ export interface Translations {
     taglineHighlight: string;
     letsTalk: string;
     roleSubtitle: string;
+    location: string;
     lastUpdate: string;
   };
   about: {
@@ -105,6 +106,7 @@ export const translations: Record<"en" | "ar", Translations> = {
       taglineHighlight: "Building Modern Solutions.",
       letsTalk: "Let's Talk",
       roleSubtitle: "Software Engineering Student | Web Developer | UI/UX Designer",
+      location: "Constantine, Algeria",
       lastUpdate: "Last update: November 2026",
     },
     about: {
@@ -187,6 +189,7 @@ export const translations: Record<"en" | "ar", Translations> = {
       taglineHighlight: "بناء حلول برمجية حديثة.",
       letsTalk: "لنبدأ الحديث",
       roleSubtitle: "طالب هندسة برمجيات | مطور ويب | مصمم واجهات وتجربة مستخدم",
+      location: "قسنطينة، الجزائر",
       lastUpdate: "آخر تحديث: نوفمبر 2026",
     },
     about: {
