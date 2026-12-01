@@ -208,13 +208,13 @@ export default function Home() {
               {t.about.title}
             </motion.h2>
             <motion.div
-              className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 px-2.5 py-1 font-['Itim'] text-[16px] text-[#8491A0] max-[600px]:px-0 max-[600px]:py-px max-[600px]:text-[13px]"
+              className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 px-2.5 py-1 font-['Itim'] text-[16px] text-[#A7BAC5] max-[600px]:px-0 max-[600px]:py-px max-[600px]:text-[13px]"
               initial={{ opacity: 0, y: 14 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={VIEWPORT_ONCE}
               transition={{ duration: 0.5, ease: EASE_OUT_EXPO, delay: 0.03 }}
             >
-              <span className="inline-flex items-center gap-1.5 text-[#d1d1d1]">
+              <span className="inline-flex items-center gap-1.5">
                 <svg
                   className="h-4 w-4 text-[#5197ff] shrink-0 max-[600px]:h-3.5 max-[600px]:w-3.5"
                   viewBox="0 0 24 24"
@@ -230,9 +230,9 @@ export default function Home() {
                 </svg>
                 <span>{t.hero.location}</span>
               </span>
-              <span className="text-white/25" aria-hidden="true">·</span>
-              <span className="text-[#d1d1d1]">{t.hero.age}</span>
-              <span className="text-white/25" aria-hidden="true">·</span>
+              <span className="text-[#A7BAC5]/50" aria-hidden="true">·</span>
+              <span>{t.hero.age}</span>
+              <span className="text-[#A7BAC5]/50" aria-hidden="true">·</span>
               <span>{t.hero.lastUpdate}</span>
             </motion.div>
             <motion.p
