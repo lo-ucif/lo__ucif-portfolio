@@ -153,10 +153,9 @@ export default function Home() {
                   animate={isReady ? { opacity: 1, y: 0 } : { opacity: 0, y: 14 }}
                   transition={{ duration: 0.48, ease: EASE_OUT_EXPO, delay: 0.3 }}
                 >
-                  <span className="text-[#9CA3AF]">
-                    {t.hero.taglinePrefix}
-                    <span className="text-[#5197FF]">{t.hero.taglineConnector}</span>
-                    {t.hero.taglineHighlight}
+                  <span className="text-[#a9a9a9]">
+                    {t.hero.taglinePrefix}{t.hero.taglineConnector}
+                    <span className="text-[#5197FF]">{t.hero.taglineHighlight}</span>
                   </span>
                 </motion.div>
               </div>
