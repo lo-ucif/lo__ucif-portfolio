@@ -18,6 +18,7 @@ export interface Translations {
     statusAvailable: string;
     name: string;
     taglinePrefix: string;
+    taglineConnector: string;
     taglineHighlight: string;
     letsTalk: string;
     roleSubtitle: string;
@@ -102,7 +103,8 @@ export const translations: Record<"en" | "ar", Translations> = {
     hero: {
       statusAvailable: "Open to Freelance Projects",
       name: "Ahmed Loucif",
-      taglinePrefix: "Crafting Digital Experiences & ",
+      taglinePrefix: "Crafting Digital Experiences",
+      taglineConnector: " & ",
       taglineHighlight: "Building Modern Solutions.",
       letsTalk: "Let's Talk",
       roleSubtitle: "Software Engineering Student | Web Developer | UI/UX Designer",
@@ -185,7 +187,8 @@ export const translations: Record<"en" | "ar", Translations> = {
     hero: {
       statusAvailable: "متاح لمشاريع العمل الحر",
       name: "أحمد لوصيف",
-      taglinePrefix: "صناعة تجارب رقمية و",
+      taglinePrefix: "صناعة تجارب رقمية",
+      taglineConnector: " و",
       taglineHighlight: "بناء حلول برمجية حديثة.",
       letsTalk: "لنبدأ الحديث",
       roleSubtitle: "طالب هندسة برمجيات | مطور ويب | مصمم واجهات وتجربة مستخدم",
