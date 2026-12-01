@@ -111,7 +111,7 @@ export default function Home() {
             )}
 
             <div className="flex w-full flex-col items-center gap-2.5">
-              <div className="flex flex-col items-center gap-1.5">
+              <div className="flex flex-col items-center">
                 <motion.div
                   className="font-['Itim'] text-[64px] text-white max-[600px]:w-82.5 max-[600px]:text-[48px]"
                   initial={{ opacity: 0, y: 16 }}
@@ -119,32 +119,6 @@ export default function Home() {
                   transition={{ duration: 0.52, ease: EASE_OUT_EXPO, delay: 0.24 }}
                 >
                   <span className="block">{t.hero.name}</span>
-                </motion.div>
-
-                <motion.div
-                  className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 px-2.5 py-1 font-['Itim'] text-[16px] text-[#8491A0] max-[600px]:px-0 max-[600px]:py-px max-[600px]:text-[12.5px]"
-                  initial={{ opacity: 0, y: 12 }}
-                  animate={isReady ? { opacity: 1, y: 0 } : { opacity: 0, y: 12 }}
-                  transition={{ duration: 0.45, ease: EASE_OUT_EXPO, delay: 0.27 }}
-                >
-                  <span className="inline-flex items-center gap-1.5 text-[#d1d1d1]">
-                    <svg
-                      className="h-4 w-4 text-[#5197ff] shrink-0 max-[600px]:h-3.5 max-[600px]:w-3.5"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      aria-hidden="true"
-                    >
-                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
-                      <circle cx="12" cy="10" r="3" />
-                    </svg>
-                    <span>{t.hero.location}</span>
-                  </span>
-                  <span className="text-white/25" aria-hidden="true">·</span>
-                  <span>{t.hero.lastUpdate}</span>
                 </motion.div>
 
                 <motion.div
@@ -233,6 +207,34 @@ export default function Home() {
             >
               {t.about.title}
             </motion.h2>
+            <motion.div
+              className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 px-2.5 py-1 font-['Itim'] text-[16px] text-[#8491A0] max-[600px]:px-0 max-[600px]:py-px max-[600px]:text-[13px]"
+              initial={{ opacity: 0, y: 14 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={VIEWPORT_ONCE}
+              transition={{ duration: 0.5, ease: EASE_OUT_EXPO, delay: 0.03 }}
+            >
+              <span className="inline-flex items-center gap-1.5 text-[#d1d1d1]">
+                <svg
+                  className="h-4 w-4 text-[#5197ff] shrink-0 max-[600px]:h-3.5 max-[600px]:w-3.5"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span>{t.hero.location}</span>
+              </span>
+              <span className="text-white/25" aria-hidden="true">·</span>
+              <span className="text-[#d1d1d1]">{t.hero.age}</span>
+              <span className="text-white/25" aria-hidden="true">·</span>
+              <span>{t.hero.lastUpdate}</span>
+            </motion.div>
             <motion.p
               className="max-w-225 font-['Inter'] text-[17px] leading-[1.6] text-[#e1e1e1]"
               initial={{ opacity: 0, y: 18 }}

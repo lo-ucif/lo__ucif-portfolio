@@ -23,6 +23,7 @@ export interface Translations {
     letsTalk: string;
     roleSubtitle: string;
     location: string;
+    age: string;
     lastUpdate: string;
   };
   about: {
@@ -109,6 +110,7 @@ export const translations: Record<"en" | "ar", Translations> = {
       letsTalk: "Let's Talk",
       roleSubtitle: "Software Engineering Student | Web Developer | UI/UX Designer",
       location: "Constantine, Algeria",
+      age: "21 years old",
       lastUpdate: "Last update: November 2026",
     },
     about: {
@@ -193,6 +195,7 @@ export const translations: Record<"en" | "ar", Translations> = {
       letsTalk: "لنبدأ الحديث",
       roleSubtitle: "طالب هندسة برمجيات | مطور ويب | مصمم واجهات وتجربة مستخدم",
       location: "قسنطينة، الجزائر",
+      age: "21 عاماً",
       lastUpdate: "آخر تحديث: نوفمبر 2026",
     },
     about: {
