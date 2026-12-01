@@ -177,7 +177,7 @@ export function CaseStudyCard(props: CaseStudySummary) {
                 onClick={stopPropagation}
                 className="inline-flex items-center gap-1.5 font-['Inter'] text-[13px] text-[#8491A0] hover:text-[#5197ff] transition-colors"
               >
-                <LinkedinIcon width={15} height={15} fill="#ffffff" />
+                <LinkedinIcon width={15} height={15} />
                 <span>LinkedIn Post</span>
               </a>
             )}

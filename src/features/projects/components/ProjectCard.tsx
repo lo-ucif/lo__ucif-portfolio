@@ -137,7 +137,7 @@ export default function ProjectCard({
               >
                 <LinkIcon width={14} height={14} />
                 <span>
-                  {id === 12 || id === 13
+                  {id === 12 || id === 13 || id === 14
                     ? (isArabic ? "الموقع الحي" : "Live Website")
                     : (isArabic ? "معاينة حية" : "Live Demo")}
                 </span>
@@ -149,7 +149,7 @@ export default function ProjectCard({
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={stopPropagation}
-                className="inline-flex items-center gap-1.5 font-['Inter'] text-[13px] text-[#8491A0] hover:text-white transition-colors"
+                className="inline-flex items-center gap-1.5 font-['Inter'] text-[13px] text-[#8491A0] hover:text-[#5197ff] transition-colors"
               >
                 <Github2Icon width={14} height={14} />
                 <span>{isArabic ? "الكود" : "Code"}</span>
@@ -161,7 +161,7 @@ export default function ProjectCard({
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={stopPropagation}
-                className="inline-flex items-center gap-1.5 font-['Inter'] text-[13px] text-[#8491A0] hover:text-white transition-colors"
+                className="inline-flex items-center gap-1.5 font-['Inter'] text-[13px] text-[#8491A0] hover:text-[#5197ff] transition-colors"
               >
                 <FigmaIcon width={14} height={14} />
                 <span>{isArabic ? "فيجما" : "Figma"}</span>
@@ -173,9 +173,9 @@ export default function ProjectCard({
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={stopPropagation}
-                className="inline-flex items-center gap-1.5 font-['Inter'] text-[13px] text-[#8491A0] hover:text-white transition-colors"
+                className="inline-flex items-center gap-1.5 font-['Inter'] text-[13px] text-[#8491A0] hover:text-[#5197ff] transition-colors"
               >
-                <LinkedinIcon width={14} height={14} fill="#ffffff" />
+                <LinkedinIcon width={14} height={14} />
                 <span>{isArabic ? "لينكد إن" : "LinkedIn"}</span>
               </a>
             )}
