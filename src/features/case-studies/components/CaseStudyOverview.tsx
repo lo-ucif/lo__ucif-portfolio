@@ -20,10 +20,9 @@ const platformMapAr: Record<string, string> = {
 
 type CaseStudyOverviewProps = {
   study: CaseStudy;
-  onOpenLightbox?: (imgUrl: string, title: string, subtitle?: string) => void;
 };
 
-export function CaseStudyOverview({ study, onOpenLightbox }: CaseStudyOverviewProps) {
+export function CaseStudyOverview({ study }: CaseStudyOverviewProps) {
   const { isArabic } = useLanguage();
   const isReady = useAppReady();
   const mainVisual = study.mockupImage || study.heroImage;
@@ -120,25 +119,13 @@ export function CaseStudyOverview({ study, onOpenLightbox }: CaseStudyOverviewPr
                 laptops={study.laptopMockups}
                 title={study.title}
                 className="max-w-[760px]"
-                onLaptopClick={(laptop) => {
-                  const targetImg =
-                    laptop === "left"
-                      ? study.laptopMockups!.left
-                      : study.laptopMockups!.right;
-                  const targetTitle =
-                    laptop === "left"
-                      ? `${study.title} — Contact & Support Portal`
-                      : `${study.title} — Platform Hero Landing`;
-                  onOpenLightbox?.(targetImg, targetTitle, study.subtitle);
-                }}
               />
             </div>
           ) : (
             <img
               src={mainVisual}
               alt={`${study.title} Main Visual`}
-              className="w-full max-w-4xl h-auto object-contain cursor-pointer transition-transform duration-500 group-hover:scale-[1.01]"
-              onClick={() => onOpenLightbox?.(mainVisual, `${study.title} — Main Visual`, study.subtitle)}
+              className="w-full max-w-4xl h-auto object-contain"
               loading="eager"
               decoding="async"
             />
@@ -148,20 +135,6 @@ export function CaseStudyOverview({ study, onOpenLightbox }: CaseStudyOverviewPr
             <span className="font-['Itim'] text-[13px] text-[#8491A0]">
               {csTrans?.presentationHeading || study.presentationHeading || (isArabic ? "عرض تصميم واجهات وتجربة المستخدم" : "UI/UX Design Presentation")}
             </span>
-
-            <button
-              type="button"
-              onClick={() => onOpenLightbox?.(mainVisual, `${study.title} — Main Visual`, study.subtitle)}
-              className="inline-flex items-center gap-1.5 rounded-full bg-white/[0.06] hover:bg-white/10 border border-white/15 px-3.5 py-1 font-['Inter'] text-[12px] text-white transition-colors cursor-pointer"
-            >
-              <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                <circle cx="11" cy="11" r="8" />
-                <line x1="21" y1="21" x2="16.65" y2="16.65" />
-                <line x1="11" y1="8" x2="11" y2="14" />
-                <line x1="8" y1="11" x2="14" y2="11" />
-              </svg>
-              <span>{isArabic ? "معاينة لقطة الشاشة" : "Inspect Screenshot"}</span>
-            </button>
           </div>
         </div>
       </motion.div>

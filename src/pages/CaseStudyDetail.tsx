@@ -9,7 +9,6 @@ import {
 import { SiteFooter } from "@/layouts/SiteFooter";
 import { BehanceIcon, FigmaIcon } from "@/constants/icons";
 import FloatingBubble, { type BubbleItem } from "@/components/FloatingBubble";
-import { ImageLightboxModal, type LightboxItem } from "@/components/ImageLightboxModal";
 import { useLanguage } from "@/store/LanguageContext";
 import { useAppReady } from "@/store/AppReadyContext";
 import { WHATSAPP_URL } from "@/constants/contact";
@@ -33,43 +32,6 @@ export default function CaseStudyDetail() {
     (c) => c.slug === slug || c.id === slug
   );
   const study = currentIndex !== -1 ? caseStudies[currentIndex] : null;
-
-  // Lightbox modal state (supports single image or multi-page screen gallery)
-  const [lightboxState, setLightboxState] = useState<{
-    isOpen: boolean;
-    items: LightboxItem[];
-    currentIndex: number;
-  }>({
-    isOpen: false,
-    items: [],
-    currentIndex: 0,
-  });
-
-  const handleOpenLightbox = (
-    imageUrl: string,
-    title: string,
-    subtitle?: string,
-    initialIndex?: number,
-    items?: LightboxItem[]
-  ) => {
-    if (items && items.length > 0) {
-      setLightboxState({
-        isOpen: true,
-        items,
-        currentIndex: initialIndex ?? 0,
-      });
-    } else {
-      setLightboxState({
-        isOpen: true,
-        items: [{ imageUrl, title, subtitle, imageAlt: title }],
-        currentIndex: 0,
-      });
-    }
-  };
-
-  const handleCloseLightbox = () => {
-    setLightboxState((prev) => ({ ...prev, isOpen: false }));
-  };
 
   // Track active section for floating bubble
   const [activeBubbleId, setActiveBubbleId] = useState<string>("overview");
@@ -210,18 +172,12 @@ export default function CaseStudyDetail() {
         {/* ======================================================== */}
         {/* 01. PROJECT OVERVIEW                                     */}
         {/* ======================================================== */}
-        <CaseStudyOverview
-          study={study}
-          onOpenLightbox={handleOpenLightbox}
-        />
+        <CaseStudyOverview study={study} />
 
         {/* ======================================================== */}
         {/* FINAL DESIGN / PRESENTATION RESULT                       */}
         {/* ======================================================== */}
-        <CaseStudyFinalDesign
-          study={study}
-          onOpenLightbox={handleOpenLightbox}
-        />
+        <CaseStudyFinalDesign study={study} />
 
         {/* Collaboration CTA */}
         <div className="flex flex-col items-center gap-4 p-8 sm:p-10 rounded-3xl bg-gradient-to-b from-[#1A1917] to-[#161513] border border-white/[0.1] text-center shadow-xl">
@@ -264,17 +220,6 @@ export default function CaseStudyDetail() {
         items={caseStudyBubbleNav}
         onItemClick={handleBubbleClick}
         activeId={activeBubbleId}
-      />
-
-      {/* Fullscreen Lightbox Modal (with multi-page navigation) */}
-      <ImageLightboxModal
-        isOpen={lightboxState.isOpen}
-        onClose={handleCloseLightbox}
-        items={lightboxState.items}
-        initialIndex={lightboxState.currentIndex}
-        onIndexChange={(newIndex) => {
-          setLightboxState((prev) => ({ ...prev, currentIndex: newIndex }));
-        }}
       />
     </div>
   );

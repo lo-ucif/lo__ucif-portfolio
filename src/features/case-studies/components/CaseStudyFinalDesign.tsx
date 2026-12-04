@@ -1,7 +1,6 @@
 import { useState, useMemo, useEffect, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import type { CaseStudy } from "@/features/case-studies/types";
-import type { LightboxItem } from "@/components/ImageLightboxModal";
 import { useLanguage } from "@/store/LanguageContext";
 import { caseStudyCategoryTranslations } from "@/constants/projectTranslations";
 import { EASE_OUT_EXPO, VIEWPORT_ONCE } from "@/constants/motion";
@@ -22,7 +21,7 @@ function IPhoneMockup({
       style={{ width: "240px", height: "494px" }}
       className={`relative w-[240px] h-[494px] shrink-0 rounded-[38px] bg-black overflow-hidden select-none transition-shadow duration-300 ${
         isCenter
-          ? "cursor-pointer shadow-[0_25px_50px_rgba(0,0,0,0.95)]"
+          ? "shadow-[0_25px_50px_rgba(0,0,0,0.95)]"
           : "cursor-pointer"
       }`}
     >
@@ -35,15 +34,6 @@ function IPhoneMockup({
           loading="eager"
           decoding="async"
         />
-
-        {/* Hover Inspect Overlay for Center Phone */}
-        {isCenter && (
-          <div className="absolute inset-0 bg-black/40 opacity-0 hover:opacity-100 flex items-center justify-center transition-opacity duration-200 z-30 pointer-events-none">
-            <span className="rounded-full bg-white text-[#161513] font-['Inter'] text-[12px] font-semibold px-4 py-2 shadow-lg">
-              Inspect Fullscreen 🔍
-            </span>
-          </div>
-        )}
       </div>
 
       {/* Titanium Outer Frame & Metallic Bezel Reflections (Figma 594:325 / 600:151) */}
@@ -141,18 +131,10 @@ const mobilePhoneVariants = {
 
 type CaseStudyFinalDesignProps = {
   study: CaseStudy;
-  onOpenLightbox: (
-    imgUrl: string,
-    title: string,
-    subtitle?: string,
-    initialIndex?: number,
-    items?: LightboxItem[]
-  ) => void;
 };
 
 export function CaseStudyFinalDesign({
   study,
-  onOpenLightbox,
 }: CaseStudyFinalDesignProps) {
   const { isArabic } = useLanguage();
   const { solution } = study;
@@ -175,19 +157,6 @@ export function CaseStudyFinalDesign({
     if (activeCategory === "All") return screens;
     return screens.filter((s) => s.category === activeCategory);
   }, [screens, activeCategory]);
-
-  // Lightbox items mapped from filtered screens to allow changing between pages in fullscreen modal
-  const lightboxItems = useMemo<LightboxItem[]>(() => {
-    return filteredScreens.map((s) => ({
-      imageUrl: s.image,
-      imageAlt: s.title,
-      title: s.title,
-      subtitle: s.subtitle,
-      arabicTitle: s.arabicTitle,
-      category: s.category,
-      number: s.number,
-    }));
-  }, [filteredScreens]);
 
   // Track active screen by ID (fallback to first filtered screen)
   const [selectedScreenId, setSelectedScreenId] = useState<string>("");
@@ -367,18 +336,7 @@ export function CaseStudyFinalDesign({
       <div className="relative flex flex-col items-center justify-center w-full py-2 overflow-hidden sm:overflow-visible">
         {isScreenWeb ? (
           // Desktop Web Frame
-          <div
-            className="group relative w-full max-w-4xl rounded-2xl overflow-hidden bg-[#121212] border border-white/20 shadow-2xl cursor-pointer mx-auto"
-            onClick={() =>
-              onOpenLightbox(
-                currentScreen.image,
-                currentScreen.title,
-                currentScreen.subtitle,
-                currentIndexInFiltered,
-                lightboxItems
-              )
-            }
-          >
+          <div className="relative w-full max-w-4xl rounded-2xl overflow-hidden bg-[#121212] border border-white/20 shadow-2xl mx-auto">
             <div className="flex items-center gap-1.5 px-3 py-2 bg-[#222] border-b border-white/10">
               <span className="w-2.5 h-2.5 rounded-full bg-red-500/80" />
               <span className="w-2.5 h-2.5 rounded-full bg-yellow-500/80" />
@@ -411,11 +369,6 @@ export function CaseStudyFinalDesign({
                 />
               </AnimatePresence>
             </div>
-            <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-200 pointer-events-none">
-              <span className="rounded-full bg-white text-[#161513] font-['Inter'] text-[12px] font-semibold px-4 py-2 shadow-lg">
-                Inspect Fullscreen 🔍
-              </span>
-            </div>
           </div>
         ) : (
           // Phone Presentation Stage
@@ -429,15 +382,7 @@ export function CaseStudyFinalDesign({
                   const isRight = pos === "right";
 
                   const handleClick = () => {
-                    if (isCenter) {
-                      onOpenLightbox(
-                        screen.image,
-                        screen.title,
-                        screen.subtitle,
-                        currentIndexInFiltered,
-                        lightboxItems
-                      );
-                    } else if (isLeft) {
+                    if (isLeft) {
                       handlePrev();
                     } else if (isRight) {
                       handleNext();
@@ -453,7 +398,7 @@ export function CaseStudyFinalDesign({
                       animate={pos}
                       exit="exit"
                       whileHover={!isCenter ? { opacity: 0.48 } : undefined}
-                      className="absolute flex items-center justify-center cursor-pointer"
+                      className={`absolute flex items-center justify-center ${isCenter ? "" : "cursor-pointer"}`}
                       style={{ willChange: "transform, opacity" }}
                       title={
                         isLeft
@@ -488,21 +433,12 @@ export function CaseStudyFinalDesign({
                   dragConstraints={{ left: 0, right: 0 }}
                   dragElastic={0.2}
                   onDragEnd={handleDragEnd}
-                  className="relative flex items-center justify-center cursor-pointer touch-pan-y"
+                  className="relative flex items-center justify-center touch-pan-y"
                   style={{ willChange: "transform, opacity" }}
                 >
                   <IPhoneMockup
                     screen={currentScreen}
                     isCenter={true}
-                    onClick={() =>
-                      onOpenLightbox(
-                        currentScreen.image,
-                        currentScreen.title,
-                        currentScreen.subtitle,
-                        currentIndexInFiltered,
-                        lightboxItems
-                      )
-                    }
                   />
                 </motion.div>
               </AnimatePresence>
