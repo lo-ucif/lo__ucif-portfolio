@@ -165,7 +165,7 @@ export function CaseStudyCard(props: CaseStudySummary) {
                 onClick={stopPropagation}
                 className="inline-flex items-center gap-1.5 font-['Inter'] text-[13px] text-[#8491A0] hover:text-[#5197ff] transition-colors"
               >
-                <BehanceIcon width={15} height={15} />
+                <BehanceIcon width={15} height={15} className="text-white" />
                 <span>Behance</span>
               </a>
             )}
@@ -177,7 +177,7 @@ export function CaseStudyCard(props: CaseStudySummary) {
                 onClick={stopPropagation}
                 className="inline-flex items-center gap-1.5 font-['Inter'] text-[13px] text-[#8491A0] hover:text-[#5197ff] transition-colors"
               >
-                <LinkedinIcon width={15} height={15} />
+                <LinkedinIcon width={15} height={15} className="text-white" />
                 <span>LinkedIn Post</span>
               </a>
             )}
