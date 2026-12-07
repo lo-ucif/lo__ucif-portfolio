@@ -5,7 +5,6 @@ import { useLanguage } from "@/store/LanguageContext";
 import { EASE_OUT_EXPO, VIEWPORT_ONCE } from "@/constants/motion";
 
 // High-fidelity presentation mockups
-import hafezMockup from "@/assets/case-studies/mockups/7afez-transparent.webp";
 import hafezWeb from "@/assets/hafez-web.webp";
 import tabibMockup from "@/assets/case-studies/mockups/al-tabib-transparent.webp";
 
@@ -28,7 +27,7 @@ export function ServicesCard() {
       num: t.services.s1Num,
       title: t.services.s1Title,
       description: t.services.s1Desc,
-      previewImg: hafezMockup,
+      previewImg: tabibMockup,
       targetId: "case-studies",
     },
     {
