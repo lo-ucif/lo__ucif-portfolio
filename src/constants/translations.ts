@@ -111,7 +111,7 @@ export const translations: Record<"en" | "ar", Translations> = {
       roleSubtitle: "Software Engineering Student | Web Developer | UI/UX Designer",
       location: "Constantine, Algeria",
       age: "21 years old",
-      lastUpdate: "Last update: November 2026",
+      lastUpdate: "Last update: December 2026",
     },
     about: {
       title: "A Little About Me",
@@ -196,7 +196,7 @@ export const translations: Record<"en" | "ar", Translations> = {
       roleSubtitle: "طالب هندسة برمجيات | مطور ويب | مصمم واجهات وتجربة مستخدم",
       location: "قسنطينة، الجزائر",
       age: "21 عاماً",
-      lastUpdate: "آخر تحديث: نوفمبر 2026",
+      lastUpdate: "آخر تحديث: ديسمبر 2026",
     },
     about: {
       title: "نبذة عني",
