@@ -70,13 +70,14 @@ export default function ProjectCard({
 
   return (
     <motion.article
+      id={`project-${id}`}
       initial={{ opacity: 0, y: 24 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={VIEWPORT_ONCE}
       transition={{ duration: 0.58, ease: EASE_OUT_EXPO }}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
-      className="group relative flex flex-col lg:flex-row items-center gap-8 lg:gap-14 w-full text-start"
+      className="group relative flex flex-col lg:flex-row items-center gap-8 lg:gap-14 w-full text-start scroll-mt-28"
     >
       {/* Left Column: Project Mockup / Image Preview */}
       <div

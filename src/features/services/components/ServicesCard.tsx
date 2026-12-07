@@ -14,8 +14,7 @@ interface ServiceRow {
   title: string;
   description: string;
   previewImg: string;
-  targetId?: string;
-  targetPath?: string;
+  targetId: string;
 }
 
 export function ServicesCard() {
@@ -44,24 +43,19 @@ export function ServicesCard() {
       title: t.services.s3Title,
       description: t.services.s3Desc,
       previewImg: tabarraLaptop,
-      targetPath: "/projects/14",
+      targetId: "project-14",
     },
   ];
 
-  const handleRowClick = (service: ServiceRow) => {
-    if (service.targetPath) {
-      navigate(service.targetPath);
-      return;
-    }
-    if (!service.targetId) return;
+  const handleRowClick = (targetId: string) => {
     if (location.pathname === "/") {
-      const el = document.getElementById(service.targetId);
+      const el = document.getElementById(targetId);
       if (el) {
         el.scrollIntoView({ behavior: "smooth" });
         return;
       }
     }
-    navigate(`/#${service.targetId}`);
+    navigate(`/#${targetId}`);
   };
 
   return (
@@ -90,7 +84,7 @@ export function ServicesCard() {
           return (
             <motion.div
               key={service.num}
-              onClick={() => handleRowClick(service)}
+              onClick={() => handleRowClick(service.targetId)}
               onMouseEnter={() => setHoveredIndex(index)}
               onMouseLeave={() => setHoveredIndex(null)}
               initial="hidden"
@@ -113,7 +107,7 @@ export function ServicesCard() {
               onKeyDown={(e) => {
                 if (e.key === "Enter" || e.key === " ") {
                   e.preventDefault();
-                  handleRowClick(service);
+                  handleRowClick(service.targetId);
                 }
               }}
               className="group/row relative py-7 sm:py-9 border-t border-white/[0.08] transition-colors duration-200 cursor-pointer focus:outline-none focus-visible:ring-1 focus-visible:ring-[#5197ff]"
