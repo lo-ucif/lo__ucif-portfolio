@@ -7,6 +7,7 @@ import { EASE_OUT_EXPO, VIEWPORT_ONCE } from "@/constants/motion";
 // High-fidelity presentation mockups
 import hafezWeb from "@/assets/hafez-web.webp";
 import tabibMockup from "@/assets/case-studies/mockups/al-tabib-transparent.webp";
+import tabarraLaptop from "@/assets/mockups/devices/tabarra-laptop.webp";
 
 interface ServiceRow {
   num: string;
@@ -41,7 +42,7 @@ export function ServicesCard() {
       num: t.services.s3Num,
       title: t.services.s3Title,
       description: t.services.s3Desc,
-      previewImg: tabibMockup,
+      previewImg: tabarraLaptop,
       targetId: "case-studies",
     },
   ];
