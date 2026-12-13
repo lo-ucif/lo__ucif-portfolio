@@ -264,6 +264,21 @@ export const caseStudyTranslations: Record<string, {
     role: "مصمم واجهات وتجربة المستخدم (UI/UX Designer)",
     timeline: "2026",
   },
+  "hotel-booking": {
+    presentationHeading: "عرض منصة الويب",
+    title: "منصة حجز الفنادق والغرف",
+    arabicTitle: "نظام حجز الغرف الفندقية",
+    shortDescription:
+      "تصميم واجهة وتجربة مستخدم لمنصة ويب لحجز الفنادق والغرف أُنجزت عام 2025 كمشروع جامعي مكتمل، وتشمل البحث عن الفنادق، استعراض الغرف، الدفع الإلكتروني، ولوحات تحكم للنزلاء وملاك الفنادق.",
+    overviewSummary:
+      "منصة حجز الفنادق والغرف هي مشروع تصميم واجهة وتجربة مستخدم (UI/UX) أُنجز عام 2025 كمشروع جامعي مكتمل. تغطي المنصة تجربة النزلاء من الصفحة الرئيسية والبحث حسب التوفر والموقع إلى استعراض تفاصيل الفندق والغرف وإتمام الدفع في 3 خطوات، إلى جانب لوحة تحكم متكاملة لملاك الفنادق لإدارة الحجوزات والغرف وإضافة غرف جديدة.",
+    targetLabel: "السياق والحالة",
+    targetSector: "مشروع جامعي · مكتمل (2025)",
+    context: "مشروع جامعي · مكتمل",
+    role: "مصمم واجهات وتجربة المستخدم (UI/UX Designer)",
+    methodologySummary: "مصمم واجهات وتجربة المستخدم · Figma · نظام التصميم · Auto Layout · النماذج التفاعلية",
+    timeline: "2025",
+  },
 };
 
 export const certTranslations = {
@@ -359,4 +374,8 @@ export const caseStudyCategoryTranslations: Record<string, string> = {
   "Profiles & Security": "الملفات والأمان",
   "Notifications & Tracking": "الإشعارات والمتابعة",
   "Admin & Moderation": "الإدارة والمراجعة",
+  "Landing & Discovery": "الصفحة الرئيسية والاستكشاف",
+  "Booking & Checkout": "الحجز والدفع الإلكتروني",
+  "Owner Management": "إدارة مالك الفندق",
+  "Account & Settings": "الحساب والإعدادات",
 };

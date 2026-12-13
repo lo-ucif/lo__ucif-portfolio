@@ -172,6 +172,7 @@ export function CaseStudyFinalDesign({
   // Determine if current screen should render in Web Browser or Mobile Device frame
   const isScreenWeb =
     currentScreen.aspectRatio === "web" ||
+    currentScreen.aspectRatio === "web-tall" ||
     (study.platformType === "web" && currentScreen.aspectRatio !== "app");
 
   const currentIndexInFiltered = filteredScreens.findIndex((s) => s.id === currentScreen.id);
@@ -344,10 +345,16 @@ export function CaseStudyFinalDesign({
               <div className="ml-2 flex-1 rounded bg-black/40 px-2.5 py-0.5 text-[11px] font-mono text-[#8491A0] truncate">
                 {study.slug.includes("7afez")
                   ? "https://7afez.platform/web"
-                  : study.liveDemo || "https://rokhsa.app/dashboard"}
+                  : study.slug.includes("hotel")
+                    ? "https://hotelbooking.dz"
+                    : study.liveDemo || "https://rokhsa.app/dashboard"}
               </div>
             </div>
-            <div className="relative w-full aspect-[16/10] overflow-hidden bg-[#121212]">
+            <div
+              className={`relative w-full aspect-[16/10] overflow-hidden ${
+                currentScreen.aspectRatio === "web-tall" ? "bg-[#F8FAFC]" : "bg-[#121212]"
+              }`}
+            >
               <AnimatePresence initial={false} custom={direction}>
                 <motion.img
                   key={currentScreen.image}
@@ -365,7 +372,11 @@ export function CaseStudyFinalDesign({
                   }}
                   transition={{ duration: 0.28, ease: EASE_OUT_EXPO }}
                   decoding="async"
-                  className="absolute inset-0 w-full h-full object-cover block"
+                  className={`absolute inset-0 w-full h-full block ${
+                    currentScreen.aspectRatio === "web-tall"
+                      ? "object-contain"
+                      : "object-cover"
+                  }`}
                 />
               </AnimatePresence>
             </div>

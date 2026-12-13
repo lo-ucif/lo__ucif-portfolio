@@ -105,6 +105,22 @@ import point43Screen18 from "@/assets/case-studies/point43/screen-18-login.webp"
 import point43Screen19 from "@/assets/case-studies/point43/screen-19-create-account.webp";
 import point43Screen20 from "@/assets/case-studies/point43/screen-20-account-type.webp";
 import point43Screen21 from "@/assets/case-studies/point43/screen-21-professional-status.webp";
+import hotelMockup from "@/assets/case-studies/mockups/hotel-transparent.webp";
+import hotelLaptopLeft from "@/assets/case-studies/mockups/hotel-laptop-left.webp";
+import hotelLaptopRight from "@/assets/case-studies/mockups/hotel-laptop-right.webp";
+import hotelScreen01 from "@/assets/case-studies/hotel-booking/screen-01-landing.webp";
+import hotelScreen02 from "@/assets/case-studies/hotel-booking/screen-02-login.webp";
+import hotelScreen03 from "@/assets/case-studies/hotel-booking/screen-03-register.webp";
+import hotelScreen04 from "@/assets/case-studies/hotel-booking/screen-04-search-catalog.webp";
+import hotelScreen05 from "@/assets/case-studies/hotel-booking/screen-05-hotel-details.webp";
+import hotelScreen06 from "@/assets/case-studies/hotel-booking/screen-06-payment.webp";
+import hotelScreen07 from "@/assets/case-studies/hotel-booking/screen-07-payment-success.webp";
+import hotelScreen08 from "@/assets/case-studies/hotel-booking/screen-08-my-bookings.webp";
+import hotelScreen09 from "@/assets/case-studies/hotel-booking/screen-09-user-settings.webp";
+import hotelScreen10 from "@/assets/case-studies/hotel-booking/screen-10-owner-settings.webp";
+import hotelScreen11 from "@/assets/case-studies/hotel-booking/screen-11-owner-reservations.webp";
+import hotelScreen12 from "@/assets/case-studies/hotel-booking/screen-12-owner-rooms.webp";
+import hotelScreen13 from "@/assets/case-studies/hotel-booking/screen-13-add-room.webp";
 import {
   FigmaIcon,
   ReactIcon,
@@ -3900,6 +3916,682 @@ export const caseStudies: CaseStudy[] = [
         "Direct integration with the Ministry of Transport licensing portal for automated exam date submissions.",
         "AI-assisted mock driving theory exams with personalized mistake analysis.",
         "Fleet OBD-II telemetry integration to monitor vehicle fuel efficiency and brake wear during student sessions.",
+      ],
+    },
+  },
+  {
+    id: "6",
+    slug: "hotel-booking",
+    title: "Hotel Booking Platform",
+    arabicTitle: "منصة حجز الفنادق والغرف",
+    subtitle: "Web Platform · Completed University Project",
+    shortDescription:
+      "Web platform UI/UX design completed in 2025 as a university project for hotel and room reservations—featuring hotel discovery, room inspection, multi-step payment checkout, and dedicated dashboards for guests and hotel owners.",
+    projectType: "Responsive Web Platform",
+    platformType: "web",
+    role: "UI/UX Designer",
+    designResponsibilities: [
+      "User Interface Design",
+      "User Experience Design",
+      "Design System",
+      "Auto Layout",
+      "Prototyping",
+      "Multi-Role Dashboard UX",
+      "Hospitality Booking Flows",
+    ],
+    mainDesignFocus:
+      "Seamless end-to-end guest booking journey paired with a structured hotel owner management portal for reservations, room inventory, and pricing.",
+    platform: "Responsive Web (Desktop & Tablet)",
+    timeline: "2025",
+    organization: "University Project · Completed",
+    heroImage: hotelMockup,
+    mockupImage: hotelMockup,
+    laptopMockups: {
+      left: hotelLaptopLeft,
+      right: hotelLaptopRight,
+    },
+    galleryMockups: [
+      {
+        title: "Dual-Laptop Presentation Mockup",
+        image: hotelMockup,
+        caption: "Hotel Booking Platform — Search Catalog & Algeria Landing Hero",
+      },
+    ],
+    presentationHeading: "Web Presentation",
+    tools: [{ label: "Figma", icon: FigmaIcon }],
+
+    overview: {
+      summary:
+        "Hotel Booking Platform is a web UI/UX design project completed in 2025 at university. It provides a complete digital reservation experience across Algeria—allowing travelers to discover hotels, check availability by date, guest count, and wilaya, inspect rooms and amenities, and complete bookings through a 3-step checkout, while empowering hotel owners to manage reservations, room listings, and revenue.",
+      objectives: [
+        "Design an inviting hospitality landing page highlighting featured Algerian hotels ('Book Your Dream Hotel in Algeria') and Most Picked properties.",
+        "Streamline guest search and filtering by availability dates, guest capacity, and location/wilaya.",
+        "Create a clear 3-step booking & payment flow ending in an unambiguous confirmation state.",
+        "Build a unified sidebar workspace for Guests, Hotel Owners, and Administrators covering bookings, reservation tables, room management, and room creation.",
+      ],
+    },
+
+    problemsList: [
+      {
+        title: "Fragmented Local Hotel Discovery",
+        description:
+          "Travelers searching for hotels across Algerian wilayas often lack a centralized interface comparing availability, room capacity, amenities, and pricing per night.",
+      },
+      {
+        title: "Complex Multi-Step Checkout Friction",
+        description:
+          "Reservation forms frequently overwhelm users with unstructured payment fields and unclear confirmation feedback.",
+      },
+      {
+        title: "Manual Owner Reservation & Room Tracking",
+        description:
+          "Hotel owners need a dedicated management view to monitor pending, confirmed, completed, and cancelled reservations alongside room inventory.",
+      },
+    ],
+
+    useCaseDiagram: {
+      systemName: "Hotel Room Booking Web Ecosystem",
+      actors: [
+        {
+          id: "guest",
+          name: "Hotel Guest / User",
+          arabicName: "المستخدم / النزيل",
+          role: "Traveler",
+          useCases: [
+            "Browse Featured Hotels & Filter by Date, Guests & Location",
+            "Inspect Hotel Gallery, Amenities & Available Rooms",
+            "Complete 3-Step Card Payment Checkout",
+            "Manage Personal Bookings & Account Settings",
+          ],
+        },
+        {
+          id: "owner",
+          name: "Hotel Owner / Manager",
+          arabicName: "مالك الفندق / المدير",
+          role: "Property Manager",
+          useCases: [
+            "Monitor Reservation KPIs (Completed, Confirmed, Pending, Revenue)",
+            "Filter & Manage Guest Reservations Table",
+            "Manage Room Inventory & Add New Rooms with Pricing & Images",
+            "Update Owner Profile & Wilaya Settings",
+          ],
+        },
+      ],
+    },
+
+    toolsUsed: [
+      {
+        name: "Figma",
+        category: "UI/UX Interface Design",
+        description:
+          "Complete desktop web interface suite spanning landing page, auth portals, booking catalog, checkout, and owner dashboards.",
+      },
+      {
+        name: "Design System",
+        category: "Design System",
+        description:
+          "Deep navy (#152C5B) primary theme paired with crisp white cards, status badges (Pending, Confirmed, Cancelled, Completed), and clean form fields.",
+      },
+      {
+        name: "Auto Layout",
+        category: "Responsive Architecture",
+        description:
+          "Structured sidebar layouts, search filter bars, 3-column room grids, KPI summary strips, and data tables.",
+      },
+      {
+        name: "Prototyping",
+        category: "Interaction & Workflow",
+        description:
+          "Interactive flows connecting landing discovery, user/owner login, hotel room inspection, payment steps, and owner room creation.",
+      },
+    ],
+
+    problem: {
+      statement:
+        "Booking hotel rooms and managing property availability across local destinations often relies on phone calls or disconnected tools without real-time visibility for guests or owners.",
+      context:
+        "Completed in 2025 as a university UI/UX design project, the platform models a dual-sided web experience tailored to Algerian hospitality workflows (including DZD pricing and Wilaya selection).",
+      targetAudience:
+        "Travelers booking hotel rooms, hotel owners managing properties, and web administrators.",
+      challenges: [
+        {
+          number: "01",
+          title: "Dual-Audience Clarity (Guests vs. Hotel Owners)",
+          description:
+            "Designing separate entry points and sidebar tools for regular guests and hotel owners while preserving one consistent visual system.",
+        },
+        {
+          number: "02",
+          title: "Visualizing Hotel & Room Details Clearly",
+          description:
+            "Presenting multi-photo hotel galleries, amenity icons, and nightly room pricing without cluttering the viewport.",
+        },
+        {
+          number: "03",
+          title: "Data-Dense Owner Tables & KPIs",
+          description:
+            "Surfacing reservation totals, statuses, guest counts, and room lists cleanly for fast administrative scanning.",
+        },
+      ],
+    },
+
+    research: {
+      overview:
+        "The design pairs an editorial hospitality landing aesthetic (clean white surfaces and deep navy accents) with a structured SaaS-style sidebar workspace for search, bookings, payment, and owner operations.",
+      userNeeds: [
+        "Fast hotel search bar combining Check Available dates, Guest count, and Location selection.",
+        "Detailed hotel overview with photo collage, amenity icon strip, and selectable room cards.",
+        "Guided 3-step payment wizard with clear visual progress and instant confirmation.",
+        "Owner manager tabs switching smoothly between Reservations, Hotel, and Room inventory.",
+      ],
+      persona: {
+        name: "Guest & Hotel Owner Personas",
+        tagline: "Traveler & Property Manager in Algeria",
+        quote:
+          "As a traveler I want to compare rooms and book in a few clicks; as a hotel owner I want to see pending and confirmed reservations and add new rooms effortlessly.",
+        demographics: [
+          { label: "Role", value: "UI/UX Designer" },
+          { label: "Platform", value: "Web Application (Desktop)" },
+          { label: "Context", value: "University Project (Completed)" },
+          { label: "Timeline", value: "2025" },
+        ],
+        goals: [
+          "Search hotels by date, guest count, and wilaya in seconds.",
+          "Inspect room amenities and nightly DZD/USD pricing before checkout.",
+          "Track reservation KPIs and manage room listings from one owner dashboard.",
+        ],
+        painPoints: [
+          "Unclear booking steps and missing payment confirmation feedback.",
+          "Scattered spreadsheets for tracking room status and guest reservations.",
+          "No unified profile/wilaya onboarding for both users and property owners.",
+        ],
+        isPlaceholder: false,
+      },
+      journey: [
+        {
+          phase: "01. Discovery & Auth",
+          goal: "Explore featured hotels and sign in as guest or owner",
+          action: "Browses 'Book Your Dream Hotel in Algeria', views Most Picked hotels, and logs in or creates a wilaya-linked account",
+          touchpoint: "Landing Page, Login & Registration",
+          experience: "positive",
+        },
+        {
+          phase: "02. Search & Room Selection",
+          goal: "Find an available hotel and inspect room options",
+          action: "Filters by date, persons, and location, opens Hotel Bay Oran gallery, reviews amenities, and picks a room",
+          touchpoint: "Booking Search & Hotel Details",
+          experience: "positive",
+        },
+        {
+          phase: "03. Payment & Booking Management",
+          goal: "Complete reservation payment and view active bookings",
+          action: "Fills card details in Step 2, receives Step 3 completion confirmation, and reviews My Bookings",
+          touchpoint: "Payment Checkout, Confirmation & My Bookings",
+          experience: "positive",
+        },
+        {
+          phase: "04. Owner Operations",
+          goal: "Monitor reservations and add new rooms",
+          action: "Reviews KPI stats, switches between Reservation & Room tabs, and submits the Add Room form",
+          touchpoint: "Owner Manager & Add Room",
+          experience: "positive",
+        },
+      ],
+      keyInsights: [
+        {
+          number: "01",
+          title: "Split-Canvas Authentication Identity",
+          takeaway:
+            "The crisp white-and-navy split-screen cards unify Login, User Registration, Payment, Confirmation, and Add Room under one recognizable brand motif.",
+        },
+        {
+          number: "02",
+          title: "Tabbed Owner Management",
+          takeaway:
+            "Grouping Reservation, Hotel, and Room tabs beneath a shared KPI summary strip lets owners switch workflows without losing financial context.",
+        },
+        {
+          number: "03",
+          title: "Guided 3-Step Payment Feedback",
+          takeaway:
+            "Numbered step circles (1 → 2 → 3) clearly bridge room selection, card payment, and final confirmation.",
+        },
+      ],
+    },
+
+    designProcess: {
+      overview:
+        "Crafted in Figma in 2025 around a trustworthy hospitality palette of deep navy (#152C5B), soft ice-blue highlights (#EEF4FF), and clean white surfaces with Auto Layout grids.",
+      informationArchitecture: {
+        description:
+          "Organized into public landing discovery, split-screen auth/checkout modals, and a persistent left-sidebar dashboard.",
+        hierarchy: [
+          {
+            title: "Public Landing & Onboarding",
+            items: [
+              "Landing Page (Hero, About Hotel, Most Picked Gallery, Become Admin)",
+              "Split-Screen Login (Standard & Google Sign-In, Owner Account Link)",
+              "Create User Account (Email, Contact Number, Wilaya & Username)",
+            ],
+          },
+          {
+            title: "Guest Booking Workspace",
+            items: [
+              "Booking Hotel Catalog (Availability, Guest Count & Location Filter Bar)",
+              "Hotel Bay Oran Details (Photo Collage, Amenities Strip & Room Cards)",
+              "3-Step Payment Checkout & Payment Completed Confirmation",
+              "My Bookings List & User Profile Settings",
+            ],
+          },
+          {
+            title: "Hotel Owner Portal",
+            items: [
+              "Owner Manager — Reservations Tab (KPI Strip & Reservation Status Table)",
+              "Owner Manager — Rooms Tab (Room Inventory & Add Room Trigger)",
+              "Add Room Form & Owner Profile Settings",
+            ],
+          },
+        ],
+      },
+      userFlow: {
+        description:
+          "Direct booking flow from landing discovery to payment confirmation alongside owner room management.",
+        steps: [
+          "Landing & Authentication",
+          "Hotel Search & Room Inspection",
+          "3-Step Payment & Confirmation",
+          "Owner Reservations & Room Creation",
+        ],
+        nodes: [
+          {
+            step: 1,
+            title: "Explore & Sign In",
+            touchpoint: "Landing Page & Login",
+            userAction: "Clicks Login or Search from 'Book Your Dream Hotel in Algeria'",
+            systemResponse: "Routes guest to search catalog or owner to management portal",
+          },
+          {
+            step: 2,
+            title: "Filter & Select Room",
+            touchpoint: "Booking Search → Hotel Details",
+            userAction: "Sets dates, guest count, and location; inspects Hotel Bay Oran rooms",
+            systemResponse: "Displays matching rooms with nightly rate and total payment",
+          },
+          {
+            step: 3,
+            title: "Pay & Confirm",
+            touchpoint: "Payment (Step 2) → Confirmation (Step 3)",
+            userAction: "Enters card details and clicks 'Pay Now!'",
+            systemResponse: "Displays 'Yay! Payment Completed' and updates My Bookings",
+          },
+          {
+            step: 4,
+            title: "Manage Inventory",
+            touchpoint: "Owner Manager → Add Room",
+            userAction: "Reviews reservation table, opens Room tab, and creates a new room",
+            systemResponse: "Updates room inventory and reservation metrics",
+          },
+        ],
+      },
+      wireframes: {
+        description:
+          "Structured around a 220px left navigation sidebar, 4-control horizontal search bar, and modular 3-column hotel/room cards.",
+        points: [
+          "Consistent sidebar navigation across Guest, Owner, and Admin contexts.",
+          "Split-canvas centered cards for focused auth, payment, and room creation tasks.",
+          "Tabular management views pairing status pills with edit and delete actions.",
+        ],
+      },
+      designSystem: [
+        {
+          category: "Color Palette",
+          description:
+            "Trustworthy hospitality navy anchored on pure white and soft slate surfaces.",
+          details: [
+            "Primary Navy: #152C5B (CTAs, Active Tabs, Status Pills & Split Backdrop)",
+            "Soft Sky Tint: #EEF4FF (Search Bar Container & Secondary Action Pills)",
+            "Success Emerald: #10B981 (Payment Completed Confirmation Badge)",
+            "Pure Canvas: #FFFFFF / #F8FAFC (Clean Dashboard & Card Surfaces)",
+          ],
+        },
+        {
+          category: "Typography Scale",
+          description:
+            "Modern geometric sans-serif headings with crisp tabular alignment for dates, room IDs, and prices.",
+          details: [
+            "Hero Display: Bold 'Book Your Dream Hotel in Algeria' headline.",
+            "Section & Modal Headers: Clean navy headings ('Add Room', 'Payment', 'hotel bay Oran').",
+            "Metadata & Table Cells: Compact gray/dark labels for dates, wilaya, and DZD/USD totals.",
+          ],
+        },
+        {
+          category: "Auto Layout & Components",
+          description:
+            "Reusable Figma web components covering cards, filter pills, steppers, and tables.",
+          details: [
+            "Hotel & Room Cards with overlay location titles, stay dates, and '+' quick action.",
+            "3-Step Progress Stepper (1 → 2 → 3) for checkout and confirmation.",
+            "Owner KPI Strip & Tabbed Data Table (reservation / hotel / room).",
+          ],
+        },
+      ],
+      componentsAndVariants: {
+        description:
+          "Component variants across navigation, booking cards, status pills, and split-screen forms.",
+        items: [
+          "Manager Pill Tabs: Active Navy (#152C5B) vs. Inactive Slate (#7A828E).",
+          "Reservation Status Badges: Pending, Confirmed, Cancelled, Completed.",
+          "Amenity Icon Strip: Bedroom, Living Room, Bathroom, Dining Room, Wi-Fi, AC, Fridge, TV.",
+          "Form Inputs: Rounded light inputs with focus blue border and trailing icon indicators.",
+        ],
+      },
+      interactivePrototyping: {
+        description:
+          "Connected Figma web prototype linking public discovery, auth flows, checkout steps, and owner management.",
+        features: [
+          "Navigation between Landing Page, Search Catalog, and Hotel Details.",
+          "Step-by-step Payment to 'Yay! Payment Completed' transition.",
+          "Owner Manager switching between Reservation list, Room list, and Add Room form.",
+        ],
+      },
+    },
+
+    solution: {
+      headline: "Complete Web Experience for Guests & Hotel Owners",
+      description:
+        "Completed in 2025 as a university UI/UX design project, the Hotel Booking Platform brings together hotel discovery, room inspection, 3-step payment checkout, and an owner management portal in a clean navy-and-white web interface.",
+      screens: [
+        {
+          id: "hotel-screen-1",
+          number: "01",
+          title: "Landing Page — Discover Hotels",
+          arabicTitle: "الصفحة الرئيسية — احجز فندقك في الجزائر",
+          subtitle: "Hero showcase, hotel introduction, Most Picked gallery, and admin entry",
+          category: "Landing & Discovery",
+          description:
+            "Public landing page welcoming travelers to 'Book Your Dream Hotel in Algeria' with featured Mirador Palace imagery, About Hotel overview, Most Picked 5-card bento grid, and footer admin portal link.",
+          uxHighlights: [
+            "Clean top navigation (Home, Hotels, About, Contact, Login).",
+            "Asymmetric rounded hero photo frame paired with a direct Search CTA.",
+            "Visual 'Most Picked' bento grid highlighting featured hotels.",
+          ],
+          image: hotelScreen01,
+          aspectRatio: "web-tall",
+        },
+        {
+          id: "hotel-screen-2",
+          number: "02",
+          title: "User & Owner Login",
+          arabicTitle: "تسجيل الدخول للمستخدم ومالك الفندق",
+          subtitle: "Split-screen login supporting email/username, Google Sign-In, and owner onboarding",
+          category: "Onboarding & Auth",
+          description:
+            "Signature white-and-navy split-screen login card featuring username/email and password fields, Forgot Password link, Google OAuth button, and a dedicated Create Account Owner link.",
+          uxHighlights: [
+            "High-contrast split backdrop framing the centered authentication card.",
+            "Multiple sign-in paths: credentials, Google Sign-In, or Owner registration.",
+            "Clear top-right Create Account shortcut for new guests.",
+          ],
+          image: hotelScreen02,
+          aspectRatio: "web",
+        },
+        {
+          id: "hotel-screen-3",
+          number: "03",
+          title: "Create User Account",
+          arabicTitle: "إنشاء حساب مستخدم جديد",
+          subtitle: "Guest registration capturing email, contact number, and Algerian wilaya",
+          category: "Onboarding & Auth",
+          description:
+            "Clean 2-column registration form collecting Email, User name, Contact Number, Wilaya, Username, and Password with active blue input focus states.",
+          uxHighlights: [
+            "Compact 2-column grid minimizing vertical scrolling.",
+            "Localized Wilaya field tailored for Algerian hotel bookings.",
+            "Direct Login link below the primary Create Account CTA.",
+          ],
+          image: hotelScreen03,
+          aspectRatio: "web",
+        },
+        {
+          id: "hotel-screen-4",
+          number: "04",
+          title: "Hotel Search & Catalog",
+          arabicTitle: "البحث واستكشاف الفنادق",
+          subtitle: "Filter bar by availability, person count, and location with booking cards",
+          category: "Landing & Discovery",
+          description:
+            "Main booking workspace combining a persistent left sidebar, top search bar (Check Available, Person dropdown, Select Location, Search), sort/filter controls, and 3-column hotel cards.",
+          uxHighlights: [
+            "Soft sky-blue filter strip highlighting availability, guests, and location.",
+            "Uniform hotel cards showing photo, stay dates, duration, address, and total price.",
+            "Quick '+' action button on every card to start booking.",
+          ],
+          image: hotelScreen04,
+          aspectRatio: "web",
+        },
+        {
+          id: "hotel-screen-5",
+          number: "05",
+          title: "Hotel Details & Rooms (Hotel Bay Oran)",
+          arabicTitle: "تفاصيل الفندق والغرف المتاحة",
+          subtitle: "Photo collage, hotel description, 8 amenity icons, and selectable room cards",
+          category: "Landing & Discovery",
+          description:
+            "Dedicated property detail view for Hotel Bay Oran featuring a 3-photo bento gallery, About Hotel summary, 8-item amenity strip (bedroom, living room, bathroom, Wi-Fi, AC, TV), and available room cards.",
+          uxHighlights: [
+            "3-image gallery showcasing exterior, pool, and interior suite.",
+            "Glanceable icon row summarizing room capacity and included facilities.",
+            "Side-by-side room cards with nightly DA rates and '+' booking triggers.",
+          ],
+          image: hotelScreen05,
+          aspectRatio: "web-tall",
+        },
+        {
+          id: "hotel-screen-6",
+          number: "06",
+          title: "Payment Checkout (Step 2 of 3)",
+          arabicTitle: "إتمام الدفع الإلكتروني",
+          subtitle: "Guided 3-step card payment form with clear validation fields",
+          category: "Booking & Checkout",
+          description:
+            "Focused Step 2 checkout modal displaying progress circles (1 → 2 → 3), Card Number, Exp Date, CVV, and confirmation code fields above the full-width 'Pay Now!' button.",
+          uxHighlights: [
+            "Clear 3-step progress indicator showing active payment step.",
+            "Distraction-free split-screen layout keeping focus on checkout.",
+            "Explicit Cancel option beneath the primary payment action.",
+          ],
+          image: hotelScreen06,
+          aspectRatio: "web",
+        },
+        {
+          id: "hotel-screen-7",
+          number: "07",
+          title: "Payment Completed (Step 3 of 3)",
+          arabicTitle: "تم تأكيد الدفع بنجاح",
+          subtitle: "Visual confirmation state completing the 3-step booking flow",
+          category: "Booking & Checkout",
+          description:
+            "Final checkout step celebrating 'Yay! Payment Completed' with Step 3 active, green checkmark illustration, and 'Go to Dashboard' CTA.",
+          uxHighlights: [
+            "Positive emerald confirmation badge reinforcing completed transaction.",
+            "Single primary 'Go to Dashboard' button returning users to their bookings.",
+            "Visual continuity with Step 2 payment layout.",
+          ],
+          image: hotelScreen07,
+          aspectRatio: "web",
+        },
+        {
+          id: "hotel-screen-8",
+          number: "08",
+          title: "My Bookings List",
+          arabicTitle: "قائمة حجوزاتي",
+          subtitle: "Personal reservation card with initial/total payment and edit/delete actions",
+          category: "Booking & Checkout",
+          description:
+            "Active bookings dashboard displaying the guest's reservation card with stay dates, duration, address, Initial Payment ($200), Total Payment ($400), plus print, filter, edit, and delete controls.",
+          uxHighlights: [
+            "Clear payment breakdown showing Initial vs. Total Payment.",
+            "Quick print, edit, and delete icon actions right on the card and toolbar.",
+            "Consistent sidebar highlighting active 'My Bookings' section.",
+          ],
+          image: hotelScreen08,
+          aspectRatio: "web",
+        },
+        {
+          id: "hotel-screen-9",
+          number: "09",
+          title: "Guest Profile & Settings",
+          arabicTitle: "إعدادات حساب المستخدم",
+          subtitle: "Profile banner, personal & wilaya inputs, and email management",
+          category: "Account & Settings",
+          description:
+            "User settings screen featuring navy profile banner, avatar & Edit button, 2-column form (Name, Email, Phone number, Wilaya, Username, Password), and '+Add Email Address' section.",
+          uxHighlights: [
+            "Role-aware top bar ('Hello, hotel User') and sidebar navigation.",
+            "Clean 2-column profile layout with Wilaya dropdown selector.",
+            "Dedicated 'My email Address' list with quick add action.",
+          ],
+          image: hotelScreen09,
+          aspectRatio: "web",
+        },
+        {
+          id: "hotel-screen-10",
+          number: "10",
+          title: "Hotel Owner Profile & Settings",
+          arabicTitle: "إعدادات حساب مالك الفندق",
+          subtitle: "Owner account settings paired with the manager sidebar navigation",
+          category: "Account & Settings",
+          description:
+            "Role-tailored settings page for Hotel Owners ('Hello, hotel owner') exposing the 'manager' navigation link alongside shared profile, wilaya, and email management controls.",
+          uxHighlights: [
+            "Consistent settings architecture shared across Guest and Owner roles.",
+            "Role-specific sidebar revealing the 'manager' operations tab.",
+            "Explicit role badge ('hotel owner') in the top-right user menu.",
+          ],
+          image: hotelScreen10,
+          aspectRatio: "web",
+        },
+        {
+          id: "hotel-screen-11",
+          number: "11",
+          title: "Owner Manager — Reservations",
+          arabicTitle: "لوحة المالك — إدارة الحجوزات",
+          subtitle: "Reservation KPI strip and status-tagged guest bookings table",
+          category: "Owner Management",
+          description:
+            "Property management dashboard displaying reservation/hotel/room tabs, KPI summary (10 total, 8 Completed, 2 Canceled, 7 Confirmed, 1 Pending, 48.0000 DA), search, and full reservation table.",
+          uxHighlights: [
+            "Glanceable 6-metric KPI bar summarizing booking volume and DA revenue.",
+            "Pill-tab switcher separating Reservation, Hotel, and Room views.",
+            "Actionable table rows with Booking ID, dates, guest count, room code, status pill, and edit/delete buttons.",
+          ],
+          image: hotelScreen11,
+          aspectRatio: "web-tall",
+        },
+        {
+          id: "hotel-screen-12",
+          number: "12",
+          title: "Owner Manager — Rooms Inventory",
+          arabicTitle: "لوحة المالك — قائمة الغرف",
+          subtitle: "Room inventory table with pricing, capacity, status, and Add Room trigger",
+          category: "Owner Management",
+          description:
+            "Rooms management tab within the Owner console featuring the shared KPI summary strip, prominent 'Add Room +' CTA button, and structured List Room table.",
+          uxHighlights: [
+            "Direct 'Add Room +' navy button positioned right above the room table.",
+            "Clear columns for Room Name, Room ID, Create Date, Person capacity, Price (8000 DA), and Status.",
+            "Inline edit and delete controls on every room row.",
+          ],
+          image: hotelScreen12,
+          aspectRatio: "web-tall",
+        },
+        {
+          id: "hotel-screen-13",
+          number: "13",
+          title: "Add Room Form",
+          arabicTitle: "إضافة غرفة جديدة",
+          subtitle: "Owner room creation modal with image upload, description, and room type",
+          category: "Owner Management",
+          description:
+            "Split-screen creation form allowing hotel owners to enter Room Name, Price, Person Room capacity, upload room image, attach description document, and choose Type Of Room.",
+          uxHighlights: [
+            "Clean 2-column layout pairing numeric inputs and file-attachment fields.",
+            "Active blue border highlighting the primary Room Name input.",
+            "Clear 'Create' CTA with 'Save And Exit ? Exit' fallback link.",
+          ],
+          image: hotelScreen13,
+          aspectRatio: "web",
+        },
+      ],
+      coreFeatures: [
+        {
+          title: "Hotel Discovery & Property Details",
+          arabicTitle: "استكشاف الفنادق وتفاصيل الغرف",
+          description:
+            "Public landing showcase, availability/guest/location search bar, and detailed hotel views with photo collages, amenity icons, and nightly room cards.",
+          impact: "Gives travelers clear visual and pricing context before starting a reservation.",
+        },
+        {
+          title: "3-Step Booking & Payment Checkout",
+          arabicTitle: "حجز ودفع إلكتروني في 3 خطوات",
+          description:
+            "Structured card payment flow with numbered step progress, instant confirmation screen, and personal My Bookings management.",
+          impact: "Reduces checkout friction and confirms reservations clearly.",
+        },
+        {
+          title: "Dual-Role Auth & Wilaya Profiles",
+          arabicTitle: "تسجيل وإعدادات للنزلاء وملاك الفنادق",
+          description:
+            "Dedicated login/registration and profile settings for both Guests and Hotel Owners, including Algerian Wilaya selection and Google Sign-In.",
+          impact: "Separates traveler booking flows from property owner operations cleanly.",
+        },
+        {
+          title: "Owner Reservation & Room Management",
+          arabicTitle: "لوحة مالك الفندق لإدارة الحجوزات والغرف",
+          description:
+            "Tabbed owner dashboard featuring KPI metrics, searchable reservation and room tables, status badges, and a dedicated Add Room form.",
+          impact: "Centralizes property inventory, guest tracking, and revenue visibility.",
+        },
+      ],
+    },
+
+    reflection: {
+      challenges: [
+        "Designing a cohesive experience that serves both everyday hotel guests and property owners managing reservations and room inventory.",
+        "Balancing data-dense management tables and KPI summaries with an inviting, clutter-free hospitality landing and room-inspection flow.",
+        "Maintaining visual consistency across 13 web screens spanning public marketing, split-screen forms, and sidebar-driven dashboards.",
+      ],
+      approaches: [
+        {
+          challenge: "Separating Guest and Owner Flows Without Visual Drift",
+          approach:
+            "Used a shared left-sidebar shell and navy-and-white component library while tailoring role tabs ('My Bookings' vs. 'manager') per user role.",
+        },
+        {
+          challenge: "Keeping Checkout & Room Creation Focused",
+          approach:
+            "Isolated Login, Registration, Payment, Confirmation, and Add Room into centered split-screen cards free of dashboard distractions.",
+        },
+        {
+          challenge: "Making Owner Tables Scannable",
+          approach:
+            "Paired a compact 6-metric KPI bar with semantic status badges and consistent row actions across Reservations and Rooms tabs.",
+        },
+      ],
+      learnings: [
+        "Establishing a strict color and card hierarchy (deep navy CTAs on crisp white surfaces) keeps multi-role web apps unified.",
+        "Designing the full end-to-end journey—from public landing page to owner table CRUD—reveals shared components early and speeds up Figma assembly.",
+        "Visual steppers and confirmation screens are essential for building user trust in booking and payment flows.",
+      ],
+      improvements: [
+        "Standardize placeholder copy and currency display (e.g., consistent DZD formatting across all hotel cards and payment summaries).",
+        "Add interactive date-range calendar popovers and room photo lightbox previews.",
+        "Introduce a responsive mobile web layout alongside the desktop dashboard views.",
+      ],
+      futurePossibilities: [
+        "Interactive map view filtering hotels across all Algerian wilayas.",
+        "Real-time room availability calendar for hotel owners to block or adjust seasonal pricing.",
+        "Automated email/PDF booking receipts generated upon payment completion.",
       ],
     },
   },

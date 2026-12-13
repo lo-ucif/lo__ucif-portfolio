@@ -17,6 +17,9 @@ import point43Mockup from "@/assets/case-studies/mockups/point43-transparent.web
 import point43PhoneLeft from "@/assets/case-studies/mockups/phones/point43-left.webp";
 import point43PhoneCenter from "@/assets/case-studies/mockups/phones/point43-center.webp";
 import point43PhoneRight from "@/assets/case-studies/mockups/phones/point43-right.webp";
+import hotelMockup from "@/assets/case-studies/mockups/hotel-transparent.webp";
+import hotelLaptopLeft from "@/assets/case-studies/mockups/hotel-laptop-left.webp";
+import hotelLaptopRight from "@/assets/case-studies/mockups/hotel-laptop-right.webp";
 import type { CaseStudySummary } from "@/features/case-studies/types";
 
 export const caseStudySummaries: CaseStudySummary[] = [
@@ -131,5 +134,25 @@ export const caseStudySummaries: CaseStudySummary[] = [
     figmaLink:
       "https://www.figma.com/design/hx4E6cZLWqvRjPWsZ5nXpN/my-portfolio?node-id=585-131",
     linkedin: "https://lnkd.in/p/dz_eNQ82",
+  },
+  {
+    id: "6",
+    slug: "hotel-booking",
+    title: "Hotel Booking Platform",
+    arabicTitle: "منصة حجز الفنادق والغرف",
+    shortDescription:
+      "Web platform UI/UX design completed in 2025 as a university project for hotel and room reservations—featuring hotel discovery, room inspection, multi-step payment checkout, and dedicated dashboards for guests and hotel owners.",
+    platformType: "web",
+    presentationHeading: "Web Presentation",
+    role: "UI/UX Designer",
+    methodologySummary: "UI/UX Designer · Figma · Design System · Auto Layout · Prototyping",
+    targetLabel: "Context & Status",
+    organization: "University Project · Completed (2025)",
+    heroImage: hotelMockup,
+    mockupImage: hotelMockup,
+    laptopMockups: {
+      left: hotelLaptopLeft,
+      right: hotelLaptopRight,
+    },
   },
 ];
