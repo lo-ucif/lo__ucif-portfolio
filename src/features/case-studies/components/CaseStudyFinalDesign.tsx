@@ -375,7 +375,7 @@ export function CaseStudyFinalDesign({
                   className={`absolute inset-0 w-full h-full block ${
                     currentScreen.aspectRatio === "web-tall"
                       ? "object-contain"
-                      : "object-cover"
+                      : "object-cover object-top"
                   }`}
                 />
               </AnimatePresence>

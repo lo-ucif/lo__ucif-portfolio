@@ -112,7 +112,6 @@ import hotelScreen01 from "@/assets/case-studies/hotel-booking/screen-01-landing
 import hotelScreen02 from "@/assets/case-studies/hotel-booking/screen-02-login.webp";
 import hotelScreen03 from "@/assets/case-studies/hotel-booking/screen-03-register.webp";
 import hotelScreen04 from "@/assets/case-studies/hotel-booking/screen-04-search-catalog.webp";
-import hotelScreen05 from "@/assets/case-studies/hotel-booking/screen-05-hotel-details.webp";
 import hotelScreen06 from "@/assets/case-studies/hotel-booking/screen-06-payment.webp";
 import hotelScreen07 from "@/assets/case-studies/hotel-booking/screen-07-payment-success.webp";
 import hotelScreen08 from "@/assets/case-studies/hotel-booking/screen-08-my-bookings.webp";
@@ -4316,7 +4315,7 @@ export const caseStudies: CaseStudy[] = [
             "Visual 'Most Picked' bento grid highlighting featured hotels.",
           ],
           image: hotelScreen01,
-          aspectRatio: "web-tall",
+          aspectRatio: "web",
         },
         {
           id: "hotel-screen-2",
@@ -4370,25 +4369,8 @@ export const caseStudies: CaseStudy[] = [
           aspectRatio: "web",
         },
         {
-          id: "hotel-screen-5",
-          number: "05",
-          title: "Hotel Details & Rooms (Hotel Bay Oran)",
-          arabicTitle: "تفاصيل الفندق والغرف المتاحة",
-          subtitle: "Photo collage, hotel description, 8 amenity icons, and selectable room cards",
-          category: "Landing & Discovery",
-          description:
-            "Dedicated property detail view for Hotel Bay Oran featuring a 3-photo bento gallery, About Hotel summary, 8-item amenity strip (bedroom, living room, bathroom, Wi-Fi, AC, TV), and available room cards.",
-          uxHighlights: [
-            "3-image gallery showcasing exterior, pool, and interior suite.",
-            "Glanceable icon row summarizing room capacity and included facilities.",
-            "Side-by-side room cards with nightly DA rates and '+' booking triggers.",
-          ],
-          image: hotelScreen05,
-          aspectRatio: "web-tall",
-        },
-        {
           id: "hotel-screen-6",
-          number: "06",
+          number: "05",
           title: "Payment Checkout (Step 2 of 3)",
           arabicTitle: "إتمام الدفع الإلكتروني",
           subtitle: "Guided 3-step card payment form with clear validation fields",
@@ -4405,7 +4387,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           id: "hotel-screen-7",
-          number: "07",
+          number: "06",
           title: "Payment Completed (Step 3 of 3)",
           arabicTitle: "تم تأكيد الدفع بنجاح",
           subtitle: "Visual confirmation state completing the 3-step booking flow",
@@ -4422,7 +4404,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           id: "hotel-screen-8",
-          number: "08",
+          number: "07",
           title: "My Bookings List",
           arabicTitle: "قائمة حجوزاتي",
           subtitle: "Personal reservation card with initial/total payment and edit/delete actions",
@@ -4439,7 +4421,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           id: "hotel-screen-9",
-          number: "09",
+          number: "08",
           title: "Guest Profile & Settings",
           arabicTitle: "إعدادات حساب المستخدم",
           subtitle: "Profile banner, personal & wilaya inputs, and email management",
@@ -4456,7 +4438,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           id: "hotel-screen-10",
-          number: "10",
+          number: "09",
           title: "Hotel Owner Profile & Settings",
           arabicTitle: "إعدادات حساب مالك الفندق",
           subtitle: "Owner account settings paired with the manager sidebar navigation",
@@ -4473,7 +4455,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           id: "hotel-screen-11",
-          number: "11",
+          number: "10",
           title: "Owner Manager — Reservations",
           arabicTitle: "لوحة المالك — إدارة الحجوزات",
           subtitle: "Reservation KPI strip and status-tagged guest bookings table",
@@ -4490,7 +4472,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           id: "hotel-screen-12",
-          number: "12",
+          number: "11",
           title: "Owner Manager — Rooms Inventory",
           arabicTitle: "لوحة المالك — قائمة الغرف",
           subtitle: "Room inventory table with pricing, capacity, status, and Add Room trigger",
@@ -4507,7 +4489,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           id: "hotel-screen-13",
-          number: "13",
+          number: "12",
           title: "Add Room Form",
           arabicTitle: "إضافة غرفة جديدة",
           subtitle: "Owner room creation modal with image upload, description, and room type",
