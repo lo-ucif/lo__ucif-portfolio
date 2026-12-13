@@ -13,9 +13,34 @@ import tabaro3Mockup from "@/assets/case-studies/mockups/tabaro3-transparent.web
 import tabaro3PhoneLeft from "@/assets/case-studies/mockups/phones/tabaro3-left.webp";
 import tabaro3PhoneCenter from "@/assets/case-studies/mockups/phones/tabaro3-center.webp";
 import tabaro3PhoneRight from "@/assets/case-studies/mockups/phones/tabaro3-right.webp";
+import point43Mockup from "@/assets/case-studies/mockups/point43-transparent.webp";
+import point43PhoneLeft from "@/assets/case-studies/mockups/phones/point43-left.webp";
+import point43PhoneCenter from "@/assets/case-studies/mockups/phones/point43-center.webp";
+import point43PhoneRight from "@/assets/case-studies/mockups/phones/point43-right.webp";
 import type { CaseStudySummary } from "@/features/case-studies/types";
 
 export const caseStudySummaries: CaseStudySummary[] = [
+  {
+    id: "5",
+    slug: "point-43",
+    title: "Point 43",
+    arabicTitle: "منصة التحديات والابتكار",
+    shortDescription:
+      "Mobile application UI/UX design for a university educational project (discontinued) connecting Challenge Providers with Participants across challenge creation, team collaboration, solution submission, evaluation, rewards, and certificates.",
+    platformType: "app",
+    presentationHeading: "Mobile Presentation",
+    role: "UI/UX Designer",
+    methodologySummary: "UI/UX Designer · Figma · Design System · Auto Layout · Prototyping",
+    targetLabel: "Context & Users",
+    organization: "University Educational Project (Discontinued) · Providers, Participants & Admins",
+    heroImage: point43Mockup,
+    mockupImage: point43Mockup,
+    phoneMockups: {
+      left: point43PhoneLeft,
+      center: point43PhoneCenter,
+      right: point43PhoneRight,
+    },
+  },
   {
     id: "4",
     slug: "tabaro3-app",

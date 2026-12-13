@@ -22,6 +22,7 @@ export function CaseStudyCard(props: CaseStudySummary) {
     arabicTitle,
     shortDescription,
     role,
+    methodologySummary,
     heroImage,
     mockupImage,
     phoneMockups,
@@ -29,6 +30,7 @@ export function CaseStudyCard(props: CaseStudySummary) {
     presentationHeading: customHeading,
     platformType = "app",
     organization,
+    targetLabel: customTargetLabel,
     figmaLink,
     liveDemo,
     linkedin,
@@ -59,13 +61,14 @@ export function CaseStudyCard(props: CaseStudySummary) {
   const displaySubtitle = csTrans?.arabicTitle || arabicTitle;
   const displayShortDesc = csTrans?.shortDescription || shortDescription;
 
-  const targetLabel = isArabic
-    ? platformType === "app"
-      ? "المؤسسة المستهدفة"
-      : "القطاع المستهدف"
-    : platformType === "app"
-      ? "Target Institution"
-      : "Target Sector";
+  const targetLabel =
+    csTrans?.targetLabel ||
+    (isArabic
+      ? platformType === "app"
+        ? "المؤسسة المستهدفة"
+        : "القطاع المستهدف"
+      : customTargetLabel ||
+        (platformType === "app" ? "Target Institution" : "Target Sector"));
 
   const targetValue =
     csTrans?.targetSector ||
@@ -75,6 +78,10 @@ export function CaseStudyCard(props: CaseStudySummary) {
       : "Algerian Driving Schools");
 
   const displayRole = isArabic ? "مصمم واجهات وتجربة المستخدم" : role;
+  const displayMethodology =
+    csTrans?.methodologySummary ||
+    methodologySummary ||
+    `${displayRole} · ${t.caseStudies.roleMethodologyValue}`;
 
   return (
     <motion.article
@@ -117,7 +124,7 @@ export function CaseStudyCard(props: CaseStudySummary) {
               {t.caseStudies.roleMethodology}
             </span>
             <span className="font-['Inter'] text-[13.5px] text-white font-medium mt-1">
-              {displayRole} · {t.caseStudies.roleMethodologyValue}
+              {displayMethodology}
             </span>
           </div>
 

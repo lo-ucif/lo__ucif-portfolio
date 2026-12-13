@@ -108,7 +108,9 @@ export type CaseStudySummary = {
   platformType?: "app" | "web";
   presentationHeading?: string;
   role: string;
+  methodologySummary?: string;
   organization?: string;
+  targetLabel?: string;
   heroImage: string;
   mockupImage?: string;
   phoneMockups?: PhoneMockups;

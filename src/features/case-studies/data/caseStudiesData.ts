@@ -80,6 +80,31 @@ import tabaro3Screen18 from "@/assets/case-studies/tabaro3/screen-18-onboarding-
 import tabaro3Screen19 from "@/assets/case-studies/tabaro3/screen-19-new-request.webp";
 import tabaro3Screen20 from "@/assets/case-studies/tabaro3/screen-20-donation-history.webp";
 import tabaro3Screen21 from "@/assets/case-studies/tabaro3/screen-21-chronic-conditions.webp";
+import point43Mockup from "@/assets/case-studies/mockups/point43-transparent.webp";
+import point43PhoneLeft from "@/assets/case-studies/mockups/phones/point43-left.webp";
+import point43PhoneCenter from "@/assets/case-studies/mockups/phones/point43-center.webp";
+import point43PhoneRight from "@/assets/case-studies/mockups/phones/point43-right.webp";
+import point43Screen01 from "@/assets/case-studies/point43/screen-01-email-verification.webp";
+import point43Screen02 from "@/assets/case-studies/point43/screen-02-account-created.webp";
+import point43Screen03 from "@/assets/case-studies/point43/screen-03-forgot-password.webp";
+import point43Screen04 from "@/assets/case-studies/point43/screen-04-reset-password.webp";
+import point43Screen05 from "@/assets/case-studies/point43/screen-05-search-filters.webp";
+import point43Screen06 from "@/assets/case-studies/point43/screen-06-team-details.webp";
+import point43Screen07 from "@/assets/case-studies/point43/screen-07-invite-members.webp";
+import point43Screen08 from "@/assets/case-studies/point43/screen-08-participant-profile.webp";
+import point43Screen09 from "@/assets/case-studies/point43/screen-09-provider-console.webp";
+import point43Screen10 from "@/assets/case-studies/point43/screen-10-create-challenge-step1.webp";
+import point43Screen11 from "@/assets/case-studies/point43/screen-11-create-challenge-step2.webp";
+import point43Screen12 from "@/assets/case-studies/point43/screen-12-provider-profile.webp";
+import point43Screen13 from "@/assets/case-studies/point43/screen-13-notifications.webp";
+import point43Screen14 from "@/assets/case-studies/point43/screen-14-moderation-queue.webp";
+import point43Screen15 from "@/assets/case-studies/point43/screen-15-admin-profile.webp";
+import point43Screen16 from "@/assets/case-studies/point43/screen-16-splash.webp";
+import point43Screen17 from "@/assets/case-studies/point43/screen-17-onboarding.webp";
+import point43Screen18 from "@/assets/case-studies/point43/screen-18-login.webp";
+import point43Screen19 from "@/assets/case-studies/point43/screen-19-create-account.webp";
+import point43Screen20 from "@/assets/case-studies/point43/screen-20-account-type.webp";
+import point43Screen21 from "@/assets/case-studies/point43/screen-21-professional-status.webp";
 import {
   FigmaIcon,
   ReactIcon,
@@ -89,6 +114,843 @@ import {
 import type { CaseStudy } from "@/features/case-studies/types";
 
 export const caseStudies: CaseStudy[] = [
+  {
+    id: "5",
+    slug: "point-43",
+    title: "Point 43",
+    arabicTitle: "منصة التحديات والابتكار",
+    subtitle: "Mobile Application · University Educational Project",
+    shortDescription:
+      "Mobile application UI/UX design for a university educational project (discontinued) connecting Challenge Providers with Participants across challenge creation, team collaboration, solution submission, evaluation, rewards, and certificates.",
+    projectType: "Mobile Application",
+    platformType: "app",
+    role: "UI/UX Designer",
+    designResponsibilities: [
+      "User Interface Design",
+      "User Experience Design",
+      "Design System",
+      "Auto Layout",
+      "Prototyping",
+      "Role-Based Permissions UX",
+      "Mobile App UI",
+    ],
+    mainDesignFocus:
+      "Permanent role-locked onboarding, end-to-end provider challenge creation & lifecycle management, team-based participant discovery, and transparent evaluation and moderation workflows.",
+    platform: "Mobile Application (iOS & Android)",
+    timeline: "2026",
+    organization: "University Educational Project (Discontinued)",
+    heroImage: point43Mockup,
+    mockupImage: point43Mockup,
+    phoneMockups: {
+      left: point43PhoneLeft,
+      center: point43PhoneCenter,
+      right: point43PhoneRight,
+    },
+    galleryMockups: [
+      {
+        title: "3-Phone Perspective Mockup",
+        image: point43Mockup,
+        caption: "Point 43 — Account Type Selection, Brand Splash, and Login",
+      },
+    ],
+    presentationHeading: "Mobile Presentation",
+    tools: [{ label: "Figma", icon: FigmaIcon }],
+
+    overview: {
+      summary:
+        "Point 43 is a mobile application UI/UX design created as a university educational project (not continued into production). It models a digital challenge-management app connecting Challenge Providers with Participants to transform real problems into structured innovation challenges—covering challenge creation, management, publication, team collaboration, solution submission, evaluation, rewards, and certificates.",
+      objectives: [
+        "Design a mobile-first application with permanent account-type selection during registration: Participant (مشارك) and Challenge Provider (مزوّد تحديات).",
+        "Build a complete Provider Console and Challenge Workspace supporting multi-step creation, Edit, Preview, Manage, Publish & Pay, and Payment Result.",
+        "Streamline Participant challenge discovery with category/reward/deadline filters, eligible solver invitations, team collaboration, and solution submission.",
+        "Deliver an Admin Moderation Queue, evaluation & winner selection workflows, real-time notifications, rewards, certificates, and bilingual (العربية / English) security settings.",
+      ],
+    },
+
+    problemsList: [
+      {
+        title: "Unstructured Innovation Challenges",
+        description:
+          "Organizations struggle to publish clear technical briefs, eligibility rules, datasets, and reward structures in a single transparent workspace.",
+      },
+      {
+        title: "Fragmented Team & Submission Coordination",
+        description:
+          "Participants lack dedicated tools to discover relevant challenges, invite eligible teammates by skill, and coordinate final solution submissions.",
+      },
+      {
+        title: "Role Confusion & Permission Gaps",
+        description:
+          "Multi-sided innovation platforms need strict separation between Challenge Providers, Participants, and Platform Administrators from registration onward.",
+      },
+      {
+        title: "Opaque Review, Payment & Moderation Tracking",
+        description:
+          "Providers and admins need clear lifecycle visibility across drafts, publication fee settlement, moderation approval, evaluation progress, and rewards.",
+      },
+    ],
+
+    useCaseDiagram: {
+      systemName: "Point 43 Challenge & Innovation Ecosystem",
+      actors: [
+        {
+          id: "participant",
+          name: "Participant",
+          arabicName: "مشارك",
+          role: "Solution Seeker (Locked Role)",
+          useCases: [
+            "Search & Filter Challenges by Category, Reward & Deadline",
+            "Form Teams & Invite Eligible Solvers by Skill",
+            "Submit Solutions & Track Team Submission Status",
+            "View Evaluation Feedback, Rewards & Certificates",
+          ],
+        },
+        {
+          id: "provider",
+          name: "Challenge Provider",
+          arabicName: "مزوّد تحديات",
+          role: "Organization / Company (Locked Role)",
+          useCases: [
+            "Create Challenges via Guided Multi-Step Workspace",
+            "Manage Lifecycle (Draft, Published, Publish & Pay)",
+            "Review Submissions & Track Evaluation Percentage",
+            "Select Winners, Issue Rewards & File Admin Reports",
+          ],
+        },
+        {
+          id: "admin",
+          name: "Platform Administrator",
+          arabicName: "مدير المنصة",
+          role: "Super Admin (Internal Access)",
+          useCases: [
+            "Review Moderation Queue & Approve Pending Challenges",
+            "Verify Publication Fee Settlements & Payment Status",
+            "Monitor Plagiarism Reports & Platform Disputes",
+            "Manage Security, 2FA & Real-Time Audit Alerts",
+          ],
+        },
+      ],
+    },
+
+    toolsUsed: [
+      {
+        name: "Figma",
+        category: "UI/UX Interface Design",
+        description:
+          "End-to-end responsive screens, violet brand identity, and role-specific workspaces for Participants, Providers, and Admins.",
+      },
+      {
+        name: "Design System",
+        category: "Design System",
+        description:
+          "Unified color tokens, status badges (Published, Draft, Pending Review, Team Lead), form inputs, and floating bottom navigation.",
+      },
+      {
+        name: "Auto Layout",
+        category: "Responsive Architecture",
+        description:
+          "Adaptive cards, filter pill groups, KPI tiles, and multi-step mobile forms designed with Auto Layout for iOS and Android viewports.",
+      },
+      {
+        name: "Prototyping",
+        category: "Interaction & Workflow",
+        description:
+          "Interactive prototypes connecting authentication, challenge creation, search filtering, team invitations, and moderation reviews.",
+      },
+    ],
+
+    problem: {
+      statement:
+        "Innovation programs and technical competitions are often scattered across spreadsheets, forms, and messaging apps—creating friction for Challenge Providers, Participants, and reviewers.",
+      context:
+        "Designed as a university educational project (discontinued), Point 43 models a mobile application bridging organizations with real-world technical challenges and skilled solvers, making challenge creation, team collaboration, evaluation, and rewards simple and transparent.",
+      targetAudience:
+        "Challenge Providers, Participants, Teams, and Platform Administrators.",
+      challenges: [
+        {
+          number: "01",
+          title: "Permanent Role Selection Clarity",
+          description:
+            "Users must clearly choose and lock their permanent account type (Participant or Challenge Provider) during registration with transparent security settings.",
+        },
+        {
+          number: "02",
+          title: "Multi-Step Challenge Authoring",
+          description:
+            "Providers need a guided 4-step flow with autosave drafts, starter dataset uploads, and seamless transitions to Preview, Publish & Pay, and Payment Result.",
+        },
+        {
+          number: "03",
+          title: "Skill-Based Team Formation",
+          description:
+            "Participants need fast discovery filters alongside team rosters and eligible-solver search by technical skill.",
+        },
+        {
+          number: "04",
+          title: "Trust, Moderation & Auditability",
+          description:
+            "Administrators require a structured Moderation Queue and real-time audit/payment alerts before challenges go live.",
+        },
+      ],
+    },
+
+    research: {
+      overview:
+        "The UX architecture aligns three distinct user journeys—Participants, Challenge Providers, and Platform Administrators—around a shared visual language of soft lavender ambient glows, crisp white elevated cards, and high-contrast electric violet actions (#7C5CFA / #6D4AFF).",
+      userNeeds: [
+        "Permanent account-type selection during registration with clear locked-role visibility in profile settings.",
+        "Guided multi-step Challenge Workspace with real-time draft autosave, file attachments, and lifecycle status tags.",
+        "Multi-dimensional challenge filtering by Category, Reward Type (Cash Prize, Internship, Certificate), and Deadline.",
+        "Clear team collaboration status showing team lead, member roles, last submission activity, and eligible solver invitations.",
+      ],
+      persona: {
+        name: "Amina Benali & TechVision Solutions",
+        tagline: "Participant (Solution Seeker) & Challenge Provider",
+        quote:
+          "As a designer and solver, I want to find active challenges with clear rewards and deadlines, assemble a balanced 4-person team, and track our submission transparently.",
+        demographics: [
+          { label: "Target Users", value: "Providers, Participants, Teams & Admins" },
+          { label: "Platform", value: "Mobile App (iOS & Android)" },
+          { label: "Context", value: "University Educational Project (Discontinued)" },
+          { label: "Timeline", value: "2026" },
+        ],
+        goals: [
+          "Discover published challenges filtered by domain, reward type, and deadline.",
+          "Invite eligible solvers by skill and monitor team submission status.",
+          "Publish challenges cleanly with automated draft saving, payment tracking, and moderation approval.",
+        ],
+        painPoints: [
+          "Long unguided challenge creation forms with risk of losing unsaved briefs.",
+          "Difficulty finding teammates with complementary AI, backend, and mobile skills.",
+          "Unclear status between draft, payment pending, moderation review, and live publication.",
+        ],
+        isPlaceholder: false,
+      },
+      journey: [
+        {
+          phase: "01. Registration & Verification",
+          goal: "Verify identity and lock permanent account role",
+          action: "Completes 6-digit email verification, sets credentials, and lands on Point 43 welcome state",
+          touchpoint: "Email Verification & Account Created",
+          experience: "positive",
+        },
+        {
+          phase: "02. Provider Workspace",
+          goal: "Create and publish a structured innovation challenge",
+          action: "Monitors KPIs in Provider Console and completes guided 4-step challenge creation with dataset upload",
+          touchpoint: "Provider Console & Create Challenge",
+          experience: "positive",
+        },
+        {
+          phase: "03. Discovery & Team Building",
+          goal: "Find a challenge and assemble an eligible team",
+          action: "Filters challenges by AI & Data / Cash Prize, inspects Team Details, and invites solvers by skill",
+          touchpoint: "Search & Filters, Team Details & Invite Members",
+          experience: "positive",
+        },
+        {
+          phase: "04. Moderation & Alerts",
+          goal: "Approve published challenges and track real-time events",
+          action: "Admins review pending challenges and payment status while users track notifications",
+          touchpoint: "Moderation Queue & Notifications",
+          experience: "positive",
+        },
+      ],
+      keyInsights: [
+        {
+          number: "01",
+          title: "Role-Tailored Navigation, Shared Design Language",
+          takeaway:
+            "Whether viewing the Provider Console, Participant Profile, or Admin Moderation Queue, consistent pill cards, status badges, and bottom navigation eliminate re-learning.",
+        },
+        {
+          number: "02",
+          title: "Autosave Confidence in Complex Creation Flows",
+          takeaway:
+            "Surfacing live 'Draft autosaved' confirmations and step indicators (Step 1 of 4, Step 2 of 4) keeps providers confident while authoring detailed technical briefs.",
+        },
+        {
+          number: "03",
+          title: "Transparent Lifecycle & Payment Badges",
+          takeaway:
+            "Pairing status pills (Published, Draft, Pending Review, Submitted) with payment indicators (Paid 15,000 DZD / Payment Pending) clarifies every stage of the marketplace.",
+        },
+      ],
+    },
+
+    designProcess: {
+      overview:
+        "Designed in Figma using Auto Layout, reusable component variants, and a cohesive light-mode design system featuring signature electric violet accents, soft radial header glows, and pill-shaped controls.",
+      informationArchitecture: {
+        description:
+          "Structured around role-aware workspaces sharing consistent header controls, card anatomy, and floating pill navigation.",
+        hierarchy: [
+          {
+            title: "Authentication & Security Flows",
+            items: [
+              "Email Verification (6-Digit OTP Input & Resend Flow)",
+              "Account Created Success State (Point 43 Brand Welcome)",
+              "Forgot Password & Reset Password Flows",
+            ],
+          },
+          {
+            title: "Participant Experience",
+            items: [
+              "Search & Filters (Category, Reward Type, Deadline & Status)",
+              "Team Details (Roster, Team Lead Badge & Submission Status)",
+              "Invite Members (Suggested Eligible Solvers & Skill Search)",
+              "Participant Profile (Locked Role, Profile Completion, 2FA & Bilingual Settings)",
+            ],
+          },
+          {
+            title: "Challenge Provider & Admin Workspaces",
+            items: [
+              "Provider Console (Published, Submissions, Drafts & Evaluated KPIs)",
+              "Create Challenge Steps 1–4 (Core Details, Scope & Starter Files, Rewards, Publish & Pay)",
+              "Provider Profile (Organization Info, Representative & Report/Dispute Action)",
+              "Notifications Center, Admin Moderation Queue & Super Admin Settings",
+            ],
+          },
+        ],
+      },
+      userFlow: {
+        description:
+          "Connected end-to-end flows linking onboarding, challenge creation, participant discovery, team collaboration, and admin moderation.",
+        steps: [
+          "Email Verification & Account Creation",
+          "Provider Console & Guided Challenge Creation",
+          "Participant Search, Filters & Team Invitations",
+          "Admin Moderation Queue & Notifications",
+        ],
+        nodes: [
+          {
+            step: 1,
+            title: "Verify & Activate",
+            touchpoint: "Email Verification → Account Created",
+            userAction: "Enters 6-digit verification code and proceeds to explore challenges",
+            systemResponse: "Activates locked Participant or Challenge Provider account",
+          },
+          {
+            step: 2,
+            title: "Author Challenge",
+            touchpoint: "Provider Console → Create Challenge (Steps 1–2)",
+            userAction: "Defines title, category, team size, deliverables, dates, and starter dataset ZIP",
+            systemResponse: "Autosaves draft continuously and tracks readiness toward Publish & Pay",
+          },
+          {
+            step: 3,
+            title: "Discover & Collaborate",
+            touchpoint: "Search & Filters → Team Details → Invite Members",
+            userAction: "Filters live challenges and invites eligible solvers matching required skills",
+            systemResponse: "Updates team roster (4/4), tracks draft/submission activity, and notifies members",
+          },
+          {
+            step: 4,
+            title: "Moderate & Notify",
+            touchpoint: "Moderation Queue & Notifications",
+            userAction: "Admin reviews pending challenge & fee status; users filter unread alerts",
+            systemResponse: "Publishes approved challenges live and confirms payment/submission updates",
+          },
+        ],
+      },
+      wireframes: {
+        description:
+          "Built around high-clarity mobile and responsive card layouts with clear visual separation between metadata, filters, and primary CTAs.",
+        points: [
+          "Floating pill bottom navigation bar adapting cleanly per user role (Participant, Provider, Admin).",
+          "Consistent top bar with circular back button, centered page title, and notification bell indicator.",
+          "Rounded pill inputs with active violet focus borders and inline helper metadata.",
+        ],
+      },
+      designSystem: [
+        {
+          category: "Color Palette",
+          description:
+            "Clean off-white surfaces elevated with subtle violet ambient gradients and high-contrast status tokens.",
+          details: [
+            "Electric Violet: #7357F6 (Primary CTAs, Active Filter Chips & Brand Accent)",
+            "Soft Lavender Glow: #E8E2FF (Header Ambient Gradient & Active Tab Pills)",
+            "Status Emerald: #16A34A / #DCFCE7 (Published, Verified & Autosaved States)",
+            "Pure Surface: #FFFFFF on #F8F9FC (Elevated Rounded Cards & Pill Inputs)",
+          ],
+        },
+        {
+          category: "Typography Scale",
+          description:
+            "Crisp geometric sans-serif hierarchy optimized for scannable KPIs, bilingual labels, and dense card metadata.",
+          details: [
+            "Bold Page & Card Titles: High-contrast #111827 headings for instant hierarchy.",
+            "KPI Numerals: Oversized violet metrics (5 Published, 48 Submissions, 68% Evaluated).",
+            "Muted Metadata: Slate #6B7280 subtitles for deadlines, timestamps, and skill tags.",
+          ],
+        },
+        {
+          category: "Auto Layout & Components",
+          description:
+            "Modular Figma mobile component library built with Auto Layout and responsive constraints across screen sizes.",
+          details: [
+            "Challenge Cards with category pill, status badge, reward highlight, and primary action button.",
+            "Filter Chip Groups & Segmented Tabs (Personal Info / Professional / Settings).",
+            "Stepper Progress Dots, OTP Boxes, File Upload Dropzones, and Toggle Rows.",
+          ],
+        },
+      ],
+      componentsAndVariants: {
+        description:
+          "Comprehensive Figma component variants supporting multiple states across authentication, forms, cards, and role dashboards.",
+        items: [
+          "Status Badges: Published, Draft, Pending Review, Team Lead, Submitted, Solution Seeker (Locked).",
+          "Action Buttons: Primary Violet Pill CTA, Secondary Outlined Pill, Invited Disabled Pill, and Text Links.",
+          "Navigation Bars: 4-tab Provider Nav and 5-tab Participant / Admin Floating Pill Nav.",
+          "Profile & Security Rows: Key-value rows, green toggle switches, and destructive account actions.",
+        ],
+      },
+      interactivePrototyping: {
+        description:
+          "Connected interactive flows across registration, password recovery, challenge creation steps, filtering, and team invitations.",
+        features: [
+          "Multi-step onboarding and OTP verification progression with step dots.",
+          "Category, reward type, and deadline filter chip interactions with live result count.",
+          "Multi-step Create Challenge wizard with autosave feedback and file upload readiness.",
+        ],
+      },
+    },
+
+    solution: {
+      headline: "Complete End-to-End Innovation & Challenge Management Experience",
+      description:
+        "Point 43 unifies Challenge Providers, Participants, Teams, and Platform Administrators inside a cohesive design system—guiding every stage from role-locked onboarding and challenge creation to team collaboration, moderation, evaluation, rewards, and certificates.",
+      screens: [
+        {
+          id: "point43-screen-16",
+          number: "01",
+          title: "Branded Splash Screen",
+          arabicTitle: "شاشة البداية (Point 43)",
+          subtitle: "Minimalist launch screen featuring the Point 43 emblem and progress bar",
+          category: "Onboarding & Auth",
+          description:
+            "Clean white launch canvas centered on the Point 43 logo ('Challenge. Build. Innovate') with a violet loading indicator.",
+          uxHighlights: [
+            "Instant brand recognition with the signature violet 'P' droplet mark.",
+            "Tagline 'Challenge · Build · Innovate' setting platform purpose immediately.",
+            "Subtle two-tone progress bar communicating app initialization.",
+          ],
+          image: point43Screen16,
+          aspectRatio: "app",
+        },
+        {
+          id: "point43-screen-17",
+          number: "02",
+          title: "Welcome to Point.43",
+          arabicTitle: "مرحباً بك في Point.43",
+          subtitle: "Bilingual onboarding introducing challenge discovery and collaboration",
+          category: "Onboarding & Auth",
+          description:
+            "Bold typographic onboarding screen pairing the oversized '.43' brand mark with a clear mission statement and primary 'متابعة' action.",
+          uxHighlights: [
+            "Expressive oversized '.43' geometric brand visual anchoring the hierarchy.",
+            "Concise value proposition covering challenges, ideas, and collaboration.",
+            "Bilingual onboarding readiness ('متابعة') with step dots.",
+          ],
+          image: point43Screen17,
+          aspectRatio: "app",
+        },
+        {
+          id: "point43-screen-18",
+          number: "03",
+          title: "Welcome Back! Login",
+          arabicTitle: "تسجيل الدخول",
+          subtitle: "Clean sign-in portal with collaborative developer illustration",
+          category: "Onboarding & Auth",
+          description:
+            "Accessible login screen featuring rounded Email and Password inputs, Remember Me / Forgot Password links, and direct Create Account navigation.",
+          uxHighlights: [
+            "Tech-collaboration illustration reinforcing community problem solving.",
+            "Pill-shaped inputs with clear envelope and lock icon affordances.",
+            "Direct recovery and registration links below the primary 'Log In' CTA.",
+          ],
+          image: point43Screen18,
+          aspectRatio: "app",
+        },
+        {
+          id: "point43-screen-19",
+          number: "04",
+          title: "Create Your Account",
+          arabicTitle: "إنشاء حساب جديد",
+          subtitle: "Multi-step registration start with Full Name, Email, and Password",
+          category: "Onboarding & Auth",
+          description:
+            "First step of the 7-step registration flow collecting Full Name, Email Address, Password, and Confirm Password alongside a collaborative coder illustration.",
+          uxHighlights: [
+            "Clear 7-dot registration progress indicator anchored at the bottom.",
+            "Balanced 'return' and 'next' pill action pair.",
+            "Direct 'Already have an account? Log In' shortcut.",
+          ],
+          image: point43Screen19,
+          aspectRatio: "app",
+        },
+        {
+          id: "point43-screen-20",
+          number: "05",
+          title: "Choose Your Account Type",
+          arabicTitle: "اختيار نوع الحساب الدائم",
+          subtitle: "Permanent one-time selection between Solution Seeker and Challenge Provider",
+          category: "Onboarding & Auth",
+          description:
+            "Core architectural onboarding step where users permanently select either Solution Seeker (Participant) or Challenge Provider with explicit lock notice.",
+          uxHighlights: [
+            "Explicit clarity notice: 'Select once at registration — permanent & cannot be changed later.'",
+            "Radio-card selection pattern with violet border highlight for the chosen role.",
+            "Clear descriptions differentiating solvers from challenge-publishing organizations.",
+          ],
+          image: point43Screen20,
+          aspectRatio: "app",
+        },
+        {
+          id: "point43-screen-21",
+          number: "06",
+          title: "Professional Status & Field",
+          arabicTitle: "المستوى المهني ومجال الدراسة",
+          subtitle: "Structured profile profiling for tailored challenge and team matching",
+          category: "Onboarding & Auth",
+          description:
+            "Two-part registration step capturing Professional Status (High School, University, Bachelor's, Master's, PhD, Graduate, Self-Taught) and Field of Study with custom 'Other' inputs.",
+          uxHighlights: [
+            "2-column radio pill grid enabling fast, thumb-friendly single-tap selection.",
+            "Fallback 'Other' text inputs supporting non-standard backgrounds and fields.",
+            "Improves challenge recommendations and eligible-solver team discovery.",
+          ],
+          image: point43Screen21,
+          aspectRatio: "app",
+        },
+        {
+          id: "point43-screen-1",
+          number: "07",
+          title: "Email Verification",
+          arabicTitle: "التحقق من البريد الإلكتروني",
+          subtitle: "6-digit OTP verification flow during account registration",
+          category: "Onboarding & Auth",
+          description:
+            "Clean verification screen with dark-accent envelope illustration, 6-digit OTP code boxes with active violet focus state, resend link, and step progress indicator.",
+          uxHighlights: [
+            "Clear 6-digit segmented input with highlighted active cell.",
+            "Accessible 'Resend Code' recovery action and step indicator.",
+            "Balanced 'return' and primary 'Verify Email' actions.",
+          ],
+          image: point43Screen01,
+          aspectRatio: "app",
+        },
+        {
+          id: "point43-screen-2",
+          number: "08",
+          title: "Account Created Welcome",
+          arabicTitle: "تم إنشاء الحساب بنجاح",
+          subtitle: "Branded Point 43 confirmation screen launching users into challenges",
+          category: "Onboarding & Auth",
+          description:
+            "Celebratory confirmation featuring the Point 43 logo ('Challenge. Build. Innovate'), subtle '.43' watermark, onboarding completion dots, and primary 'Explore Challenges' CTA.",
+          uxHighlights: [
+            "Strong Point 43 brand mark with Challenge · Build · Innovate tagline.",
+            "Clear welcome message connecting skills to impactful solutions.",
+            "Single focused CTA leading directly into the challenge marketplace.",
+          ],
+          image: point43Screen02,
+          aspectRatio: "app",
+        },
+        {
+          id: "point43-screen-3",
+          number: "09",
+          title: "Forgot Password",
+          arabicTitle: "نسيت كلمة المرور",
+          subtitle: "Friendly account recovery prompt with email verification trigger",
+          category: "Onboarding & Auth",
+          description:
+            "Approachable password-recovery screen pairing custom illustration with rounded email input, secondary return option, and primary 'Verify Email' action.",
+          uxHighlights: [
+            "Custom editorial illustration softening password-recovery friction.",
+            "Single-field email entry with envelope icon affordance.",
+            "Consistent two-step progress indicator below primary CTA.",
+          ],
+          image: point43Screen03,
+          aspectRatio: "app",
+        },
+        {
+          id: "point43-screen-4",
+          number: "10",
+          title: "Reset Password",
+          arabicTitle: "إعادة تعيين كلمة المرور",
+          subtitle: "Secure new-password creation with confirmation field",
+          category: "Onboarding & Auth",
+          description:
+            "Second step of password recovery featuring collaborative wrench illustration, New Password and Confirm Password pill inputs, and full-width confirmation CTA.",
+          uxHighlights: [
+            "Paired lock-icon password inputs with generous touch targets.",
+            "Visual continuity with Forgot Password step indicator (Step 2 of 2).",
+            "Clear single primary action completing password reset.",
+          ],
+          image: point43Screen04,
+          aspectRatio: "app",
+        },
+        {
+          id: "point43-screen-5",
+          number: "11",
+          title: "Search & Filters",
+          arabicTitle: "البحث وتصفية التحديات",
+          subtitle: "Participant challenge discovery by category, reward type, and deadline",
+          category: "Participant Discovery",
+          description:
+            "Rich discovery interface combining keyword search across challenges, skills, and teams with multi-row filter pills, live match count ('Apply Filters (18)'), and challenge result cards.",
+          uxHighlights: [
+            "Multi-criteria filtering: Category, Reward Type (Cash Prize, Internship, Certificate), and Deadline & Status.",
+            "Live result count directly inside the primary 'Apply Filters (18)' button.",
+            "Scannable challenge card showing provider, deadline, reward (250,000 DZD + Internship), and Published badge.",
+          ],
+          image: point43Screen05,
+          aspectRatio: "app",
+        },
+        {
+          id: "point43-screen-6",
+          number: "12",
+          title: "Team Details",
+          arabicTitle: "تفاصيل الفريق والتقديم",
+          subtitle: "Team roster, role assignments, submission status, and action shortcuts",
+          category: "Teams & Collaboration",
+          description:
+            "Collaborative team workspace for 'Atlas Builders' displaying Team Lead badge, linked challenge, 4/4 member roster with specializations, live submission status, and direct submission CTA.",
+          uxHighlights: [
+            "Clear role breakdown per teammate (Team Lead · UI/UX, ML Engineer, Backend & Redis, Mobile Flutter).",
+            "Transparent Submission Status card showing 'Submitted' pill and latest file activity.",
+            "Dual CTAs for inviting eligible members and navigating to Solution Submission.",
+          ],
+          image: point43Screen06,
+          aspectRatio: "app",
+        },
+        {
+          id: "point43-screen-7",
+          number: "13",
+          title: "Invite Members",
+          arabicTitle: "دعوة أعضاء مؤهلين",
+          subtitle: "Search solvers by name or skill and send instant team invitations",
+          category: "Teams & Collaboration",
+          description:
+            "Streamlined teammate discovery screen featuring solver search, filter trigger, and Suggested Eligible Solvers cards with technical skill tags and Invite / Invited state buttons.",
+          uxHighlights: [
+            "Skill-tagged solver cards (Data Science · Python · PyTorch, Node.js · PostgreSQL · Docker).",
+            "Immediate visual state differentiation between active 'Invite' and disabled 'Invited' pills.",
+            "Focused single-purpose layout keeping team building fast and frictionless.",
+          ],
+          image: point43Screen07,
+          aspectRatio: "app",
+        },
+        {
+          id: "point43-screen-8",
+          number: "14",
+          title: "Participant Profile & Settings",
+          arabicTitle: "ملف المشارك والإعدادات",
+          subtitle: "Profile completion, locked account role, 2FA, and bilingual preferences",
+          category: "Profiles & Security",
+          description:
+            "Participant hub showing verification points, 85% profile completion bar, Personal Info / Professional / Settings tabs, locked 'Solution Seeker' role, 2FA, and Arabic/English language preference.",
+          uxHighlights: [
+            "Explicit 'Solution Seeker (Locked)' indicator reinforcing permanent account-type selection.",
+            "Profile Completion progress bar motivating solvers to complete skills and portfolio details.",
+            "Built-in security toggles, العربية / English language switch, and Send to Admin reporting.",
+          ],
+          image: point43Screen08,
+          aspectRatio: "app",
+        },
+        {
+          id: "point43-screen-9",
+          number: "15",
+          title: "Provider Console",
+          arabicTitle: "لوحة مزوّد التحديات",
+          subtitle: "Challenge metrics, quick creation CTA, and lifecycle status cards",
+          category: "Provider Workspace",
+          description:
+            "Executive workspace for Challenge Providers displaying 4 KPI cards (Published, Submissions, Drafts & Review, Evaluated %), '+ Create New Challenge' button, and My Challenges & Status list.",
+          uxHighlights: [
+            "Glanceable 2x2 KPI grid summarizing active challenges and 68% evaluation progress.",
+            "Prominent '+ Create New Challenge' primary CTA anchoring the provider workflow.",
+            "Lifecycle-aware action buttons switching between 'Manage' (Published) and 'Continue Edit' (Draft).",
+          ],
+          image: point43Screen09,
+          aspectRatio: "app",
+        },
+        {
+          id: "point43-screen-10",
+          number: "16",
+          title: "Create Challenge — Step 1 of 4",
+          arabicTitle: "إنشاء تحدٍ — التفاصيل الأساسية",
+          subtitle: "Core challenge details with autosave draft and eligibility rules",
+          category: "Provider Workspace",
+          description:
+            "First step of the Challenge Workspace guiding providers through Challenge Title, Domain / Category, Challenge Description, and Team Eligibility & Max Size with live draft autosave.",
+          uxHighlights: [
+            "Clear 4-dot stepper ('Step 1 of 4 · Core Details') setting expectations upfront.",
+            "Real-time 'Draft autosaved just now' confirmation reducing data-loss anxiety.",
+            "Split 'Save Draft' and 'Next: Scope & Files' bottom action bar.",
+          ],
+          image: point43Screen10,
+          aspectRatio: "app",
+        },
+        {
+          id: "point43-screen-11",
+          number: "17",
+          title: "Create Challenge — Step 2 of 4",
+          arabicTitle: "إنشاء تحدٍ — النطاق والملفات",
+          subtitle: "Deliverables, start/end dates, and starter dataset upload",
+          category: "Provider Workspace",
+          description:
+            "Second step of challenge authoring capturing Requirements & Deliverables, Start/End dates, and Brief & Starter Attachments with uploaded ZIP readiness indicator.",
+          uxHighlights: [
+            "Dashed upload dropzone clearly listing supported formats (PDF, CSV, ZIP or Starter Repo, max 50 MB).",
+            "Uploaded attachment pill showing filename and green '12.4 MB · Ready' validation.",
+            "Smooth progression toward Step 3 ('Next: Rewards') and publication payment.",
+          ],
+          image: point43Screen11,
+          aspectRatio: "app",
+        },
+        {
+          id: "point43-screen-12",
+          number: "18",
+          title: "Provider Profile",
+          arabicTitle: "ملف مزوّد التحديات",
+          subtitle: "Verified organization credentials, representative details, and reporting",
+          category: "Profiles & Security",
+          description:
+            "Organization profile for 'TechVision Solutions' highlighting Challenge Provider badge, verification since 2026, representative & contact metadata, and administrative dispute reporting.",
+          uxHighlights: [
+            "Clear verification badge and organization metadata building trust with solvers.",
+            "Structured key-value card for Representative, Website, Business Email, and Phone Number.",
+            "Direct 'Report & Complaint' entry point to Administration.",
+          ],
+          image: point43Screen12,
+          aspectRatio: "app",
+        },
+        {
+          id: "point43-screen-13",
+          number: "19",
+          title: "Notifications Center",
+          arabicTitle: "مركز الإشعارات",
+          subtitle: "Filterable alerts for submissions, live publications, reports, and payments",
+          category: "Notifications & Tracking",
+          description:
+            "Unified notification feed with filter pills (All, Unread, Submissions, Reports), unread purple dot indicators, 'Mark All Read' control, and payment/report tracking cards.",
+          uxHighlights: [
+            "Category filter pills isolating Unread, Submissions, and Admin Reports instantly.",
+            "Covers full platform lifecycle: New Submission, Challenge Published Live, Report Update, and Payment Confirmed.",
+            "Clear unread border highlight distinguishing new alerts from settled items.",
+          ],
+          image: point43Screen13,
+          aspectRatio: "app",
+        },
+        {
+          id: "point43-screen-14",
+          number: "20",
+          title: "Admin Moderation Queue",
+          arabicTitle: "طابور مراجعة الإدارة",
+          subtitle: "Platform administration queue tracking pending reviews and payment states",
+          category: "Admin & Moderation",
+          description:
+            "Dedicated Admin moderation view listing 14 challenges waiting for approval with Pending Review badges, provider organization, fee payment state (Paid vs Payment Pending), and 'Review Challenge' CTA.",
+          uxHighlights: [
+            "Surfaces fee settlement status alongside submission timestamp before admin approval.",
+            "Uniform card anatomy enabling rapid triage across waiting challenges.",
+            "Dedicated 5-tab Admin bottom bar highlighting Reports & Moderation.",
+          ],
+          image: point43Screen14,
+          aspectRatio: "app",
+        },
+        {
+          id: "point43-screen-15",
+          number: "21",
+          title: "Admin Profile & Security",
+          arabicTitle: "ملف وإعدادات المدير",
+          subtitle: "Super Admin credentials, 2FA, audit alerts, and session controls",
+          category: "Admin & Moderation",
+          description:
+            "Internal administrative settings view with Admin Profile / App Data Management toggle, Super Admin access badge, 2FA and Real-Time Audit Alerts switches, and session timeout controls.",
+          uxHighlights: [
+            "High-contrast 'Administrator' pill + 'Internal Access' status badge.",
+            "Dedicated toggles for Two-Factor Auth (2FA) and Real-Time Audit Alerts.",
+            "Explicit 30-minute session timeout visibility and clean Sign Out action.",
+          ],
+          image: point43Screen15,
+          aspectRatio: "app",
+        },
+      ],
+      coreFeatures: [
+        {
+          title: "Permanent Account-Type Registration & Security",
+          arabicTitle: "اختيار نوع الحساب الدائم والأمان",
+          description:
+            "Users choose one permanent role during registration—Participant (مشارك) or Challenge Provider (مزوّد تحديات)—backed by OTP email verification, password recovery, 2FA, and role-locked permissions.",
+          impact: "Eliminates role ambiguity while keeping profiles, notifications, and access permissions strictly scoped.",
+        },
+        {
+          title: "Provider Workspace & Challenge Lifecycle",
+          arabicTitle: "مساحة مزوّد التحديات وإدارة دورة الحياة",
+          description:
+            "Dedicated Provider Console with All Challenges, search, category/type filters, lifecycle status tags, and a guided Challenge Workspace covering Edit, Preview, Manage, Publish & Pay, and Payment Result.",
+          impact: "Streamlines end-to-end challenge authoring with live autosave and transparent payment settlement.",
+        },
+        {
+          title: "Participant Discovery, Teams & Submissions",
+          arabicTitle: "استكشاف التحديات والفرق وتقديم الحلول",
+          description:
+            "Multi-criteria challenge search and filters paired with eligible solver invitations, team roster management, and coordinated solution submission tracking.",
+          impact: "Accelerates team formation and helps solvers match with relevant technical challenges.",
+        },
+        {
+          title: "Evaluation, Rewards, Certificates & Moderation",
+          arabicTitle: "التقييم والمكافآت والشهادات والمراجعة الإدارية",
+          description:
+            "Evaluation progress tracking, feedback, winner selection, cash/internship rewards, certificates, payment tracking, and an Admin Moderation Queue for quality control.",
+          impact: "Ensures transparent outcomes from initial publication review through final winner recognition.",
+        },
+      ],
+    },
+
+    reflection: {
+      challenges: [
+        "Designing distinct yet cohesive workspaces for three user roles (Participants, Challenge Providers, and Platform Administrators) without fragmenting the visual identity.",
+        "Simplifying complex multi-step challenge creation, starter dataset uploads, and publication fee payment workflows into clear, low-friction steps.",
+        "Balancing rich metadata (deadlines, rewards, payment states, team roles, and moderation statuses) cleanly on compact mobile viewports.",
+      ],
+      approaches: [
+        {
+          challenge: "Unifying Three Role Experiences in One Design System",
+          approach:
+            "Built a shared Figma component library with Auto Layout, consistent pill navigation bars, and semantic status badges so every role shares the same interaction patterns.",
+        },
+        {
+          challenge: "Reducing Friction in Multi-Step Challenge Publishing",
+          approach:
+            "Split Challenge Workspace authoring into focused steps with live draft autosave indicators, clear file-upload validation, and explicit Publish & Pay / Payment Result states.",
+        },
+        {
+          challenge: "Supporting Bilingual (Arabic / English) Readiness",
+          approach:
+            "Structured card layouts, generous pill spacing, and explicit language preference controls to support seamless switching between العربية and English.",
+        },
+      ],
+      learnings: [
+        "Surfacing permanent role constraints and verification states clearly in profile settings prevents confusion on multi-sided platforms.",
+        "Combining status tags (Published, Draft, Pending Review) with payment states makes marketplace moderation faster and more transparent.",
+        "Auto Layout and reusable Figma component variants dramatically accelerate iteration across 15+ interconnected screens.",
+      ],
+      improvements: [
+        "Add interactive rubric scoring sliders inside the Provider evaluation review screen.",
+        "Introduce downloadable verified PDF certificate previews directly inside the Participant Profile.",
+        "Expand dark-mode tokens alongside the light lavender design system for extended evening sessions.",
+      ],
+      futurePossibilities: [
+        "AI-assisted team matching recommending complementary solvers based on challenge requirements.",
+        "GitHub and starter repository integration for automated submission verification.",
+        "Organization analytics exporting challenge engagement, regional participation, and reward ROI.",
+      ],
+    },
+  },
   {
     id: "4",
     slug: "tabaro3-app",

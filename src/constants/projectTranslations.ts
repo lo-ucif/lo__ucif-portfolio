@@ -194,10 +194,28 @@ export const caseStudyTranslations: Record<string, {
   arabicTitle: string;
   shortDescription: string;
   overviewSummary: string;
+  targetLabel?: string;
   targetSector: string;
+  context?: string;
   role: string;
+  methodologySummary?: string;
   timeline: string;
 }> = {
+  "point-43": {
+    presentationHeading: "عرض تطبيق الهاتف",
+    title: "Point 43",
+    arabicTitle: "منصة التحديات والابتكار",
+    shortDescription:
+      "تصميم تطبيق هاتف لمشروع جامعي تعليمي (غير مستمر) يربط مزوّدي التحديات بالمشاركين، ويدعم الرحلة الكاملة من إنشاء التحديات ونشرها إلى التعاون ضمن الفرق، تقديم الحلول، التقييم، المكافآت والشهادات.",
+    overviewSummary:
+      "Point 43 هو تصميم واجهة وتجربة مستخدم (UI/UX) لتطبيق هاتف طُوّر كمشروع جامعي تعليمي (غير مستمر) يربط مزوّدي التحديات بالمشاركين لتحويل المشكلات الواقعية إلى تحديات ابتكارية منظمة. يتيح التطبيق لمزوّدي التحديات إنشاء التحديات وإدارتها ونشرها وتقييم الحلول، بينما يتيح للمشاركين استكشاف الفرص والانضمام إلى الفرق وتقديم الحلول واستلام التقييمات والمكافآت والشهادات.",
+    targetLabel: "السياق والمستخدمون",
+    targetSector: "مشروع جامعي تعليمي (غير مستمر) · مزوّدو التحديات، المشاركون والإدارة",
+    context: "مشروع جامعي تعليمي (غير مستمر)",
+    role: "مصمم واجهات وتجربة المستخدم (UI/UX Designer)",
+    methodologySummary: "مصمم واجهات وتجربة المستخدم · Figma · نظام التصميم · Auto Layout · النماذج التفاعلية",
+    timeline: "2026",
+  },
   "tabaro3-app": {
     presentationHeading: "عرض تطبيق الهاتف",
     title: "تطبيق تبرّع (App of Tabaro3)",
@@ -335,4 +353,10 @@ export const caseStudyCategoryTranslations: Record<string, string> = {
   "Variables & Color Palette": "المتغيرات ولوحة الألوان",
   "Interaction & Motion Design": "التفاعل والتحريك",
   "Interaction & Workflow": "التفاعل ومسار العمل",
+  "Participant Discovery": "استكشاف المشاركين",
+  "Teams & Collaboration": "الفرق والتعاون",
+  "Provider Workspace": "مساحة مزوّد التحديات",
+  "Profiles & Security": "الملفات والأمان",
+  "Notifications & Tracking": "الإشعارات والمتابعة",
+  "Admin & Moderation": "الإدارة والمراجعة",
 };

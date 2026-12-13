@@ -10,12 +10,14 @@ const projectTypeMapAr: Record<string, string> = {
   "Mobile Application Concept": "نموذج تطبيق للهاتف",
   "Responsive Web Platform": "منصة ويب متجاوبة",
   "Mobile Application": "تطبيق الهاتف",
+  "Web & Mobile Platform": "منصة ويب وتطبيق هاتف",
 };
 
 const platformMapAr: Record<string, string> = {
   "Mobile App (iOS & Android)": "تطبيق هاتف (iOS و Android)",
   "Responsive Web (Desktop & Tablet)": "منصة ويب متجاوبة (كمبيوتر ولوحي)",
   "Mobile Application (iOS & Android)": "تطبيق هاتف (iOS و Android)",
+  "Web & Mobile Platform (Responsive UI)": "منصة ويب وهاتف (واجهة متجاوبة)",
 };
 
 type CaseStudyOverviewProps = {
@@ -32,7 +34,7 @@ export function CaseStudyOverview({ study }: CaseStudyOverviewProps) {
   const displayArabicTitle = csTrans?.arabicTitle || study.arabicTitle;
   const displaySummary = csTrans?.overviewSummary || study.overview?.summary || study.shortDescription;
   const displayRole = isArabic ? "مصمم واجهات وتجربة المستخدم" : study.role;
-  const displayContext = csTrans?.targetSector || study.organization || study.projectType;
+  const displayContext = csTrans?.context || csTrans?.targetSector || study.organization || study.projectType;
   const displayTimeline = csTrans?.timeline || study.timeline;
 
   return (
