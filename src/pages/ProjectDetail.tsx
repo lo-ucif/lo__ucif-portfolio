@@ -353,15 +353,15 @@ export default function ProjectDetail() {
           >
             <div className="flex flex-col gap-1 text-start">
               <span className="font-['Itim'] text-[13px] text-[#5197ff] uppercase tracking-wider">
-                {isArabic ? "عرض التصميم التفاعلي الشامل" : "Comprehensive Design Presentation"}
+                {isArabic ? "عرض التصميم الشامل" : "Comprehensive Design Presentation"}
               </span>
               <h3 className="font-['Itim'] text-[20px] sm:text-[22px] text-white font-bold">
-                {isArabic ? "دراسة تصميم UI/UX معمقة متوفرة" : "In-Depth UI/UX Design Available"}
+                {isArabic ? "عرض متكامل لتصميم UI/UX" : "Complete UI/UX Design Showcase"}
               </h3>
               <p className="font-['Inter'] text-[13.5px] text-[#A9A9A9]">
                 {isArabic
-                  ? "استكشف أبحاث المشكلة، ومخططات UML لتجربة المستخدم، ونماذج الشاشات التفاعلية عالية الدقة."
-                  : "Explore the complete problem research, UML user needs diagrams, and high-fidelity interface presentations."}
+                  ? "استكشف تصميم UI/UX الكامل للتطبيق، بما في ذلك الشاشات عالية الدقة وتخطيطات الواجهات والعروض المرئية لتطبيقات الهاتف والويب."
+                  : "Explore the application's complete UI/UX design, featuring high-fidelity screens, interface layouts, and visual presentations for mobile and web applications."}
               </p>
             </div>
             <Link
