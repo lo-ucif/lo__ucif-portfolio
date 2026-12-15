@@ -35,6 +35,7 @@ const projectTypeAr: Record<string, string> = {
   "Landing Page / UI Showcase": "صفحة هبوط / عرض الواجهات",
   "Web App / SaaS Prototype": "تطبيق ويب / نموذج أولي SaaS",
   "Web Application": "تطبيق ويب",
+  "Agentic AI Web System": "نظام ويب بالذكاء الاصطناعي الوكيلي",
 };
 
 const statusAr: Record<string, string> = {

@@ -7,6 +7,7 @@ import aiMatchingWeb from "@/assets/ai-matching-web.webp";
 import rihlaWeb from "@/assets/rihla-web.webp";
 import hafezWeb from "@/assets/hafez-web.webp";
 import tabarraWeb from "@/assets/tabarra-web.jpg";
+import usabilityEvaluatorWeb from "@/assets/usability-evaluator-web.webp";
 
 // Multi-device Mockup Assets (MacBook Pro 16 + iPhone 17 Pro with transparent backgrounds)
 import tabibHafezLaptop from "@/assets/mockups/devices/tabib-hafez-laptop.webp";
@@ -46,6 +47,10 @@ import {
   FramerMotionIcon,
   DjangoIcon,
   PythonIcon,
+  FastApiIcon,
+  LangGraphIcon,
+  PlaywrightIcon,
+  OpenCvIcon,
 } from "@/constants/icons";
 import type { Project } from "@/features/projects/types";
 
@@ -426,5 +431,50 @@ export const projects: Project[] = [
     github: "",
     figma: "",
     linkedin: "https://lnkd.in/p/dbtArdqU",
+  },
+  {
+    id: 15,
+    type: "development",
+    role: "fullstack",
+    category: "university",
+    projectType: "Agentic AI Web System",
+    team: "Team Project",
+    status: "Completed",
+    year: "2026",
+    title: "Usability Evaluator — Agentic AI UI/UX Audit System",
+    problem:
+      "Manual UI/UX inspections and WCAG accessibility audits are slow, costly, and subjective across rapid iterations, while naive single-prompt LLM tools mix visual observation with critique, hallucinate unseen controls, and hit token limits.",
+    solution:
+      "Built an automated multi-agent AI system combining OpenCV image inspection, Tesseract OCR, optional Playwright live-DOM testing, 7 prompt-driven LangGraph agents with per-agent API key isolation, and a 7-stage deterministic validation pipeline into an interactive React dashboard.",
+    description:
+      "A university Human-Computer Interaction (IHM) team project that automates Web and Mobile UI/UX, accessibility, and Nielsen heuristic evaluations. As Full-Stack Developer, I contributed to building the FastAPI + LangGraph backend and React + TypeScript dashboard—featuring OpenCV quality checks, local OCR deduplication, parallel execution across 7 specialized AI agents (Perception, Visual Design, Usability, Accessibility, UX Heuristics, Content & IA, and Recommendation), per-key RateLimitManager with 429/413 recovery, a 7-stage deterministic validation pipeline, and exportable JSON/HTML reports.",
+    shortDescription:
+      "A university Agentic AI system coordinating 7 LangGraph agents, OpenCV, Tesseract OCR, and Playwright to deliver validated UI/UX and accessibility audits.",
+    keyFeatures: [
+      "Parallel LangGraph orchestration coordinating 7 specialized, zero-RAG System Prompt AI agents",
+      "Dual audit modes: Mode A (Screenshot Only) and Mode B (Screenshot + live URL inspection via Playwright)",
+      "OpenCV & Pillow image quality inspection paired with Tesseract OCR and local ocr_optimizer deduplication",
+      "Per-agent API key isolation, centralized AgentContextController token budgets, and RateLimitManager (429/413 retry)",
+      "7-stage deterministic validation pipeline auditing evidence, severity, duplicates, and quality score (0–100)",
+      "Interactive React + TypeScript dashboard with 6-tab optimization telemetry and printable JSON/HTML reports",
+    ],
+    outcome:
+      "Verified with 212 passing backend pytest tests (88% statement coverage), 7 passing frontend Vitest suites, 4 full-stack Playwright E2E scenarios, and live Groq evaluation runs achieving reproducible, zero-secret-leak UI/UX audits.",
+    image: usabilityEvaluatorWeb,
+    tech: [
+      { label: "Python", icon: PythonIcon },
+      { label: "FastAPI", icon: FastApiIcon },
+      { label: "LangGraph", icon: LangGraphIcon },
+      { label: "React", icon: ReactIcon },
+      { label: "TypeScript", icon: TypescriptIcon },
+      { label: "Tailwind", icon: TaillwindIcon },
+      { label: "Vite", icon: ViteIcon },
+      { label: "Playwright", icon: PlaywrightIcon },
+      { label: "OpenCV", icon: OpenCvIcon },
+    ],
+    hackathon: "",
+    liveDemo: "",
+    github: "",
+    figma: "",
   },
 ];

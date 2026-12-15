@@ -1240,3 +1240,87 @@ export const AntigravityIcon = (props: SVGProps<SVGSVGElement>) => (
     />
   </svg>
 );
+
+export const FastApiIcon = (props: SVGProps<SVGSVGElement>) => (
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="24"
+    height="24"
+    viewBox="0 0 24 24"
+    fill="none"
+    {...props}
+  >
+    <circle cx="12" cy="12" r="10.5" fill="#009688" />
+    <path
+      d="M12.8 5.5L7.5 13.2h4.2l-0.5 5.3 5.3-7.7h-4.2l0.5-5.3z"
+      fill="#FFFFFF"
+    />
+  </svg>
+);
+
+export const LangGraphIcon = (props: SVGProps<SVGSVGElement>) => (
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="24"
+    height="24"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="#60A5FA"
+    strokeWidth="2"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    {...props}
+  >
+    <circle cx="5" cy="12" r="2.5" fill="#60A5FA" />
+    <circle cx="12" cy="5.5" r="2.5" fill="#34D399" stroke="#34D399" />
+    <circle cx="12" cy="18.5" r="2.5" fill="#A78BFA" stroke="#A78BFA" />
+    <circle cx="19" cy="12" r="2.5" fill="#60A5FA" />
+    <path d="M7.2 10.6L10 7.2" />
+    <path d="M7.2 13.4L10 16.8" />
+    <path d="M14 7.2L16.8 10.6" />
+    <path d="M14 16.8L16.8 13.4" />
+  </svg>
+);
+
+export const PlaywrightIcon = (props: SVGProps<SVGSVGElement>) => (
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="24"
+    height="24"
+    viewBox="0 0 24 24"
+    fill="none"
+    {...props}
+  >
+    <path
+      d="M3.5 5.5C3.5 4.4 4.4 3.5 5.5 3.5H13.5C14.6 3.5 15.5 4.4 15.5 5.5V10.5C15.5 13.8 12.8 16.5 9.5 16.5C6.2 16.5 3.5 13.8 3.5 10.5V5.5Z"
+      fill="#2EAD33"
+    />
+    <path
+      d="M8.5 8.5C8.5 7.4 9.4 6.5 10.5 6.5H18.5C19.6 6.5 20.5 7.4 20.5 8.5V13.5C20.5 16.8 17.8 19.5 14.5 19.5C11.2 19.5 8.5 16.8 8.5 13.5V8.5Z"
+      fill="#E14D43"
+    />
+    <circle cx="12.5" cy="11.5" r="1.2" fill="#FFFFFF" />
+    <circle cx="16.5" cy="11.5" r="1.2" fill="#FFFFFF" />
+    <path
+      d="M12.2 14.8C13.3 15.9 15.7 15.9 16.8 14.8"
+      stroke="#FFFFFF"
+      strokeWidth="1.4"
+      strokeLinecap="round"
+    />
+  </svg>
+);
+
+export const OpenCvIcon = (props: SVGProps<SVGSVGElement>) => (
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="24"
+    height="24"
+    viewBox="0 0 24 24"
+    fill="none"
+    {...props}
+  >
+    <circle cx="12" cy="6.2" r="4" stroke="#FF2A2A" strokeWidth="2.6" />
+    <circle cx="6.8" cy="16.5" r="4" stroke="#22C55E" strokeWidth="2.6" />
+    <circle cx="17.2" cy="16.5" r="4" stroke="#3B82F6" strokeWidth="2.6" />
+  </svg>
+);
