@@ -303,8 +303,7 @@ export const projects: Project[] = [
     hackathon: "",
     liveDemo: "",
     github: "https://github.com/lo-ucif/weather.git",
-    figma:
-      "https://www.figma.com/design/wXIbw0NNKQHh5LXUW9SMsg/weather-web?node-id=0-1&t=onOswin6pBI3t0Tu-1",
+    figma: "",
     linkedin: "https://lnkd.in/p/dX5kKVJe",
   },
   {
@@ -383,7 +382,7 @@ export const projects: Project[] = [
     hackathon: "W-Hackathon Participant",
     liveDemo: "",
     github: "",
-    figma: "https://www.figma.com/deck/F8gNPiNluy6D8r2CgLmZSQ",
+    figma: "",
     linkedin: "https://lnkd.in/p/dqz2Nbn9",
   },
   {
