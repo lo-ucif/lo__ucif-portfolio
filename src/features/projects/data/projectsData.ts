@@ -28,6 +28,8 @@ import booklibraryLaptop from "@/assets/mockups/devices/booklibrary-laptop.webp"
 import booklibraryMobile from "@/assets/mockups/devices/booklibrary-mobile.webp";
 import tabarraLaptop from "@/assets/mockups/devices/tabarra-laptop.webp";
 import tabarraMobile from "@/assets/mockups/devices/tabarra-mobile.webp";
+import usabilityEvaluatorLaptop from "@/assets/mockups/devices/usability-evaluator-laptop.webp";
+import usabilityEvaluatorMobile from "@/assets/mockups/devices/usability-evaluator-mobile.webp";
 
 import {
   JavascriptIcon,
@@ -461,6 +463,8 @@ export const projects: Project[] = [
     outcome:
       "Verified with 212 passing backend pytest tests (88% statement coverage), 7 passing frontend Vitest suites, 4 full-stack Playwright E2E scenarios, and live Groq evaluation runs achieving reproducible, zero-secret-leak UI/UX audits.",
     image: usabilityEvaluatorWeb,
+    laptopImage: usabilityEvaluatorLaptop,
+    mobileImage: usabilityEvaluatorMobile,
     tech: [
       { label: "Python", icon: PythonIcon },
       { label: "FastAPI", icon: FastApiIcon },
@@ -474,7 +478,7 @@ export const projects: Project[] = [
     ],
     hackathon: "",
     liveDemo: "",
-    github: "",
+    github: "https://github.com/lo-ucif/AI-agentic",
     figma: "",
   },
 ];
