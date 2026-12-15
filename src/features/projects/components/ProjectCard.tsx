@@ -153,7 +153,7 @@ export default function ProjectCard({
                 className="inline-flex items-center gap-1.5 font-['Inter'] text-[13px] text-[#8491A0] hover:text-[#5197ff] transition-colors"
               >
                 <Github2Icon width={14} height={14} className="text-white" />
-                <span>{isArabic ? "الكود" : "Code"}</span>
+                <span>{isArabic ? "جيت هاب" : "GitHub"}</span>
               </a>
             )}
             {figma && (
