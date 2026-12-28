@@ -4,6 +4,7 @@ import { GithubIcon } from "@/constants/icons";
 import { WHATSAPP_URL } from "@/constants/contact";
 import myimg from "@/assets/profile.webp";
 import { StatusBadge } from "@/components/StatusBadge";
+import { ScrollIndicator } from "@/components/ScrollIndicator";
 import { ServicesCard } from "@/features/services";
 import { useAppReady } from "@/store/AppReadyContext";
 import { useLanguage } from "@/store/LanguageContext";
@@ -191,6 +192,13 @@ export default function Home() {
                 </div>
               </motion.a>
             </motion.div>
+
+            <ScrollIndicator
+              targetId="projects"
+              label={t.hero.exploreProjects}
+              isReady={isReady}
+              className="mt-4 sm:mt-6"
+            />
           </section>
 
           <section

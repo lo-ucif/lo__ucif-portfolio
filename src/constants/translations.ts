@@ -25,6 +25,7 @@ export interface Translations {
     location: string;
     age: string;
     lastUpdate: string;
+    exploreProjects: string;
   };
   about: {
     title: string;
@@ -112,6 +113,7 @@ export const translations: Record<"en" | "ar", Translations> = {
       location: "Constantine, Algeria",
       age: "21 years old",
       lastUpdate: "Last update: December 2026",
+      exploreProjects: "Explore My Projects",
     },
     about: {
       title: "A Little About Me",
@@ -197,6 +199,7 @@ export const translations: Record<"en" | "ar", Translations> = {
       location: "قسنطينة، الجزائر",
       age: "21 عاماً",
       lastUpdate: "آخر تحديث: ديسمبر 2026",
+      exploreProjects: "استكشف مشاريعي",
     },
     about: {
       title: "نبذة عني",
